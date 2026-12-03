@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T18:01:50.766Z",
+  "lastUpdated": "2026-12-03T13:12:19.449Z",
   "sources": [
     {
       "id": "sunlife",
@@ -45,9 +45,289 @@
       "id": "aviva",
       "name": "Aviva",
       "url": "https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/External/jobs",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 429"
+      "jobCount": 40,
+      "jobs": [
+        {
+          "title": "Field Adjuster - Property Claims (Greater Toronto Area)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Ontario-Home-Office/Field-Adjuster---Property-Claims--Greater-Toronto-Area-_R-173703",
+          "location": "2 Locations",
+          "department": "R-173703",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Field Adjuster - Commercial Property Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Field-Adjuster---Commercial-Property-Claims_R-174612",
+          "location": "Toronto",
+          "department": "R-174612",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Front Line Manager – Property Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Ottawa-ON-2100-112-Kent-Street/Front-Line-Manager---Property-Claims_R-176142",
+          "location": "Canada - Ottawa ON 2100-112 Kent Street",
+          "department": "R-176142",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Field Adjuster - Property Claims (Greater Calgary Area)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Calgary/Field-Adjuster---Property-Claims--Greater-Calgary-Area-_R-172205",
+          "location": "2 Locations",
+          "department": "R-172205",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Vice President, Client Relationship Management - Global Corporate & Specialty",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Vice-President--Client-Relationship-Management---Global-Corporate---Specialty_R-176141",
+          "location": "2 Locations",
+          "department": "R-176141",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Customer Care Operations Specialist - Property Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Oakville-ON-1335-North-Service-Road-East/Senior-Customer-Care-Operations-Specialist---Property-Claims_R-176112-1",
+          "location": "2 Locations",
+          "department": "R-176112",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Actuarial Modelling Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial-Modelling-Specialist_R-176110",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176110",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Senior M&A Underwriter",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Senior-M-A-Underwriter_R-172923-2",
+          "location": "London (UK)",
+          "department": "R-172923",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Intermediate/Senior Casualty Specialist - Bodily Injury Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Intermediate-Senior-Casualty-Specialist---Bodily-Injury-Claims_R-171469-1",
+          "location": "3 Locations",
+          "department": "R-171469",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Quality & Operational Excellence Manager - Aviva AutoCare Centre",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Mississauga/Quality---Operational-Excellence-Manager---Aviva-AutoCare-Centre-_R-176053",
+          "location": "Mississauga",
+          "department": "R-176053",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Claims Analyst - Reinsurance",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Claims-Analyst---Reinsurance_R-174675",
+          "location": "2 Locations",
+          "department": "R-174675",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Actuarial Transformation Manager ",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial-Transformation-Manager-_R-176040",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176040",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Intermediate Auto Claims Advisor/Adjuster (Toronto, ON - Hybrid)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Intermediate-Auto-Claims-Advisor-Adjuster--Toronto--ON---Hybrid-_R-174978",
+          "location": "Toronto",
+          "department": "R-174978",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Investment Director Equities",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Investment-Director-Equities_R-175713-3",
+          "location": "London (UK)",
+          "department": "R-175713",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Rédacteur(trice) production débutant - Assurance des entreprises B&A – Petites entreprises (nouvelles affaires)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Rdacteur-trice--production-dbutant---Assurance-des-entreprises-B-A---Petites-entreprises--nouvelles-affaires-_R-175926",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175926",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Rédacteur(trice) production intermédiaire – Assurance des entreprises B&A – Petites entreprises (nouvelles affaires)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Rdacteur-trice--production-intermdiaire---Assurance-des-entreprises-B-A---Petites-entreprises--nouvelles-affaires-_R-175927",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175927",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Senior Manager, Partnerships",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Manager--Partnerships_R-175953",
+          "location": "Markham",
+          "department": "R-175953",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Underwriting Associate",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/US---New-York/Underwriting-Associate_R-175975",
+          "location": "US - New York",
+          "department": "R-175975",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Cyber Underwriter",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/AU---NSW---Sydney/Cyber-Underwriter_R-174994-2",
+          "location": "AU - NSW - Sydney",
+          "department": "R-174994",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Spécialiste en production, Assurance des entreprises (P&C)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Spcialiste-en-production--Assurance-des-entreprises--P-C-_R-175633",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175633",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Senior Five9 CCaaS Administrator",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Five9-CCaaS-Administrator_R-175668",
+          "location": "Markham",
+          "department": "R-175668",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Assistant(e) bilingue à la souscription",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Assistant-e---la-souscription_R-175716",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175716",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Sustainability Associate",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Sustainability-Associate_R-175845",
+          "location": "Markham",
+          "department": "R-175845",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Data Science Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Data-Science-Specialist_R-175851",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-175851",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Bilingual Intermediate Account Analyst",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Bilingual-Intermediate-Account-Analyst_R-175722",
+          "location": "Markham",
+          "department": "R-175722",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Partenaire, Systèmes de gestion du Capital humain / People Systems Partner",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Partenaire--Systmes-de-gestion-du-Capital-humain---People-Systems-Partner_R-175865-1",
+          "location": "2 Locations",
+          "department": "R-175865",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Senior Recovery Claims Adjuster - Property Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Oakville-ON-1335-North-Service-Road-East/Senior-Recovery-Claims-Adjuster---Property-Claims_R-174367",
+          "location": "2 Locations",
+          "department": "R-174367",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Senior Underwriting Analyst",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Underwriting-Analyst_R-175896",
+          "location": "Markham",
+          "department": "R-175896",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Jr Underwriter P&C CI",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-CA/Jr-Underwriter-P-C-CI_R-175468",
+          "location": "London (CA)",
+          "department": "R-175468",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Regional Business Development Manager",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/UK---Manchester---Quay-Street/Business-Development-Manager_R-158830-2",
+          "location": "UK - Manchester - Quay Street",
+          "department": "R-158830",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Forensic Fire Engineer – Electrical",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Forensic-Fire-Engineer---Electrical_R-167153",
+          "location": "2 Locations",
+          "department": "R-167153",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Forensic Civil Structural Engineer",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Civil-Structural-Engineer_R-167155",
+          "location": "2 Locations",
+          "department": "R-167155",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Data Science Analyst",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Data-Science-Analyst_R-175847",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-175847",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Performance and Insight Lead (Personal Insurance)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Performance-and-Insight-Lead--Personal-Insurance-_R-175582",
+          "location": "3 Locations",
+          "department": "R-175582",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Senior Client Relationship Manager, Insurance",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Senior-Client-Relationship-Manager--Insurance_R-171866-3",
+          "location": "London (UK)",
+          "department": "R-171866",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Actuarial & Data Analytics Intern",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial---Data-Analytics-Intern_R-175809",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-175809",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Senior AI Engineer",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-AI-Engineer_R-175630",
+          "location": "2 Locations",
+          "department": "R-175630",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Senior Manager, AI Engineering",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Manager--AI-Engineering_R-175629",
+          "location": "2 Locations",
+          "department": "R-175629",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Senior Data Scientist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Data-Scientist_R-175794",
+          "location": "2 Locations",
+          "department": "R-175794",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Front Line Manager - Auto Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Front-Line-Manager---Auto-Claims_R-175791",
+          "location": "Toronto",
+          "department": "R-175791",
+          "postedDate": "Posted 9 Days Ago"
+        }
+      ]
     },
     {
       "id": "blackrock",
@@ -60,9 +340,184 @@
       "id": "canadalife",
       "name": "Canada Life",
       "url": "https://jobs.canadalife.com/go/All-Jobs/9170201/",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 403"
+      "jobCount": 25,
+      "jobs": [
+        {
+          "title": "Director, Life UnderwritingDirector, Life Underwriting",
+          "url": "https://jobs.canadalife.com/job/Canada-Director%2C-Life-Underwriting-ON/1454460933/",
+          "location": "Canada, ON, CA",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 3, 2026"
+        },
+        {
+          "title": "Manager, Product ManagementManager, Product Management",
+          "url": "https://jobs.canadalife.com/job/London-Manager%2C-Product-Management-ON/1453591433/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Actuarial and Investments and Finance",
+          "postedDate": "Dec 3, 2026"
+        },
+        {
+          "title": "Senior Investment & Retirement ConsultantSenior Investment & Retirement Consultant",
+          "url": "https://jobs.canadalife.com/job/Calgary-Senior-Investment-&-Retirement-Consultant-AB/1462806533/",
+          "location": "Calgary, AB, CA\n            \n                +5 more…",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 3, 2026"
+        },
+        {
+          "title": "Client Service Processor - 6-month contractClient Service Processor - 6-month contract",
+          "url": "https://jobs.canadalife.com/job/Montreal-Client-Service-Processor-6-month-contract-Queb/1452235533/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Senior Counsel, Individual WealthSenior Counsel, Individual Wealth",
+          "url": "https://jobs.canadalife.com/job/Toronto-Senior-Counsel%2C-Individual-Wealth-ON/1380608933/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Data Integrity SpecialistData Integrity Specialist",
+          "url": "https://jobs.canadalife.com/job/London-Data-Integrity-Specialist-ON/1462694933/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Regional Sales Associate (Bilingual, 6 month contract)Regional Sales Associate (Bilingual, 6 month contract)",
+          "url": "https://jobs.canadalife.com/job/Montreal-Regional-Sales-Associate-%28Bilingual%2C-6-month-contract%29-Queb/1462623633/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Business Analyst - Dealer OperationsBusiness Analyst - Dealer Operations",
+          "url": "https://jobs.canadalife.com/job/London-Business-Analyst-Dealer-Operations-ON/1462715133/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Director, Compliance TestingDirector, Compliance Testing",
+          "url": "https://jobs.canadalife.com/job/London-Director%2C-Compliance-Testing-ON/1462725333/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Senior AuditorSenior Auditor",
+          "url": "https://jobs.canadalife.com/job/London-Senior-Auditor-ON/1462750933/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Senior Engineering Specialist (IBM MDM Support & Development)Senior Engineering Specialist (IBM MDM Support & Development)",
+          "url": "https://jobs.canadalife.com/job/London-Senior-Engineering-Specialist-%28IBM-MDM-Support-&-Development%29-ON/1462710533/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Talent Acquisition Coordinator (12 Month Temporary Full-Time Contract) | Great WestTalent Acquisition Coordinator (12 Month Temporary Full-Time Contract) | Great West",
+          "url": "https://jobs.canadalife.com/job/Toronto-Talent-Acquisition-Coordinator-%2812-Month-Temporary-Full-Time-Contract%29-Great-West-ON/1462767733/",
+          "location": "Toronto, ON, CA\n            \n                +1 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Client Relationship ExecutiveClient Relationship Executive",
+          "url": "https://jobs.canadalife.com/job/Toronto-Client-Relationship-Executive-ON/1462608933/",
+          "location": "Toronto, ON, CA",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Business Development Manager & Portfolio Strategist - IPC WealthBusiness Development Manager & Portfolio Strategist - IPC Wealth",
+          "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Business-Development-Manager-&-Portfolio-Strategist-IPC-Wealth-ON-L4W-0E4/1462386933/",
+          "location": "Mississauga Ontario, ON, CA, L4W 0E4\n            \n                +1 more…",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Service Support AssociateService Support Associate",
+          "url": "https://jobs.canadalife.com/job/Vancouver-Service-Support-Associate-Brit/1462786533/",
+          "location": "Vancouver, British Columbia, CA",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 2, 2026"
+        },
+        {
+          "title": "Team Manager, Disability Management Services OfficeTeam Manager, Disability Management Services Office",
+          "url": "https://jobs.canadalife.com/job/London-Team-Manager%2C-Disability-Management-Services-Office-ON/1433605833/",
+          "location": "London, ON, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 1, 2026"
+        },
+        {
+          "title": "Director, Securities OperationsDirector, Securities Operations",
+          "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Director%2C-Securities-Operations-ON-L4W-0E4/1453511233/",
+          "location": "Mississauga Ontario, ON, CA, L4W 0E4",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 1, 2026"
+        },
+        {
+          "title": "Bilingual (Fr/En) Quality Engineering - Delivery 2Bilingual (Fr/En) Quality Engineering - Delivery 2",
+          "url": "https://jobs.canadalife.com/job/London-Bilingual-%28FrEn%29-Quality-Engineering-Delivery-2-ON/1462336733/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 1, 2026"
+        },
+        {
+          "title": "Legal Counsel, Privacy and InsuranceLegal Counsel, Privacy and Insurance",
+          "url": "https://jobs.canadalife.com/job/Toronto-Legal-Counsel%2C-Privacy-and-Insurance-ON/1462350433/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 1, 2026"
+        },
+        {
+          "title": "Manager Quebec Drug & Health Strategy (Bilingual)Manager Quebec Drug & Health Strategy (Bilingual)",
+          "url": "https://jobs.canadalife.com/job/Montreal-Manager-Quebec-Drug-&-Health-Strategy-%28Bilingual%29-Queb/1462225033/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 1, 2026"
+        },
+        {
+          "title": "Administrative Specialist, 20-month temporary contractAdministrative Specialist, 20-month temporary contract",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Administrative-Specialist%2C-20-month-temporary-contract-MB/1461942933/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Customer Service and Administration",
+          "postedDate": "Nov 30, 2026"
+        },
+        {
+          "title": "Associate Manager, Banking OperationsAssociate Manager, Banking Operations",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Associate-Manager%2C-Banking-Operations-MB/1461918633/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Corporate Functions",
+          "postedDate": "Nov 30, 2026"
+        },
+        {
+          "title": "Associate Manager, Group Life & Disability SystemsAssociate Manager, Group Life & Disability Systems",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Associate-Manager%2C-Group-Life-&-Disability-Systems-MB/1461899133/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Corporate Functions",
+          "postedDate": "Nov 30, 2026"
+        },
+        {
+          "title": "Bilingual TPL, Contact Centre, 6-month contractBilingual TPL, Contact Centre, 6-month contract",
+          "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-TPL%2C-Contact-Centre%2C-6-month-contract-Queb/1461942333/",
+          "location": "Montreal, Quebec, CA\n            \n                +2 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Nov 30, 2026"
+        },
+        {
+          "title": "Manager, Product OwnerManager, Product Owner",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Manager%2C-Product-Owner-MB/1461938233/",
+          "location": "Winnipeg, MB, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Nov 30, 2026"
+        }
+      ]
     },
     {
       "id": "cibcmellon",
@@ -75,91 +530,91 @@
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0219&BRID=384247&SBDID=1",
           "location": "Toronto",
           "department": "Corporate Communications",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0096",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0096&BRID=383893&SBDID=1",
           "location": "Toronto",
           "department": "Information Technology",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0240",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0240&BRID=384192&SBDID=1",
           "location": "Toronto/Mississauga",
           "department": "Recordkeeping",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1026-0255",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1026-0255&BRID=383646&SBDID=1",
           "location": "Toronto",
           "department": "Audit",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J0926-0138",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J0926-0138&BRID=382325&SBDID=1",
           "location": "Toronto",
           "department": "Human Resources",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0191",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0191&BRID=384161&SBDID=1",
           "location": "Toronto/Mississauga",
           "department": "Fund Accounting",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0056",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0056&BRID=384155&SBDID=1",
           "location": "Toronto/Mississauga",
           "department": "Financial Reporting and Tax",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0218",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0218&BRID=384153&SBDID=1",
           "location": "Toronto",
           "department": "Client Experience",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0008",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0008&BRID=383779&SBDID=1",
           "location": "Toronto",
           "department": "Information Technology",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0007",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0007&BRID=383776&SBDID=1",
           "location": "Toronto",
           "department": "Information Technology",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0196",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0196&BRID=384125&SBDID=1",
           "location": "Toronto/Mississauga",
           "department": "Fund Accounting",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J1126-0188",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0188&BRID=384120&SBDID=1",
           "location": "Toronto/Mississauga",
           "department": "Financial Reporting and Tax",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "View job details for J0926-0309",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J0926-0309&BRID=382985&SBDID=1",
           "location": "Toronto",
           "department": "Fund Accounting",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         }
       ]
     },
@@ -167,8 +622,36 @@
       "id": "alterna",
       "name": "Alterna Savings",
       "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/JobBoardView/LoadSearchResults",
-      "jobCount": 31,
+      "jobCount": 33,
       "jobs": [
+        {
+          "title": "Community Business Banking Associate",
+          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=b311e8b4-8907-4782-bfe9-609098afc424",
+          "location": "Toronto, Ontario",
+          "department": "Retail Branches",
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "Community Business Banking Officer",
+          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=80560c49-c929-4773-b69d-fff64c9d95a4",
+          "location": "Brampton, Ontario",
+          "department": "Retail Branches",
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "Personal Banking Associate",
+          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=a351ce82-9d2c-4e23-bfdc-3e4e48b4599c",
+          "location": "Toronto, Ontario",
+          "department": "Retail Branches",
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "Personal Banking Officer",
+          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=9c8ff04b-a99d-4bee-b26a-468be191b107",
+          "location": "Toronto, Ontario",
+          "department": "Retail Branches",
+          "postedDate": "2026-12-02"
+        },
         {
           "title": "Business Analyst-Digital",
           "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=f732bd10-e29e-4f03-8bbb-74d21e80e693",
@@ -324,13 +807,6 @@
           "postedDate": "2026-10-08"
         },
         {
-          "title": "Personal Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=9c8ff04b-a99d-4bee-b26a-468be191b107",
-          "location": "Toronto, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-10-06"
-        },
-        {
           "title": "Member Service Representative",
           "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=77ba954f-8f28-4730-a141-79fca8537979",
           "location": "Brampton, Ontario",
@@ -350,13 +826,6 @@
           "location": "Toronto, Ontario",
           "department": "Retail Branches",
           "postedDate": "2026-09-25"
-        },
-        {
-          "title": "Community Business Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=80560c49-c929-4773-b69d-fff64c9d95a4",
-          "location": "Brampton, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-08-31"
         },
         {
           "title": "Personal Banking Officer",
@@ -392,8 +861,15 @@
       "id": "meridian",
       "name": "Meridian",
       "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/JobBoardView/LoadSearchResults",
-      "jobCount": 65,
+      "jobCount": 64,
       "jobs": [
+        {
+          "title": "Member Services Representative - Part Time",
+          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=62a99b41-2472-4d93-bc20-303f98b82b48",
+          "location": "Niagara Falls, Ontario",
+          "department": "Retail",
+          "postedDate": "2026-12-02"
+        },
         {
           "title": "Specialist, Social Content & Discoverability",
           "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=4497a251-a377-43ce-8835-e0a72daa382c",
@@ -414,13 +890,6 @@
           "location": "Etobicoke, Ontario",
           "department": "Wealth",
           "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Financial Services Associate - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=7defe683-fa70-4b20-82b6-66e92d5f6726",
-          "location": "Walkerton, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-25"
         },
         {
           "title": "Financial Services Associate - Full Time",
@@ -491,13 +960,6 @@
           "location": "Fonthill, Ontario",
           "department": "Retail",
           "postedDate": "2026-11-18"
-        },
-        {
-          "title": "Senior AML/ATF Officer - Contract role (6 months)",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=763237d2-53da-42a6-b125-bb9c7804f544",
-          "location": "Etobicoke, Ontario",
-          "department": "Risk",
-          "postedDate": "2026-11-16"
         },
         {
           "title": "Assistant Branch Manager - Full-Time",
@@ -858,10 +1320,17 @@
       "jobCount": 88,
       "jobs": [
         {
-          "title": "Senior Underwriter, Life & Living Benefits",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f61343f1-e567-403c-a1d2-87e8ae9c5177",
-          "location": "Regina, Saskatchewan",
-          "department": "Underwriting",
+          "title": "Spécialiste en acquisition de cabinets de courtage en assurance de dommages | P&C Broker Acquisition Consultant (12 Month Contract)",
+          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=0a6e6da1-520c-4d6a-ae12-50f2bae7f4c2",
+          "location": "Quebec",
+          "department": "Client Service",
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "Marketing Coordinator (Temporary-12 months)",
+          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=58abd5f0-8cf8-4bf1-b09c-1bc0fc108956",
+          "location": "Guelph, Ontario",
+          "department": "Marketing & Communications",
           "postedDate": "2026-12-02"
         },
         {
@@ -869,6 +1338,13 @@
           "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=18d5dda9-de1f-4968-a28c-2eb05acb7d72",
           "location": "Laval, Quebec",
           "department": "Claims",
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "Senior Underwriter, Life & Living Benefits",
+          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f61343f1-e567-403c-a1d2-87e8ae9c5177",
+          "location": "Regina, Saskatchewan",
+          "department": "Underwriting",
           "postedDate": "2026-12-02"
         },
         {
@@ -1075,13 +1551,6 @@
           "postedDate": "2026-11-27"
         },
         {
-          "title": "Business Systems Analyst",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=ab2a3a3f-0fcd-40d3-b58b-6431af2ac7cd",
-          "location": "Guelph, Ontario",
-          "department": "Information Technology",
-          "postedDate": "2026-11-26"
-        },
-        {
           "title": "Underwriter, Personal Lines (Bilingual required)",
           "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=6fededd4-0b27-45b4-b385-ccd63b4a01df",
           "location": "Moncton, New Brunswick",
@@ -1115,13 +1584,6 @@
           "location": "Laval, Quebec",
           "department": "Administrative Support - Cross Func./Other",
           "postedDate": "2026-11-23"
-        },
-        {
-          "title": "P&C Broker Acquisition Consultant (12 Month Contract)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=0a6e6da1-520c-4d6a-ae12-50f2bae7f4c2",
-          "location": "Quebec",
-          "department": "Client Service",
-          "postedDate": "2026-11-20"
         },
         {
           "title": "Senior Investigator",
@@ -1552,13 +2014,6 @@
           "postedDate": "2026-11-21"
         },
         {
-          "title": "Bilingual Service Specialist, CC Advisor Support",
-          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14348",
-          "location": "Location\nQuebec",
-          "department": "General",
-          "postedDate": "2026-11-18"
-        },
-        {
           "title": "Bilingual Wealth Advisor (Mutual funds licensed) - Ottawa",
           "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14390",
           "location": "Location\nOntario",
@@ -1692,6 +2147,13 @@
           "postedDate": "2026-11-24"
         },
         {
+          "title": "Senior Manager, Change Management",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14408",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-02"
+        },
+        {
           "title": "Senior Manager, Technology Audit",
           "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14392",
           "location": "Location\nOntario|Quebec",
@@ -1704,13 +2166,6 @@
           "location": "Location\nManitoba|Ontario",
           "department": "General",
           "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Senior Specialist Trade Centre",
-          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14402",
-          "location": "Location\nManitoba|Quebec",
-          "department": "General",
-          "postedDate": "2026-11-26"
         },
         {
           "title": "Vice President Investment &amp; Program Portfolio Manager",
@@ -1746,6 +2201,13 @@
           "location": "Location\nAlberta|British Columbia|Manitoba|Saskatchewan",
           "department": "General",
           "postedDate": "2026-11-30"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Winnipeg South",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14409",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-02"
         }
       ]
     },
@@ -1805,22 +2267,22 @@
           "postedDate": "2026-11-05"
         },
         {
+          "title": "Fund Accounting, Senior Associate",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Fund-Accounting--Senior-Associate_R-799283-1/apply",
+          "location": "Sacramento",
+          "department": "Other",
+          "postedDate": "2026-11-16"
+        },
+        {
+          "title": "ETF Settlements, Officer",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/ETF-Settlements--Officer_R-800159/apply",
+          "location": "Sacramento",
+          "department": "Other",
+          "postedDate": "2026-11-16"
+        },
+        {
           "title": "Core Operations, Associate 2",
           "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-801085-1/apply",
-          "location": "Sacramento",
-          "department": "Other",
-          "postedDate": "2026-11-17"
-        },
-        {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-801229/apply",
-          "location": "Sacramento",
-          "department": "Other",
-          "postedDate": "2026-11-17"
-        },
-        {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-801086-1/apply",
           "location": "Sacramento",
           "department": "Other",
           "postedDate": "2026-11-17"
@@ -1834,571 +2296,571 @@
       "jobCount": 81,
       "jobs": [
         {
+          "title": "Equity Research Associate",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600726&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
           "title": "Investment Advisor Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600593&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Markham",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Financial Advisor Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600733&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Waterloo",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "VP, Client Partnerships",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600729&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Wealth Manager Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600731&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "AB-Calgary",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Tax Advisor",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600725&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Waterloo",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Engineer, DWP Endpoint Management",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600700&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Investment Advisor Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600722&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Adjoint(e) au conseiller, service de conseils en placement",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600723&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associate, Application Support",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600684&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associé, Soutien aux applications",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600688&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Business Development Assistant - 12 Month Contract",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600713&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Toronto",
           "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Legal Assistant",
-          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600679&tz=GMT%2B00%3A00&tzname=UTC",
-          "location": "BC-Vancouver",
-          "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Associate, Privacy",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600717&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associate, Tax & Client Reporting - 6 Month Contract",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600720&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Legal Counsel",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600703&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Compliance Associate",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600718&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Analytics Engineer",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600701&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Administrative Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600698&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Coquitlam",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Branch Compliance Supervisor",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600690&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Surveillant ou surveillante, Conformité de la succursale",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600691&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associate Advisor/Financial Planner",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600693&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Waterloo",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Administrative Assistant (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600689&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Toronto",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "AVP, Tax Consulting",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600685&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Vice-président adjoint ou vice-présidente adjointe, Planification patrimoniale",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600686&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Managed Account Trader",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600669&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Receptionist",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600589&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "AB-Edmonton",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Mutual Funds Associate - 18 Month Contract",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600681&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "VP, Controller",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600652&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Managed Account Trader - 12 Month Contract",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600607&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Manager, Marketing Intelligence and Effectiveness",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600677&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Toronto",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Trust Advisor",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600634&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Financial Planner",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600664&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Planificateur financier principal ou planificatrice financière principale",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600663&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Client Service Coordinator/Administrative Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600667&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Waterloo",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Securities Associate",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600661&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Corporate Actions Associate",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600660&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Tax Associate, Tax Preparation Services (Contractor)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600653&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Tax Specialist, Tax Preparation Services (Contractor)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600654&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Financial Advisor Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600643&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "AB-Calgary",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Trust Officer",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600649&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Trust Administrator",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600648&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Trust Officer",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600650&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Estate Planning Coordinator",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600637&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associate Trust Officer",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600647&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Branch Administrator",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600622&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "AB-Edmonton",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associé ou associée bilingue, Soutien au site Accès client",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600614&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Client Access Support Associate",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600612&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Financial Planner",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600605&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "AB-Edmonton",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Administrative Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600594&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Toronto",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Licensed Sales Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600588&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "AB-Edmonton",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "VP, Insurance Growth & Distribution",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600567&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Trust Administrator (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600564&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Toronto",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Conseiller fiduciaire principal ou conseillère fiduciaire principale (réquisition perpétuelle)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600481&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Trust Officer (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600469&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Business Analyst - 12 Month Contract",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600427&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associate Trust Officer (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600385&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Chargé de comptes adjoint des services fiduciaires ou chargée de comptes adjointe des services fiduciaires (réquisition perpétuelle)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600386&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Financial Planner (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600392&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Trust Administrator (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600329&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Administrateur/administratrice fiduciaire (réquisition perpétuelle)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600330&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Trust Officer (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600328&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Chargé de comptes des services fiduciaires ou chargée de comptes des services fiduciaires (réquisition perpétuelle)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600331&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Advisor Internship Program (AIP) (Victoria/Kelowna)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600193&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Advisor Internship Program (AIP) (Toronto/Waterloo/Ottawa)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600192&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Advisor Internship Program (AIP) (Calgary/Edmonton/Saskatoon)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600191&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "Multiple Locations",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Licensed Financial Advisor Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600131&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "AB-Calgary",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Licensed Wealth Advisor Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500694&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "AB-Calgary",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Certified Financial Planner",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500703&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Barrie",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Licensed Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500702&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Barrie",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Licensed Sales Assistant (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403509&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Toronto",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Investment Banking Analyst/Associate (Future Opportunities)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500244&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Toronto",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Adjoint(e) au conseiller, service de conseils en placement (réquisition perpétuelle)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403015&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Investment Advisor Assistant (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403516&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Administrative Assistant (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500006&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Licensed Sales Assistant (evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2402021&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Administrative Assistant (evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2401046&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Victoria",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Adjoint(e) au conseiller, service de conseils en placement (réquisition perpétuelle)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403015&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Investment Advisor Assistant (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403516&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Administrative Assistant (Evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500006&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Licensed Sales Assistant (evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2402021&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Administrative Assistant (evergreen)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2401046&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Victoria",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         }
       ]
     },
@@ -2421,182 +2883,182 @@
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4101",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Vice President, Tax & Estate Planning Req# 714",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4089",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Legal Counsel Req# 713",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4080",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Branch Assistant Req# 712",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4074",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Manager, Application Support Req# 710",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4065",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Assistant Req# 709",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4060",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Technical Analyst Req# 708",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4056",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Assistant Req# 703",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4046",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Administrative Assistant Req# 706",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4029",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associate Req# 704",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4023",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "AVP, Advisor Experience and Programs Req# 705",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4017",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Managed Accounts Analyst Req# 698",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/4004",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Assistant Req# 702",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3980",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Assistant Req# 696",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3961",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Financial Planner Req# 643",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3954",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Assistant Req# 697",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3932",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Talent Acquisition Specialist Req# 695",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3929",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Assistant Req# 694",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3920",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Assistant  Req# 681",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3909",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associate Req# 691",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3892",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Wealth Compliance Advisor (Contract) Req# 676",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3883",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Account Transfers Team Lead  Req# 683",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3871",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Accounts Transfers Administrator  Req# 684",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3867",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Associate Req# 677",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3859",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Quality Assurance Analyst Req# 673",
           "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL/jobs/3843",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Cookie Preferences",
           "url": "https://www.dayforce.com/ca/privacy/cookie-notice",
           "location": "Not specified",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         }
       ]
     },
@@ -2604,756 +3066,728 @@
       "id": "iawealth",
       "name": "IA Wealth",
       "url": "https://ia.ca/jobs/jobs-available",
-      "jobCount": 107,
+      "jobCount": 103,
       "jobs": [
         {
-          "title": "Solution Architect, Artificial Intelligence",
-          "url": "https://ia.ca/en/carrieres/job/JR10027944",
+          "title": "Director, Strategic Global Portfolio Management",
+          "url": "https://ia.ca/en/carrieres/job/JR10028614",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Actuarial Analyst – Individual Insurance, Savings & Retirement",
-          "url": "https://ia.ca/en/carrieres/job/JR10028323",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": ".NET, C# Junior Developer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028603",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Field Property Claims Adjuster",
-          "url": "https://ia.ca/en/carrieres/job/JR10028404",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Data Engineer, Data & AI",
-          "url": "https://ia.ca/en/carrieres/job/JR10028598",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Director, Risk Management",
-          "url": "https://ia.ca/en/carrieres/job/JR10028478",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Project Manager- RTE",
-          "url": "https://ia.ca/en/carrieres/job/JR10028056",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "HR Operations Technician",
-          "url": "https://ia.ca/en/carrieres/job/JR10028470",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Conseiller(ère) en conformité réglementaire",
-          "url": "https://ia.ca/en/carrieres/job/JR10028588",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Cybersecurity Incident Response Coordinator",
-          "url": "https://ia.ca/en/carrieres/job/JR10028493",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Product Manager – Treasury Program",
-          "url": "https://ia.ca/en/carrieres/job/JR10028560",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Product Development Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028230",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Compliance Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10027772",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Product Portfolio Lead",
-          "url": "https://ia.ca/en/carrieres/job/JR10028447",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Administrative Support Agent",
-          "url": "https://ia.ca/en/carrieres/job/JR10028589",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Employee Voice Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10028088",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Client Relation Specialist",
-          "url": "https://ia.ca/en/carrieres/job/JR10028558",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Tax Advisor, Canadian Corporate Tax and Advisory Services",
-          "url": "https://ia.ca/en/carrieres/job/JR10028325",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Cloud Security Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028481",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Risk Management Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10027324",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Legal Counsel, Global Asset Management",
-          "url": "https://ia.ca/en/carrieres/job/JR10028468",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Executive Assistant to the Vice-President, Operational Risk Management, and the Vice-President, Financial Risk Oversight and Analysis.",
-          "url": "https://ia.ca/en/carrieres/job/JR10028474",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Head Underwriter",
-          "url": "https://ia.ca/en/carrieres/job/JR10028592",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Accounting Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10027080",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Data Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028484",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Product Manager",
-          "url": "https://ia.ca/en/carrieres/job/JR10028158",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Associate Director, Canadian Equities",
-          "url": "https://ia.ca/en/carrieres/job/JR10028220",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Product Owner",
-          "url": "https://ia.ca/en/carrieres/job/JR10028482",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Underwriting Consultant, Advanced Cases",
-          "url": "https://ia.ca/en/carrieres/job/JR10025648",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Manager, IT Service Delivery – Group Savings and Retirement",
-          "url": "https://ia.ca/en/carrieres/job/JR10028167",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Manager, Treasury",
-          "url": "https://ia.ca/en/carrieres/job/JR10028508",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Legal Technician – Continuous Disclosure, Corporate Affairs and Governance",
-          "url": "https://ia.ca/en/carrieres/job/JR10028062",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Customer Service Representative",
-          "url": "https://ia.ca/en/carrieres/job/JR10028443",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Team Leader, New Business and Policy Service",
-          "url": "https://ia.ca/en/carrieres/job/JR10028591",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Data Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028495",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Manager, Warranty & Protection Claims",
-          "url": "https://ia.ca/en/carrieres/job/JR10028410",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Damage Insurance Agent (Auto & Home)",
-          "url": "https://ia.ca/en/carrieres/job/JR10028480",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Project Manager, Process Transformation",
-          "url": "https://ia.ca/en/carrieres/job/JR10028082",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Spécialiste, Règlements de successions",
-          "url": "https://ia.ca/en/carrieres/job/JR10028552",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Investigation Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10028472",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Dealer Relation Specialist",
-          "url": "https://ia.ca/en/carrieres/job/JR10028540",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Architect, Knowledge Platform and Agentic Solutions",
-          "url": "https://ia.ca/en/carrieres/job/JR10028436",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Benefits, Retirement and Leave Management Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10028535",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Client Relationship Manager, Group Insurance, Western Canada (One Year Contract)",
-          "url": "https://ia.ca/en/carrieres/job/JR10028348",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Client Relationship Manager, Partnerships & Affinity Markets – Special Markets",
-          "url": "https://ia.ca/en/carrieres/job/JR10027450",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Salesforce Technical Lead",
-          "url": "https://ia.ca/en/carrieres/job/JR10028494",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Legal Counsel- Transversal Affair- Employment",
-          "url": "https://ia.ca/en/carrieres/job/JR10027725",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Regional Director",
-          "url": "https://ia.ca/en/carrieres/job/JR10028151",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Data Scientist",
-          "url": "https://ia.ca/en/carrieres/job/JR10028161",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Project Manager, Artificial Intelligence & Data (AI & Data)",
-          "url": "https://ia.ca/en/carrieres/job/JR10028083",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "P&C Product Business Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028521",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Sales Team Support Specialist",
-          "url": "https://ia.ca/en/carrieres/job/JR10028229",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Dealer Services Consultant (18 Month Contract)",
-          "url": "https://ia.ca/en/carrieres/job/JR10028326",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Manager, Underwriting Operations",
-          "url": "https://ia.ca/en/carrieres/job/JR10028393",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Analyste en données de marché",
-          "url": "https://ia.ca/en/carrieres/job/JR10028517",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior AI Engineer – Gen AI and Agentic",
-          "url": "https://ia.ca/en/carrieres/job/JR10028537",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Payroll Specialist",
-          "url": "https://ia.ca/en/carrieres/job/JR10028176",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Branch Manager -Operations and Compliances",
-          "url": "https://ia.ca/en/carrieres/job/JR10028425",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Group Insurance Underwriter",
-          "url": "https://ia.ca/en/carrieres/job/JR10028297",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Branch Manager (Saskatoon)",
-          "url": "https://ia.ca/en/carrieres/job/JR10025248",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior IT Technician – IT Privileged Access Service",
-          "url": "https://ia.ca/en/carrieres/job/JR10028528",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Legal Counsel",
-          "url": "https://ia.ca/en/carrieres/job/JR10028526",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Tax Clerk",
-          "url": "https://ia.ca/en/carrieres/job/JR10028233",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Student - Plan Administrator",
-          "url": "https://ia.ca/en/carrieres/job/JR10028435",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Manager, Observability Platforms",
-          "url": "https://ia.ca/en/carrieres/job/JR10028442",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Manager, ServiceNow Platform",
-          "url": "https://ia.ca/en/carrieres/job/JR10028441",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Director -Portfolio Manager, Quantitative Equity",
-          "url": "https://ia.ca/en/carrieres/job/JR10028385",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Mobile Applications Developer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028365",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Business Analyst, Data Management",
-          "url": "https://ia.ca/en/carrieres/job/JR10028401",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Knowledge Management Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10028445",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Quality, Validation and Automation Architect",
-          "url": "https://ia.ca/en/carrieres/job/JR10028437",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Administrative Assistant",
-          "url": "https://ia.ca/en/carrieres/job/JR10028378",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Business Development Manager - QC",
-          "url": "https://ia.ca/en/carrieres/job/JR10028488",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Actuarial Advisor – Financial and Actuarial Services, Dealer Services, U.S. Operations",
-          "url": "https://ia.ca/en/carrieres/job/JR10028076",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Business Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028346",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Process Journey Owner",
-          "url": "https://ia.ca/en/carrieres/job/JR10028112",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Business Development Advisor – Property and Casualty Insurance",
-          "url": "https://ia.ca/en/carrieres/job/JR10028405",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Education Strategist",
-          "url": "https://ia.ca/en/carrieres/job/JR10028190",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Canadian Corporate Tax Compliance Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10028324",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Account Transfer Administrator",
-          "url": "https://ia.ca/en/carrieres/job/JR10027726",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Dealer Services Consultant (Located in Regina)",
-          "url": "https://ia.ca/en/carrieres/job/JR10028113",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Assistant, Claims",
-          "url": "https://ia.ca/en/carrieres/job/JR10028317",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Claims Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028318",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "New Business and Policy Service Administrator",
-          "url": "https://ia.ca/en/carrieres/job/JR10028369",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Bilingual Advisor & Client Support Specialist",
-          "url": "https://ia.ca/en/carrieres/job/JR10028406",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Analyst, Investment Data Management and Governance",
-          "url": "https://ia.ca/en/carrieres/job/JR10028290",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Developer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028294",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Director, Platforms and Software Engineering",
           "url": "https://ia.ca/en/carrieres/job/JR10028282",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Solution Architect, Artificial Intelligence",
+          "url": "https://ia.ca/en/carrieres/job/JR10027944",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Actuarial Analyst – Individual Insurance, Savings & Retirement",
+          "url": "https://ia.ca/en/carrieres/job/JR10028323",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Field Property Claims Adjuster",
+          "url": "https://ia.ca/en/carrieres/job/JR10028404",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Data Engineer, Data & AI",
+          "url": "https://ia.ca/en/carrieres/job/JR10028598",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Director, Risk Management",
+          "url": "https://ia.ca/en/carrieres/job/JR10028478",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Internal Wholesaler",
+          "url": "https://ia.ca/en/carrieres/job/JR10028330",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Contracting Administrator",
+          "url": "https://ia.ca/en/carrieres/job/JR10027154",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Project Manager- RTE",
+          "url": "https://ia.ca/en/carrieres/job/JR10028056",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "HR Operations Technician",
+          "url": "https://ia.ca/en/carrieres/job/JR10028470",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Conseiller(ère) en conformité réglementaire",
+          "url": "https://ia.ca/en/carrieres/job/JR10028588",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Cybersecurity Incident Response Coordinator",
+          "url": "https://ia.ca/en/carrieres/job/JR10028493",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Product Manager – Treasury Program",
+          "url": "https://ia.ca/en/carrieres/job/JR10028560",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Product Development Analyst",
+          "url": "https://ia.ca/en/carrieres/job/JR10028230",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Compliance Advisor",
+          "url": "https://ia.ca/en/carrieres/job/JR10027772",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Product Portfolio Lead",
+          "url": "https://ia.ca/en/carrieres/job/JR10028447",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Administrative Support Agent",
+          "url": "https://ia.ca/en/carrieres/job/JR10028589",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Employee Voice Advisor",
+          "url": "https://ia.ca/en/carrieres/job/JR10028088",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Client Relation Specialist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028558",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Tax Advisor, Canadian Corporate Tax and Advisory Services",
+          "url": "https://ia.ca/en/carrieres/job/JR10028325",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Cloud Security Analyst",
+          "url": "https://ia.ca/en/carrieres/job/JR10028481",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Risk Management Advisor",
+          "url": "https://ia.ca/en/carrieres/job/JR10027324",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Legal Counsel, Global Asset Management",
+          "url": "https://ia.ca/en/carrieres/job/JR10028468",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Executive Assistant to the Vice-President, Operational Risk Management, and the Vice-President, Financial Risk Oversight and Analysis.",
+          "url": "https://ia.ca/en/carrieres/job/JR10028474",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Head Underwriter",
+          "url": "https://ia.ca/en/carrieres/job/JR10028592",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Accounting Advisor",
+          "url": "https://ia.ca/en/carrieres/job/JR10027080",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://ia.ca/en/carrieres/job/JR10028484",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://ia.ca/en/carrieres/job/JR10028158",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://ia.ca/en/carrieres/job/JR10028482",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Underwriting Consultant, Advanced Cases",
+          "url": "https://ia.ca/en/carrieres/job/JR10025648",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Manager, IT Service Delivery – Group Savings and Retirement",
+          "url": "https://ia.ca/en/carrieres/job/JR10028167",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Manager, Treasury",
+          "url": "https://ia.ca/en/carrieres/job/JR10028508",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Legal Technician – Continuous Disclosure, Corporate Affairs and Governance",
+          "url": "https://ia.ca/en/carrieres/job/JR10028062",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Customer Service Representative",
+          "url": "https://ia.ca/en/carrieres/job/JR10028443",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Team Leader, New Business and Policy Service",
+          "url": "https://ia.ca/en/carrieres/job/JR10028591",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Data Analyst",
+          "url": "https://ia.ca/en/carrieres/job/JR10028495",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Damage Insurance Agent (Auto & Home)",
+          "url": "https://ia.ca/en/carrieres/job/JR10028480",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Project Manager, Process Transformation",
+          "url": "https://ia.ca/en/carrieres/job/JR10028082",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Spécialiste, Règlements de successions",
+          "url": "https://ia.ca/en/carrieres/job/JR10028552",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Investigation Advisor",
+          "url": "https://ia.ca/en/carrieres/job/JR10028472",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Dealer Relation Specialist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028540",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Architect, Knowledge Platform and Agentic Solutions",
+          "url": "https://ia.ca/en/carrieres/job/JR10028436",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Benefits, Retirement and Leave Management Advisor",
+          "url": "https://ia.ca/en/carrieres/job/JR10028535",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Client Relationship Manager, Group Insurance, Western Canada (One Year Contract)",
+          "url": "https://ia.ca/en/carrieres/job/JR10028348",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Client Relationship Manager, Partnerships & Affinity Markets – Special Markets",
+          "url": "https://ia.ca/en/carrieres/job/JR10027450",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Salesforce Technical Lead",
+          "url": "https://ia.ca/en/carrieres/job/JR10028494",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Legal Counsel- Transversal Affair- Employment",
+          "url": "https://ia.ca/en/carrieres/job/JR10027725",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Regional Director",
+          "url": "https://ia.ca/en/carrieres/job/JR10028151",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Data Scientist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028161",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Project Manager, Artificial Intelligence & Data (AI & Data)",
+          "url": "https://ia.ca/en/carrieres/job/JR10028083",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "P&C Product Business Analyst",
+          "url": "https://ia.ca/en/carrieres/job/JR10028521",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Sales Team Support Specialist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028229",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Dealer Services Consultant (18 Month Contract)",
+          "url": "https://ia.ca/en/carrieres/job/JR10028326",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Manager, Underwriting Operations",
+          "url": "https://ia.ca/en/carrieres/job/JR10028393",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Analyste en données de marché",
+          "url": "https://ia.ca/en/carrieres/job/JR10028517",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior AI Engineer – Gen AI and Agentic",
+          "url": "https://ia.ca/en/carrieres/job/JR10028537",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Payroll Specialist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028176",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Branch Manager -Operations and Compliances",
+          "url": "https://ia.ca/en/carrieres/job/JR10028425",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Group Insurance Underwriter",
+          "url": "https://ia.ca/en/carrieres/job/JR10028297",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Branch Manager (Saskatoon)",
+          "url": "https://ia.ca/en/carrieres/job/JR10025248",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior IT Technician – IT Privileged Access Service",
+          "url": "https://ia.ca/en/carrieres/job/JR10028528",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Legal Counsel",
+          "url": "https://ia.ca/en/carrieres/job/JR10028526",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Tax Clerk",
+          "url": "https://ia.ca/en/carrieres/job/JR10028233",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Student - Plan Administrator",
+          "url": "https://ia.ca/en/carrieres/job/JR10028435",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Manager, Observability Platforms",
+          "url": "https://ia.ca/en/carrieres/job/JR10028442",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Manager, ServiceNow Platform",
+          "url": "https://ia.ca/en/carrieres/job/JR10028441",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Mobile Applications Developer",
+          "url": "https://ia.ca/en/carrieres/job/JR10028365",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Business Analyst, Data Management",
+          "url": "https://ia.ca/en/carrieres/job/JR10028401",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Quality, Validation and Automation Architect",
+          "url": "https://ia.ca/en/carrieres/job/JR10028437",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Administrative Assistant",
+          "url": "https://ia.ca/en/carrieres/job/JR10028378",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Business Development Manager - QC",
+          "url": "https://ia.ca/en/carrieres/job/JR10028488",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Actuarial Advisor – Financial and Actuarial Services, Dealer Services, U.S. Operations",
+          "url": "https://ia.ca/en/carrieres/job/JR10028076",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://ia.ca/en/carrieres/job/JR10028346",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Process Journey Owner",
+          "url": "https://ia.ca/en/carrieres/job/JR10028112",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Business Development Advisor – Property and Casualty Insurance",
+          "url": "https://ia.ca/en/carrieres/job/JR10028405",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Education Strategist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028190",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Canadian Corporate Tax Compliance Advisor",
+          "url": "https://ia.ca/en/carrieres/job/JR10028324",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Account Transfer Administrator",
+          "url": "https://ia.ca/en/carrieres/job/JR10027726",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Dealer Services Consultant (Located in Regina)",
+          "url": "https://ia.ca/en/carrieres/job/JR10028113",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Assistant, Claims",
+          "url": "https://ia.ca/en/carrieres/job/JR10028317",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Claims Analyst",
+          "url": "https://ia.ca/en/carrieres/job/JR10028318",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "New Business and Policy Service Administrator",
+          "url": "https://ia.ca/en/carrieres/job/JR10028369",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Bilingual Advisor & Client Support Specialist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028406",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Analyst, Investment Data Management and Governance",
+          "url": "https://ia.ca/en/carrieres/job/JR10028290",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
+        },
+        {
+          "title": "Senior Developer",
+          "url": "https://ia.ca/en/carrieres/job/JR10028294",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Data Solutions Architecture Advisor",
           "url": "https://ia.ca/en/carrieres/job/JR10027983",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Software Designer",
           "url": "https://ia.ca/en/carrieres/job/JR10028279",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "New Business Administrator",
           "url": "https://ia.ca/en/carrieres/job/JR10028386",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Bilingual Advisor Solutions Manager",
           "url": "https://ia.ca/en/carrieres/job/JR10028145",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Software Designer",
           "url": "https://ia.ca/en/carrieres/job/JR10028292",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Data Analyst",
           "url": "https://ia.ca/en/carrieres/job/JR10028258",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Business Development Coordinator, Strategic Relationships",
           "url": "https://ia.ca/en/carrieres/job/JR10028305",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Security Product Manager",
           "url": "https://ia.ca/en/carrieres/job/JR10028129",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Software Solution Architecture Advisor",
           "url": "https://ia.ca/en/carrieres/job/JR10028199",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Business Development Coordinator - ON",
           "url": "https://ia.ca/en/carrieres/job/JR10028367",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Directeur(trice) adjoint(e) en actuariat, services professionnels",
           "url": "https://ia.ca/en/carrieres/job/JR10028287",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Manager, IT Financial Performance",
-          "url": "https://ia.ca/en/carrieres/job/JR10028052",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Senior Developer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028201",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Senior Consultant, Analytics and Data Solutions",
           "url": "https://ia.ca/en/carrieres/job/JR10028193",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Conseiller(ère) SI, Risque et conformité",
           "url": "https://ia.ca/en/carrieres/job/JR10028232",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "IT Solutions and Data Designer",
           "url": "https://ia.ca/en/carrieres/job/JR10027893",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Security Solutions Architecture Advisor",
           "url": "https://ia.ca/en/carrieres/job/JR10028123",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Enterprise Architect",
           "url": "https://ia.ca/en/carrieres/job/JR10028237",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         },
         {
           "title": "Property & Casualty Actuarial Opportunities",
           "url": "https://ia.ca/en/carrieres/job/JR10027128",
           "location": "Canada",
           "department": "General",
-          "postedDate": "2026-12-02"
+          "postedDate": "2026-12-03"
         }
       ]
     }
