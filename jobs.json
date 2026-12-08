@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T08:02:57.818Z",
+  "lastUpdated": "2026-12-08T22:16:32.053Z",
   "sources": [
     {
       "id": "sunlife",
@@ -29,17 +29,164 @@
       "id": "imco",
       "name": "IMCO",
       "url": "https://imcoinvest.wd3.myworkdayjobs.com/wday/cxs/imcoinvest/IMCO/jobs",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 429"
+      "jobCount": 19,
+      "jobs": [
+        {
+          "title": "Director, Enterprise Legal",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Director--Enterprise-Legal_R26-191-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-191",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Associate, Transfer Agency and Pooled Fund Oversight (Fixed-Term)",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate--Transfer-Agency-and-Pooled-Fund-Oversight_R26-181-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-181",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Associate, Business Continuity",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate--Business-Continuity_R26-190-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-190",
+          "postedDate": "Posted 15 Days Ago"
+        },
+        {
+          "title": "Lead AI Architect",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Lead-AI-Architect_R26-187-2",
+          "location": "Toronto - 16 York St",
+          "department": "R26-187",
+          "postedDate": "Posted 18 Days Ago"
+        },
+        {
+          "title": "Lead AI Governance",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Lead-AI-Governance_R26-189-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-189",
+          "postedDate": "Posted 18 Days Ago"
+        },
+        {
+          "title": "Manager, AI Platform Observability & Monitoring",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--AI-Platform-Observability---Monitoring_R26-188-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-188",
+          "postedDate": "Posted 18 Days Ago"
+        },
+        {
+          "title": "Associate Investment Risk Research and Analytics",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Investment-Risk-Research-and-Analytics_R26-128-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-128",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Manager, Total Rewards",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Total-Rewards_R26-185-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-185",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Senior Data Engineer, Risk Technology",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Data-Engineer--Risk-Technology_R26-136-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-136",
+          "postedDate": "Posted 25 Days Ago"
+        },
+        {
+          "title": "Senior Manager, Financial Planning and Analysis",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Manager--Financial-Planning-and-Analysis_R26-180-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-180",
+          "postedDate": "Posted 25 Days Ago"
+        },
+        {
+          "title": "Manager, Client Financial Reporting",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Client-Financial-Reporting_R26-183-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-183",
+          "postedDate": "Posted 25 Days Ago"
+        },
+        {
+          "title": "Senior Project Manager",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Project-Manager_R26-178-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-178",
+          "postedDate": "Posted 25 Days Ago"
+        },
+        {
+          "title": "Associate Portfolio Manager, Public Credit",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Portfolio-Manager--Public-Credit_R26-184-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-184",
+          "postedDate": "Posted 25 Days Ago"
+        },
+        {
+          "title": "Portfolio Manager, Total Portfolio Management",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Portfolio-Manager--Total-Portfolio-Management_R26-164-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-164",
+          "postedDate": "Posted 28 Days Ago"
+        },
+        {
+          "title": "Director, Risk and Performance Technology",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Director--Risk-and-Performance-Technology_R26-171-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-171",
+          "postedDate": "Posted 28 Days Ago"
+        },
+        {
+          "title": "Manager, Financial Reporting",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Financial-Reporting_R26-168-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-168",
+          "postedDate": "Posted 29 Days Ago"
+        },
+        {
+          "title": "Senior Associate, Investment Risk",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Associate--Investment-Risk_R26-153-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-153",
+          "postedDate": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Principal, Client Portfolio Strategy and Governance",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Client-Portfolio-Strategy-and-Governance_R26-140-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-140",
+          "postedDate": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Principal, Investment Insights",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Investment-Insights_R26-131-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-131",
+          "postedDate": "Posted 30+ Days Ago"
+        }
+      ]
     },
     {
       "id": "optrust",
       "name": "OP Trust",
       "url": "https://optrust.wd3.myworkdayjobs.com/wday/cxs/optrust/OPTrust/jobs",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 429"
+      "jobCount": 2,
+      "jobs": [
+        {
+          "title": "Pension Associate",
+          "url": "https://optrust.wd3.myworkdayjobs.com/OPTrust/job/Toronto-ON/Pension-Associate_R1332",
+          "location": "Toronto, ON",
+          "department": "R1332",
+          "postedDate": "Posted Today"
+        },
+        {
+          "title": "Manager, Corporate Reporting and Financial Services",
+          "url": "https://optrust.wd3.myworkdayjobs.com/OPTrust/job/Toronto-ON/Manager--Corporate-Reporting-and-Financial-Services_R1314",
+          "location": "Toronto, ON",
+          "department": "R1314",
+          "postedDate": "Posted 11 Days Ago"
+        }
+      ]
     },
     {
       "id": "aviva",
@@ -63,13 +210,6 @@
       "jobCount": 25,
       "jobs": [
         {
-          "title": "Disability Case ManagerDisability Case Manager",
-          "url": "https://jobs.canadalife.com/job/Winnipeg-Disability-Case-Manager-MB/1448241633/",
-          "location": "Winnipeg, MB, CA",
-          "department": "Claims Management",
-          "postedDate": "Dec 8, 2026"
-        },
-        {
           "title": "Bilingual Individual Underwriting ConsultantBilingual Individual Underwriting Consultant",
           "url": "https://jobs.canadalife.com/job/Canada-Bilingual-Individual-Underwriting-Consultant-ON/1453585633/",
           "location": "Canada, ON, CA",
@@ -84,6 +224,34 @@
           "postedDate": "Dec 8, 2026"
         },
         {
+          "title": "Disability Case ManagerDisability Case Manager",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Disability-Case-Manager-MB/1448241633/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Disability Case Manager (Bilingual)Disability Case Manager (Bilingual)",
+          "url": "https://jobs.canadalife.com/job/Montreal-Disability-Case-Manager-%28Bilingual%29-Queb/1464330133/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Incident Management Lead, Canadian Operations and Business EnablementIncident Management Lead, Canadian Operations and Business Enablement",
+          "url": "https://jobs.canadalife.com/job/London-Incident-Management-Lead%2C-Canadian-Operations-and-Business-Enablement-ON/1464357233/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Senior Auditor Technology AuditSenior Auditor Technology Audit",
+          "url": "https://jobs.canadalife.com/job/Toronto-Senior-Auditor-Technology-Audit-ON/1464430333/",
+          "location": "Toronto, ON, CA\n            \n                +1 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
           "title": "Bilingual Associate Manager, Advice Link Financial Solutions CentreBilingual Associate Manager, Advice Link Financial Solutions Centre",
           "url": "https://jobs.canadalife.com/job/London-Bilingual-Associate-Manager%2C-Advice-Link-Financial-Solutions-Centre-ON/1463993633/",
           "location": "London, ON, CA\n            \n                +2 more…",
@@ -91,10 +259,10 @@
           "postedDate": "Dec 7, 2026"
         },
         {
-          "title": "Regional Director, IPC Wealth, West RegionRegional Director, IPC Wealth, West Region",
-          "url": "https://jobs.canadalife.com/job/Calgary-Regional-Director%2C-IPC-Wealth%2C-West-Region-AB/1463917833/",
-          "location": "Calgary, AB, CA\n            \n                +4 more…",
-          "department": "Sales and Business Development",
+          "title": "Bilingual Client Service ProcessorBilingual Client Service Processor",
+          "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-Client-Service-Processor-Queb/1463946733/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Customer Service and Administration",
           "postedDate": "Dec 7, 2026"
         },
         {
@@ -105,10 +273,10 @@
           "postedDate": "Dec 7, 2026"
         },
         {
-          "title": "Bilingual Client Service ProcessorBilingual Client Service Processor",
-          "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-Client-Service-Processor-Queb/1463946733/",
-          "location": "Montreal, Quebec, CA",
-          "department": "Customer Service and Administration",
+          "title": "Regional Director, IPC Wealth, West RegionRegional Director, IPC Wealth, West Region",
+          "url": "https://jobs.canadalife.com/job/Calgary-Regional-Director%2C-IPC-Wealth%2C-West-Region-AB/1463917833/",
+          "location": "Calgary, AB, CA\n            \n                +4 more…",
+          "department": "Sales and Business Development",
           "postedDate": "Dec 7, 2026"
         },
         {
@@ -147,13 +315,6 @@
           "postedDate": "Dec 4, 2026"
         },
         {
-          "title": "Client Experience SpecialistClient Experience Specialist",
-          "url": "https://jobs.canadalife.com/job/Dundas-Client-Experience-Specialist-ON-L9H-1V6/1463599733/",
-          "location": "Dundas, ON, CA, L9H 1V6",
-          "department": "Customer Service and Administration",
-          "postedDate": "Dec 4, 2026"
-        },
-        {
           "title": "Regional Manager, Workplace Retirement & Savings (WRS) Client RelationshipsRegional Manager, Workplace Retirement & Savings (WRS) Client Relationships",
           "url": "https://jobs.canadalife.com/job/Halifax-Regional-Manager%2C-Workplace-Retirement-&-Savings-%28WRS%29-Client-Relationships-Nova/1463529733/",
           "location": "Halifax, Nova Scotia, CA\n            \n                +1 more…",
@@ -178,6 +339,13 @@
           "title": "Client Experience SpecialistClient Experience Specialist",
           "url": "https://jobs.canadalife.com/job/Montreal-Client-Experience-Specialist-Queb/1463617933/",
           "location": "Montreal, Quebec, CA\n            \n                +1 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 4, 2026"
+        },
+        {
+          "title": "Client Experience Specialist (Part-time position)Client Experience Specialist (Part-time position)",
+          "url": "https://jobs.canadalife.com/job/Dundas-Client-Experience-Specialist-%28Part-time-position%29-ON-L9H-1V6/1463599733/",
+          "location": "Dundas, ON, CA, L9H 1V6",
           "department": "Customer Service and Administration",
           "postedDate": "Dec 4, 2026"
         },
@@ -215,27 +383,6 @@
           "location": "Toronto, ON, CA\n            \n                +2 more…",
           "department": "Corporate Functions",
           "postedDate": "Dec 2, 2026"
-        },
-        {
-          "title": "Data Integrity SpecialistData Integrity Specialist",
-          "url": "https://jobs.canadalife.com/job/London-Data-Integrity-Specialist-ON/1462694933/",
-          "location": "London, ON, CA\n            \n                +1 more…",
-          "department": "Customer Service and Administration",
-          "postedDate": "Dec 2, 2026"
-        },
-        {
-          "title": "Senior AuditorSenior Auditor",
-          "url": "https://jobs.canadalife.com/job/London-Senior-Auditor-ON/1462750933/",
-          "location": "London, ON, CA\n            \n                +2 more…",
-          "department": "Corporate Functions",
-          "postedDate": "Dec 2, 2026"
-        },
-        {
-          "title": "Business Development Manager & Portfolio Strategist - IPC WealthBusiness Development Manager & Portfolio Strategist - IPC Wealth",
-          "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Business-Development-Manager-&-Portfolio-Strategist-IPC-Wealth-ON-L4W-0E4/1462386933/",
-          "location": "Mississauga Ontario, ON, CA, L4W 0E4\n            \n                +1 more…",
-          "department": "Sales and Business Development",
-          "postedDate": "Dec 2, 2026"
         }
       ]
     },
@@ -243,8 +390,15 @@
       "id": "cibcmellon",
       "name": "CIBC Mellon",
       "url": "https://clients.njoyn.com/cl2/xweb/xweb.asp?clid=51330&page=joblisting",
-      "jobCount": 15,
+      "jobCount": 16,
       "jobs": [
+        {
+          "title": "View job details for J1126-0086",
+          "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0086&BRID=383784&SBDID=1",
+          "location": "Toronto",
+          "department": "Treasury",
+          "postedDate": "2026-12-08"
+        },
         {
           "title": "View job details for J1126-0199",
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0199&BRID=384358&SBDID=1",
@@ -356,1312 +510,31 @@
       "id": "alterna",
       "name": "Alterna Savings",
       "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/JobBoardView/LoadSearchResults",
-      "jobCount": 35,
-      "jobs": [
-        {
-          "title": "Personal Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=63dbacea-6f75-4730-bf4c-1550bb39e16a",
-          "location": "Mississauga, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Personal Banking Associate (Teller)",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=8105a4f4-d2c3-485f-9f3d-afe680a71ca2",
-          "location": "Markham, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Mgr, Reporting and Analytics",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=d42ce453-06eb-4c3b-91a5-f0a4861ae4d1",
-          "location": "Toronto, Ontario",
-          "department": "Audit/Compliance/Risk",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Community Business Banking Associate",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=b311e8b4-8907-4782-bfe9-609098afc424",
-          "location": "Toronto, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Community Business Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=80560c49-c929-4773-b69d-fff64c9d95a4",
-          "location": "Brampton, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Personal Banking Associate",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=a351ce82-9d2c-4e23-bfdc-3e4e48b4599c",
-          "location": "Toronto, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Personal Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=9c8ff04b-a99d-4bee-b26a-468be191b107",
-          "location": "Toronto, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Business Analyst-Digital",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=f732bd10-e29e-4f03-8bbb-74d21e80e693",
-          "location": "Toronto, Ontario",
-          "department": "Information Technology",
-          "postedDate": "2026-12-01"
-        },
-        {
-          "title": "Pension & Benefits Coordinator",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=dfa9b007-3900-4253-baff-3dfae9233551",
-          "location": "Ottawa, Ontario",
-          "department": "Human Resources",
-          "postedDate": "2026-11-30"
-        },
-        {
-          "title": "Member Service Representative",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=8b47f9d3-4321-469e-a0a6-c59671a9d84a",
-          "location": "Dryden, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Personal Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=869103ce-3df9-4a30-b19b-c7a95edccbe0",
-          "location": "Dryden, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Instructional Designer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=38bff44e-b165-4e50-a988-5978a5b7fc93",
-          "location": "Toronto, Ontario",
-          "department": "Human Resources",
-          "postedDate": "2026-11-25"
-        },
-        {
-          "title": "Member Service Representative (casual)",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=307de0c5-fd94-4671-bcae-a3a5d0d89808",
-          "location": "Toronto, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-11-25"
-        },
-        {
-          "title": "Team Lead, Member Engagement, Contact Centre",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=6d8fb544-4af8-4a63-b12b-8302f4982712",
-          "location": "Ottawa, Ontario",
-          "department": "Contact Centre",
-          "postedDate": "2026-11-24"
-        },
-        {
-          "title": "Service Desk Technician",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=151e80a6-3092-4c41-a65b-8bd5926f6b74",
-          "location": "Ottawa, Ontario",
-          "department": "Information Technology",
-          "postedDate": "2026-11-18"
-        },
-        {
-          "title": "Member Advice Specialist (Hybrid Banker)",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=154ca177-9b13-4a9b-a5d6-9e4db9180212",
-          "location": "Ottawa, Ontario",
-          "department": "Contact Centre",
-          "postedDate": "2026-11-16"
-        },
-        {
-          "title": "Senior Sales Reporting Analyst",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=826800b8-2be9-4531-a085-75fc254c5b8e",
-          "location": "Ottawa, Ontario",
-          "department": "Accounting/Finance/Treasury",
-          "postedDate": "2026-11-16"
-        },
-        {
-          "title": "Senior Technical Analyst",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=50c9966b-cff6-4a2a-8e0b-4b8eac7fe630",
-          "location": "Ottawa, Ontario",
-          "department": "Information Technology",
-          "postedDate": "2026-11-12"
-        },
-        {
-          "title": "Personal Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=3a513ff8-77ad-41ce-8ef2-b6c941753af0",
-          "location": "Toronto, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-11-10"
-        },
-        {
-          "title": "Personal Banking Advisor",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=982b011d-d09c-4bba-bb54-473fe0e49657",
-          "location": "Scarborough, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Credit Operations Representative (1 year Term)",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=bb4bf2af-964a-4dee-b8ff-e75a6977c09f",
-          "location": "Ottawa, Ontario",
-          "department": "Banking Operations",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Personal Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=166ef1ab-a85b-4242-94d5-4b1ed25aee24",
-          "location": "Scarborough, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Personal Banking Associate (Hybrid)",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=e023a57c-a6b4-46fc-abbe-13fa0901970a",
-          "location": "Innisfil, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-11-05"
-        },
-        {
-          "title": "Virtual Advisor, Wealth Desk",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=fe523745-ac26-4315-b3fb-bfefce4ca717",
-          "location": "Toronto, Ontario",
-          "department": "Wealth Management",
-          "postedDate": "2026-11-05"
-        },
-        {
-          "title": "Personal Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=e948d825-2573-4ec9-89a5-038c94f01b42",
-          "location": "Ottawa, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-10-26"
-        },
-        {
-          "title": "Member Service Representative (Casual)",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=19fc293b-7ee9-4afc-aeab-52ca98cb016b",
-          "location": "Stouffville, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-10-26"
-        },
-        {
-          "title": "Marketing Specialist",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=4b0868a3-3523-444b-a3b8-c3714564dc12",
-          "location": "Toronto, Ontario",
-          "department": "Marketing",
-          "postedDate": "2026-10-20"
-        },
-        {
-          "title": "Operational Risk & Controls Manager",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=c3d0013e-1d6d-4057-b4c3-8a5fd0891e4f",
-          "location": "Ottawa, Ontario",
-          "department": "Corporate",
-          "postedDate": "2026-10-14"
-        },
-        {
-          "title": "Technical Product Manager - Digital Channel Applications",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=a0219139-fead-4810-a6b0-d689695c027f",
-          "location": "Toronto, Ontario",
-          "department": "Information Technology",
-          "postedDate": "2026-10-08"
-        },
-        {
-          "title": "Member Service Representative",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=77ba954f-8f28-4730-a141-79fca8537979",
-          "location": "Brampton, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "AML/ATF Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=b058eb66-9635-484e-83f3-93c19b5dbe44",
-          "location": "Toronto, Ontario",
-          "department": "Audit/Compliance/Risk",
-          "postedDate": "2026-09-25"
-        },
-        {
-          "title": "Personal Banking Associate",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=53385470-01f4-4b6a-a97e-21a89d84c871",
-          "location": "Toronto, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-09-25"
-        },
-        {
-          "title": "Personal Banking Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=2f0d4592-0215-43b0-87ed-11d3429895c7",
-          "location": "Toronto, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-08-17"
-        },
-        {
-          "title": "Commercial  Services Support Officer",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=acf2f641-011e-4711-861f-d335468c0d1d",
-          "location": "Ottawa, Ontario",
-          "department": "Commercial Services",
-          "postedDate": "2026-08-05"
-        },
-        {
-          "title": "Mortgage Banker",
-          "url": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=2dc1f1bd-b9ef-453c-b1f9-d14cab6142fa",
-          "location": "Mississauga, Ontario",
-          "department": "Retail Branches",
-          "postedDate": "2026-04-06"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 403"
     },
     {
       "id": "meridian",
       "name": "Meridian",
       "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/JobBoardView/LoadSearchResults",
-      "jobCount": 60,
-      "jobs": [
-        {
-          "title": "Assistant Branch Manager - Full-Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=1e669278-78c8-410b-9041-b9bd51c5e410",
-          "location": "Brampton, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Financial Services Associate - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=984f91ca-cbe7-4cb9-89b2-f7d8cde59fdc",
-          "location": "Brampton, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Senior Enterprise Security Architect",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=5bde6f37-2528-428e-9704-f5c01dca7d33",
-          "location": "Etobicoke, Ontario",
-          "department": "IT",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Member Services Representative - Part Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=62a99b41-2472-4d93-bc20-303f98b82b48",
-          "location": "Niagara Falls, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Specialist, Social Content & Discoverability",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=4497a251-a377-43ce-8835-e0a72daa382c",
-          "location": "Etobicoke, Ontario",
-          "department": "Marketing",
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Director, Distribution & Activation",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=79e1e7e4-9655-45fc-ae10-1bb26ac97b88",
-          "location": "Etobicoke, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Director, Advisor Experience",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=56b179ac-9c0b-421a-8a07-e0aa676330b7",
-          "location": "Etobicoke, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Financial Services Associate - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=45499b51-4bb7-4429-ab4a-90e1c2c951e1",
-          "location": "Richmond Hill, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-25"
-        },
-        {
-          "title": "Member Services Representative - Part Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=2f887c23-89f0-436f-b335-6233213ed4ba",
-          "location": "Pembroke, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-25"
-        },
-        {
-          "title": "Financial Services Representative - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=45efa09c-ab46-419c-b460-0954bf03ed96",
-          "location": "Guelph, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-24"
-        },
-        {
-          "title": "Financial Planner, Wealth Advice Centre (Remote)",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=e788d933-cce9-4293-a889-7913eebbe38b",
-          "location": "Toronto, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-11-24"
-        },
-        {
-          "title": "Financial Services Representative - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=d4afb26e-0333-46dd-8b2a-f4bfcace869a",
-          "location": "St Catharines, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Financial Services Representative - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=fbd16b45-ba2b-445a-8ece-0d6f65d08223",
-          "location": "Niagara Falls, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Member Services Representative - Part Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=2f3bf0eb-0b9a-4945-80c8-d94adff4d898",
-          "location": "St Catharines, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-18"
-        },
-        {
-          "title": "Senior Talent Acquisition Partner (12 Month Contract)",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=8b2dccd7-33e6-4cae-afab-c25164e98cad",
-          "location": "Etobicoke, Ontario",
-          "department": "Human Resources",
-          "postedDate": "2026-11-18"
-        },
-        {
-          "title": "Financial Services Representative - Full Time - 12 Month Contract",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=3dce0a51-23ca-46a9-991d-caf3d21a8a94",
-          "location": "Fonthill, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-18"
-        },
-        {
-          "title": "Assistant Branch Manager - Full-Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=b2a8a5c5-62d9-4316-a1a1-400d295ec712",
-          "location": "Owen Sound, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-16"
-        },
-        {
-          "title": "Creative Production & Storytelling Manager",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=c222bfea-bad5-40fc-9338-f38b5cae80cf",
-          "location": "St Catharines, Ontario",
-          "department": "Marketing",
-          "postedDate": "2026-11-16"
-        },
-        {
-          "title": "Facilities Coordinator",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=5b9e6639-3e4c-4fc5-96ec-3aa2f904d3eb",
-          "location": "Etobicoke, Ontario",
-          "department": "Operations",
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Member Services Representative - Part Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=bfd5fbc9-cc29-4803-a8e0-5a7fe5662dd4",
-          "location": "Beamsville, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-12"
-        },
-        {
-          "title": "Sales and Advice Effectiveness Specialist, Retail",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=d3e377f7-a129-439f-93a3-2072e5aff464",
-          "location": "Etobicoke, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-10"
-        },
-        {
-          "title": "Data and Artificial Intelligence Winter Student",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1",
-          "location": "Etobicoke, Ontario",
-          "department": "Enterprise Analytics",
-          "postedDate": "2026-11-10"
-        },
-        {
-          "title": "Member Services Representative - Part Time - 18 Month Contract",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=64cc78ee-3709-44df-bad7-e0445a18fc00",
-          "location": "Kincardine, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-10"
-        },
-        {
-          "title": "Financial Services Representative - Full Time - 18 Month Contract",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=5c9fd7e6-719a-4ca9-8db4-12e608f81c78",
-          "location": "Owen Sound, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-10"
-        },
-        {
-          "title": "Branch Manager III - Speedvale Branch",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=63f1739c-7320-4596-8c23-9a9b37fcb419",
-          "location": "Guelph, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Financial Services Associate - Full Time - 18 Month Contract",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=0bbaa5ea-8858-4fdb-ba73-c6ecc48d61e8",
-          "location": "Cambridge, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Financial Services Representative - Part Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=bcd65f55-881e-45f7-b2bc-a642802e56f7",
-          "location": "Kanata, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Licensed Financial Services Associate - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=2a7bb38b-2155-4ce4-b6fd-404c147f5ccf",
-          "location": "Port Colborne, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Relationship Manager/Senior Relationship Manager",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=614bf67f-d9b3-419a-8ad0-569a007be567",
-          "location": "London, Ontario",
-          "department": "Business Banking",
-          "postedDate": "2026-11-08"
-        },
-        {
-          "title": "Director, Commercial Services",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=a55f4900-99f5-45f5-b0b7-5f61bb8aa74b",
-          "location": "London, Ontario",
-          "department": "Business Banking",
-          "postedDate": "2026-11-08"
-        },
-        {
-          "title": "Commercial Analyst",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=0441a1a4-139a-43e7-91e5-5d92617ec35c",
-          "location": "St Catharines, Ontario",
-          "department": "Business Banking",
-          "postedDate": "2026-11-08"
-        },
-        {
-          "title": "Senior Small Business Advisor",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=b3ad5163-88f4-43b6-81e5-5622c15f424a",
-          "location": "Barrie, Ontario",
-          "department": "Business Banking",
-          "postedDate": "2026-11-06"
-        },
-        {
-          "title": "Corporate Communications Specialist",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=357b9222-162f-4f92-a0c7-2eb2728a33e7",
-          "location": "Etobicoke, Ontario",
-          "department": "Communications",
-          "postedDate": "2026-11-06"
-        },
-        {
-          "title": "Advisor Experience Specialist",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=8383ba8f-5ba8-408f-bce8-14d6afb21de3",
-          "location": "Etobicoke, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-11-05"
-        },
-        {
-          "title": "Assistant Branch Manager – Clair & Gordon, Guelph",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=2d693fc7-242a-4c66-bf6c-558bc542ae5e",
-          "location": "Guelph, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-05"
-        },
-        {
-          "title": "Senior Release Engineer",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=720b708e-aa86-4dd9-b69b-57ac77127b19",
-          "location": "St Catharines, Ontario",
-          "department": "IT",
-          "postedDate": "2026-11-05"
-        },
-        {
-          "title": "Credit Condition Fulfillment Representative - Full Time - 8 Month Contract",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=63667104-fba5-4a93-a2a5-d4498c4b2114",
-          "location": "St Catharines, Ontario",
-          "department": "Operations",
-          "postedDate": "2026-11-04"
-        },
-        {
-          "title": "Commercial Analyst",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ad540eea-d813-4afa-8a3b-4281357523d0",
-          "location": "Guelph, Ontario",
-          "department": "Business Banking",
-          "postedDate": "2026-11-03"
-        },
-        {
-          "title": "Senior Software Developer",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=628d0ca8-bdba-4d72-abf4-86ee7a56f3ce",
-          "location": "St Catharines, Ontario",
-          "department": "IT",
-          "postedDate": "2026-11-03"
-        },
-        {
-          "title": "Financial Services Representative - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=f9024b42-4635-4b01-b3e7-7f0b56c17461",
-          "location": "Orillia, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-03"
-        },
-        {
-          "title": "Financial Services Associate - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=228adbba-a977-4f37-9330-fc7dc498c0f2",
-          "location": "Fort Erie, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-11-02"
-        },
-        {
-          "title": "Member Services Representative - Part Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ff30e1f0-69ca-41fc-ab8e-01f8e58f328d",
-          "location": "Penetanguishene, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-10-30"
-        },
-        {
-          "title": "Branch Manager II - Ancaster",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=8f92ec06-92c9-47db-a48d-00a38bad19c9",
-          "location": "Ancaster, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-10-30"
-        },
-        {
-          "title": "Assistant Manager, Wealth Sales Support",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=77586931-f9e1-48a1-8c58-39fb163a891e",
-          "location": "St Catharines, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-10-27"
-        },
-        {
-          "title": "Relationship Manager",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=fe313456-45e5-43e6-bd09-8bacad1a101d",
-          "location": "Guelph, Ontario",
-          "department": "Business Banking",
-          "postedDate": "2026-10-16"
-        },
-        {
-          "title": "Infrastructure Operations Specialist",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=671038c0-e745-42e8-ab12-72e3378aa440",
-          "location": "St Catharines, Ontario",
-          "department": "IT",
-          "postedDate": "2026-10-14"
-        },
-        {
-          "title": "Regional Vice President Wealth",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=82babe24-ea2c-4ee3-8d9e-34ee1bec24cc",
-          "location": "Etobicoke, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-10-08"
-        },
-        {
-          "title": "Member Services Representative - Part Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=5d9a1afe-a2cd-4126-a320-74dcbf3b6123",
-          "location": "Orillia, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-10-06"
-        },
-        {
-          "title": "Financial Services Associate - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=449d727d-07ea-4716-a309-27efe698314c",
-          "location": "Bramalea, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "Financial Services Associate - Full Time - 15 Month Contract",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=b2ccf769-5135-4ed0-9213-cf684a7b6f02",
-          "location": "Hamilton, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-09-25"
-        },
-        {
-          "title": "Senior Financial Planner - West London",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=b8fc0f86-6ba6-43dd-ae7b-59a68b7d5d05",
-          "location": "London, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-09-22"
-        },
-        {
-          "title": "Financial Services Associate - Full Time",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=3bd89046-a1d0-434f-940a-e4ce37cd716e",
-          "location": "Fergus, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-09-04"
-        },
-        {
-          "title": "Financial Services Representative - Full Time - 12 Month Contract",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=756f4275-35d5-4462-bad2-9870a96cef0c",
-          "location": "Hamilton, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-09-04"
-        },
-        {
-          "title": "Senior Commercial Analyst",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=65d855ac-f1c6-46ae-bbed-f04ca2c83b89",
-          "location": "Barrie, Ontario",
-          "department": "Business Banking",
-          "postedDate": "2026-08-07"
-        },
-        {
-          "title": "Relationship Manager",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=524698ab-ed47-4bae-a6f8-a9f011f13939",
-          "location": "Barrie, Ontario",
-          "department": "Business Banking",
-          "postedDate": "2026-08-07"
-        },
-        {
-          "title": "Join Our Talent Community! Financial Services Associate - Guelph Retail Branches",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=db6d34b5-0ce2-4e4a-bfb6-cd1afce132a5",
-          "location": "Guelph, Ontario",
-          "department": "Retail",
-          "postedDate": "2026-07-30"
-        },
-        {
-          "title": "Future Opportunities - Investment Specialists/Financial Planners - Simcoe County",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=b3720b9f-a977-4229-8b0a-40f5181cb73f",
-          "location": "Owen Sound, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-07-24"
-        },
-        {
-          "title": "Senior Financial Planner",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=fdd45d57-cf3a-4a24-93fc-1d8c1a4557e0",
-          "location": "Guelph, Ontario",
-          "department": "Wealth",
-          "postedDate": "2026-07-16"
-        },
-        {
-          "title": "Senior CRM Software Developer",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=cb36489d-d66b-4ad6-b495-6303c42d7d69",
-          "location": "Etobicoke, Ontario",
-          "department": "IT",
-          "postedDate": "2026-07-16"
-        },
-        {
-          "title": "Join Our Talent Community! Financial Services Associate - Contact Centre",
-          "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=7dd3992b-fc37-422c-9489-207caf9b6bd6",
-          "location": "St Catharines, Ontario",
-          "department": "Contact Centre",
-          "postedDate": "2025-10-03"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 403"
     },
     {
       "id": "cooperators",
       "name": "Cooperators",
       "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/JobBoardView/LoadSearchResults",
-      "jobCount": 88,
-      "jobs": [
-        {
-          "title": "Claims Client Service Representative",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=d6986d69-201b-4e88-b039-bf0737eaf8f6",
-          "location": "Calgary, Alberta",
-          "department": "Claims",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "UX Designer (Temporary-12 months)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f8f66c32-e8d8-4540-b977-5b509cab5df1",
-          "location": "Guelph, Ontario",
-          "department": "Client Experience, Digital & Marketing",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Data Scientist",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=b378352f-7060-41a4-949c-dc5cd04e326d",
-          "location": "Montreal, Quebec",
-          "department": "Business Intelligence",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Financial Services Independent Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f6feac5e-e9ec-4bd4-a210-0fafa425835e",
-          "location": "Edmonton, Alberta",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Commercial Insurance Advisor (Independent)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=daa8c825-427a-49af-90c3-2696c63beb98",
-          "location": "Edmonton, Alberta",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Financial Services Independent Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=71246406-4765-4a53-abbf-90684ced997a",
-          "location": "Vancouver, British Columbia",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Financial Services Independent Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=fffea06b-cc32-41cf-ba8f-95b8213d1d2b",
-          "location": "Calgary, Alberta",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Financial Services Independent Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=e32d9a74-560c-4d9e-913a-76c5e4901637",
-          "location": "Hamilton, Ontario",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Financial Services Independent Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=5bd7d41f-174d-4c0d-a817-51db10fcbec9",
-          "location": "Toronto, Ontario",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Financial Services Independent Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=77c5a2c7-5544-4f27-b4ac-00004b2eb7e4",
-          "location": "Burnaby, British Columbia",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Commercial Insurance Advisor (Independent)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=9b29c4ba-5cf5-4eee-9620-5c5c7a20110d",
-          "location": "Vancouver, British Columbia",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Financial Services Independent Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=21347f05-242d-493a-a9a7-44c83fed9d10",
-          "location": "Laval, Quebec",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Financial Services Independent Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=7de4490f-ab3d-4ecf-a9ec-826f38e01a6c",
-          "location": "Mississauga, Ontario",
-          "department": "Agent/Business Owner",
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Communications Specialist (Temporary-12 months)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=799e054c-9c94-4711-9f23-93b8e9cd0f1f",
-          "location": "Guelph, Ontario",
-          "department": "Client Experience, Digital & Marketing",
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Brand Marketing Consultant (Temporary-12 months)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=3e12628f-04d7-4f9e-a592-044d1193c97d",
-          "location": "Toronto, Ontario",
-          "department": "Client Experience, Digital & Marketing",
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Financial Advisor Trainee",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f0b1c69e-a6e8-4ce5-aec8-814839212f8f",
-          "location": "Barrie, Ontario",
-          "department": "Sales",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Senior Field Consultant – Wealth",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=6926f6ab-68e9-4beb-b543-c1b8e2daf5c7",
-          "location": "Ottawa, Ontario",
-          "department": "Client Service",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Senior Internal Auditor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=7f3cb2e7-ace4-48a8-8233-7fe8e9929777",
-          "location": "Guelph, Ontario",
-          "department": "Finance",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Internal Auditor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=1fed55ce-1856-4bb3-86cb-1e058155fc08",
-          "location": "Burlington, Ontario",
-          "department": "Finance",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Senior Audit Consultant",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=066cfb05-ce10-4ed1-9a40-dd67acb66c9b",
-          "location": "Guelph, Ontario",
-          "department": "Finance",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Associate Insurance Advisor (Home & Auto)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=d6045dd1-3fd5-4120-9aba-53414f7f3074",
-          "location": "Toronto, Ontario",
-          "department": "Sales",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Associate Financial Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f34c0068-e5eb-48f3-baf7-b91d4dd7950f",
-          "location": "Toronto, Ontario",
-          "department": "Sales",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Senior Product Specialist, Special Lines - Commercial Auto",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=12bd1bde-82f5-4b7f-ad7d-52775a20497b",
-          "location": "Moncton, New Brunswick",
-          "department": "Pricing & Product Support - Cross Func./Other",
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Administrative Coordinator",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=fb7b80b6-e593-49db-9351-bc1ea30e2f0f",
-          "location": "Laval, Quebec",
-          "department": "Administrative Support - Cross Func./Other",
-          "postedDate": "2026-12-03"
-        },
-        {
-          "title": "Digital Analytics Implementation Consultant",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=1e67588c-7366-4504-b7e2-7c28f622cad6",
-          "location": "Guelph, Ontario",
-          "department": "Client Experience, Digital & Marketing",
-          "postedDate": "2026-12-03"
-        },
-        {
-          "title": "Appraiser II, Field",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=60bd1f17-2235-4c5d-8866-faea1b6c049d",
-          "location": "Ottawa, Ontario",
-          "department": "Claims",
-          "postedDate": "2026-12-03"
-        },
-        {
-          "title": "Spécialiste en acquisition de cabinets de courtage en assurance de dommages | P&C Broker Acquisition Consultant (12 Month Contract)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=0a6e6da1-520c-4d6a-ae12-50f2bae7f4c2",
-          "location": "Quebec",
-          "department": "Client Service",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Marketing Coordinator (Temporary-12 months)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=58abd5f0-8cf8-4bf1-b09c-1bc0fc108956",
-          "location": "Guelph, Ontario",
-          "department": "Marketing & Communications",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Expert en sinistres interne I ADP  2026-11-09 15:07:22",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=18d5dda9-de1f-4968-a28c-2eb05acb7d72",
-          "location": "Laval, Quebec",
-          "department": "Claims",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Expert en sinistres I QC",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=b06f03ac-eecd-4279-b485-364eda96c0a5",
-          "location": "Laval, Quebec",
-          "department": "Claims",
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Digital Product Manager (Temporary-12 months)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=0c190038-e491-460e-a064-673fb2ae8f52",
-          "location": "Guelph, Ontario",
-          "department": "Product Mgmt/Ownership - Cross Func./Other",
-          "postedDate": "2026-12-01"
-        },
-        {
-          "title": "Field Consultant – Life & Wealth",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f73b2c79-7c1f-42c7-b90c-8fe0b13e631a",
-          "location": "British Columbia",
-          "department": "Client Service",
-          "postedDate": "2026-12-01"
-        },
-        {
-          "title": "Alternate Markets Consultant",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=6d5917e4-be26-435e-b8ec-431aaf9e18d2",
-          "location": "Calgary, Alberta",
-          "department": "Client Service",
-          "postedDate": "2026-12-01"
-        },
-        {
-          "title": "Client Service Representative (Bilingual)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=76354b40-4168-4115-ba74-caeb371d3fd9",
-          "location": "Moncton, New Brunswick",
-          "department": "Client Service",
-          "postedDate": "2026-12-01"
-        },
-        {
-          "title": "Disability Case Manager II",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f5de3d76-c126-438c-9d0b-73f7202aee2d",
-          "location": "Canada Other",
-          "department": "Claims",
-          "postedDate": "2026-12-01"
-        },
-        {
-          "title": "Disability Case Manager I",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=9a25557b-b130-4d7d-8997-02b14036f371",
-          "location": "Canada Other",
-          "department": "Claims",
-          "postedDate": "2026-12-01"
-        },
-        {
-          "title": "Associate Business Rating Analyst",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=adbc8d94-c9de-4f68-8f17-ea395cad5f71",
-          "location": "Quebec",
-          "department": "Pricing & Product Support - Cross Func./Other",
-          "postedDate": "2026-12-01"
-        },
-        {
-          "title": "Digital Analytics Consultant (Temporary-12 months)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=84a254bb-7b5d-4a4c-ba29-32845aebe5e4",
-          "location": "Guelph, Ontario",
-          "department": "Client Experience, Digital & Marketing",
-          "postedDate": "2026-11-30"
-        },
-        {
-          "title": "Claims Client Service Representative",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=7472c26b-36ea-414d-bac3-df6422cbb009",
-          "location": "Laval, Quebec",
-          "department": "Claims",
-          "postedDate": "2026-11-30"
-        },
-        {
-          "title": "Marketing Specialist -(Temporary 6 months)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=4a82a675-4a11-4c1a-a2f6-8f644df7334e",
-          "location": "Montreal, Quebec",
-          "department": "Client Experience, Digital & Marketing",
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Underwriter, Personal Lines (Bilingual required)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=6fededd4-0b27-45b4-b385-ccd63b4a01df",
-          "location": "Moncton, New Brunswick",
-          "department": "Underwriting",
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Senior Talent Acquisition Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=210eb981-2231-4b74-b931-79145e842c33",
-          "location": "Calgary, Alberta",
-          "department": "Human Resources",
-          "postedDate": "2026-11-25"
-        },
-        {
-          "title": "Associate Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=ddb22c18-a333-4ef6-a5ff-afe1336b39e1",
-          "location": "Truro, Nova Scotia",
-          "department": "Client Service",
-          "postedDate": "2026-11-24"
-        },
-        {
-          "title": "Financial Advisor Trainee",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=4dfa07fe-d562-4f4d-a9fb-5a206fceb9ac",
-          "location": "Walkerton, Ontario",
-          "department": "Other",
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Senior Investigator",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=ffd22f80-0710-4a09-adb5-bdd5dd42d114",
-          "location": "Calgary, Alberta",
-          "department": "Claims",
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Associate Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=12e2442c-e257-4281-8fdc-3bd94fbb90aa",
-          "location": "EDMUNDSTON, New Brunswick",
-          "department": "Client Service",
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Licensed Insurance Associate",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=154a3ee0-5e9e-4629-b175-acf1928a1d34",
-          "location": "Tracadie-Sheila, New Brunswick",
-          "department": "Client Service",
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Senior Systems Developer - Salesforce (Temp Full-Time - 12 mths)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=0befff4b-4c7a-44f9-a4ca-e9a33687145b",
-          "location": "Guelph, Ontario",
-          "department": "Information Technology",
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Data Integration Specialist",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=2e932efc-6ccf-46ac-acff-08d1bb7a7cc5",
-          "location": "Guelph, Ontario",
-          "department": "Business Intelligence",
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Client service consultant",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=3a9db282-664d-408a-9993-e4eb825bd834",
-          "location": "Québec, Quebec",
-          "department": "Client Service",
-          "postedDate": "2026-11-18"
-        },
-        {
-          "title": "Data Scientist",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=f176894d-ecdd-47c5-9340-cedc77c4a453",
-          "location": "Montreal, Quebec",
-          "department": "Actuarial",
-          "postedDate": "2026-11-17"
-        },
-        {
-          "title": "New Business Administrator",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=51954d51-d436-40ba-a4d7-d9c9d11d47e8",
-          "location": "Regina, Saskatchewan",
-          "department": "Client Service",
-          "postedDate": "2026-11-16"
-        },
-        {
-          "title": "Senior Actuarial Consultant, Pricing Lead",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=4e4ee180-9b04-4670-8b91-a8bb98188202",
-          "location": "Guelph, Ontario",
-          "department": "Actuarial",
-          "postedDate": "2026-11-16"
-        },
-        {
-          "title": "Claims Representative II",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=9e9718d9-0b8d-490d-a970-31e9d362cc2a",
-          "location": "Laval, Quebec",
-          "department": "Claims",
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Customer Service Representative",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=eb8b7eec-b23b-4495-a2c8-8a13cea8afc9",
-          "location": "Caplan, Quebec",
-          "department": "Client Service",
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Commercial Insurance Specialist",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=2fdda4e6-e962-415c-82d0-9b559985d5aa",
-          "location": "Québec, Quebec",
-          "department": "Sales",
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Commercial Insurance Specialist",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=57ffde37-706e-4879-859b-ce4e8e01d497",
-          "location": "Gatineau, Quebec",
-          "department": "Sales",
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Commercial Insurance Specialist",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=61de575d-b26e-4866-9854-501b55a16065",
-          "location": "Vaudreuil-Dorion, Quebec",
-          "department": "Sales",
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Commercial Insurance Specialist",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=4c8acd4f-d092-4680-b0f0-1c36611ee33a",
-          "location": "Brossard, Quebec",
-          "department": "Sales",
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Commercial Insurance Specialist",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=ac2906bc-742b-4a28-b75a-6f44a3f899a8",
-          "location": "Laval, Quebec",
-          "department": "Sales",
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Actuarial Consultant",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=eb4a1f0a-683f-41b9-99ab-f55c40fc769a",
-          "location": "Toronto, Ontario",
-          "department": "Actuarial",
-          "postedDate": "2026-11-10"
-        },
-        {
-          "title": "Senior Sales Specialist (Life Insurance and Mutual Funds)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=8c5aefb3-892e-4799-800b-3b6b8b03d387",
-          "location": "Mississauga, Ontario",
-          "department": "Sales",
-          "postedDate": "2026-11-04"
-        },
-        {
-          "title": "Associate Insurance Advisor II",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=ad6c5739-8ffd-4407-adc5-4a4ed150e2f9",
-          "location": "Cheticamp, Nova Scotia",
-          "department": "Sales",
-          "postedDate": "2026-11-03"
-        },
-        {
-          "title": "Print & Document Services Clerk",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=6a166c7a-4e91-4401-a267-952bb0832688",
-          "location": "Regina, Saskatchewan",
-          "department": "Member Relations & Corporate Services",
-          "postedDate": "2026-11-03"
-        },
-        {
-          "title": "Associate Insurance Advisor II",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=afada463-f442-4024-ae57-d34546db3b53",
-          "location": "West Kelowna, British Columbia",
-          "department": "Client Service",
-          "postedDate": "2026-10-30"
-        },
-        {
-          "title": "Senior Regional Sales Consultant- Life Insurance (External Wholesaler)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=fb222a20-f26d-464a-8660-ba7896fe91c4",
-          "location": "Calgary, Alberta",
-          "department": "Sales",
-          "postedDate": "2026-10-29"
-        },
-        {
-          "title": "Associate Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=0a03fab6-4546-407f-bdb0-88c15545f1dd",
-          "location": "Yellowknife, Northwest Territories",
-          "department": "Client Service",
-          "postedDate": "2026-10-27"
-        },
-        {
-          "title": "Actuarial Consultant",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=4420d579-ad4c-43cd-b6ee-786d72316cff",
-          "location": "Quebec, Quebec",
-          "department": "Actuarial",
-          "postedDate": "2026-10-26"
-        },
-        {
-          "title": "Associate Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=167ce146-a0d8-42ac-b636-2f2750da09e6",
-          "location": "Whitewood, Saskatchewan",
-          "department": "Client Service",
-          "postedDate": "2026-10-26"
-        },
-        {
-          "title": "Associate Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=c810cedf-fbb1-41a7-8069-c5de9a686c54",
-          "location": "Bonnyville, Alberta",
-          "department": "Client Service",
-          "postedDate": "2026-10-26"
-        },
-        {
-          "title": "Assoc Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=c657988f-e128-44f5-b591-5b4f14695589",
-          "location": "KAMLOOPS, British Columbia",
-          "department": "Client Service",
-          "postedDate": "2026-10-26"
-        },
-        {
-          "title": "Senior Group Retirement and Savings Sales & Service Representative",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=eb05a7a1-ed3f-403d-903a-5885dbae9414",
-          "location": "Regina, Saskatchewan",
-          "department": "Client Service",
-          "postedDate": "2026-10-21"
-        },
-        {
-          "title": "Sr Actuarial Analyst",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=76fbc1ae-7df5-42e9-85f1-e1a797eceeb3",
-          "location": "Guelph, Ontario",
-          "department": "Actuarial",
-          "postedDate": "2026-10-09"
-        },
-        {
-          "title": "Financial Advisor Trainee",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=acba4d02-8bb3-4f3e-a96c-c6a9941246f7",
-          "location": "Toronto, Ontario",
-          "department": "Other",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "Financial Advisor Trainee",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=2debc340-66ef-4dc8-b260-813ff659bbc9",
-          "location": "Clarington, Ontario",
-          "department": "Sales",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "Financial Advisor Trainee",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=7d5bc6f1-32fe-434f-8e5b-4199d6c41f9e",
-          "location": "Aurora, Ontario",
-          "department": "Other",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "Financial Advisor Trainee",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=229d7ce4-cda5-42ee-a6c6-c934d67ecbb1",
-          "location": "Oshawa, Ontario",
-          "department": "Other",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "Financial Advisor Trainee",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=e95af52d-56d9-48b6-b68a-d47bf5f4906c",
-          "location": "Moncton, New Brunswick",
-          "department": "Other",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "Financial Advisor Trainee",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=aa770be5-1344-4b14-b4cd-38516c3f7c80",
-          "location": "Peterborough, Ontario",
-          "department": "Sales",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "Associate Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=ad77a566-47f4-438c-a730-23efbb54b796",
-          "location": "Victoria, British Columbia",
-          "department": "Client Service",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "Associate Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=d310cac2-17ad-40ea-a303-598411debbad",
-          "location": "Spirit River, Alberta",
-          "department": "Client Service",
-          "postedDate": "2026-10-02"
-        },
-        {
-          "title": "Financial Advisor Trainee (Calgary)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=0b9e473e-fec5-4aab-a237-12846b5ecb96",
-          "location": "Calgary, Alberta",
-          "department": "Other",
-          "postedDate": "2026-10-01"
-        },
-        {
-          "title": "Financial Advisor Trainee (Victoria)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=e108d7ac-af40-4e60-bce3-c0ed65f6f194",
-          "location": "Victoria, British Columbia",
-          "department": "Other",
-          "postedDate": "2026-10-01"
-        },
-        {
-          "title": "Financial Advisor Trainee (Burnaby)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=79febc54-99d2-40fd-90eb-5f9cc1160c6f",
-          "location": "Burnaby, British Columbia",
-          "department": "Other",
-          "postedDate": "2026-10-01"
-        },
-        {
-          "title": "Bilingual Service Representative",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=5be28b5f-595a-4c2b-bf89-2b83de46dfcf",
-          "location": "Burlington, Ontario",
-          "department": "Client Service",
-          "postedDate": "2026-09-22"
-        },
-        {
-          "title": "Regional Sales Consultant (Internal Wholesaler)",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=af6883e6-dfe8-433f-a032-0f691436b4a8",
-          "location": "Calgary, Alberta",
-          "department": "Sales",
-          "postedDate": "2026-09-16"
-        },
-        {
-          "title": "Associate Insurance Advisor",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=3b9bf07a-b137-4369-84d0-70f9a18a82d6",
-          "location": "High Prairie, Alberta",
-          "department": "Client Service",
-          "postedDate": "2026-08-28"
-        },
-        {
-          "title": "Associate Insurance Advisor III",
-          "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=1d3187c9-7965-4608-bc2f-01dee8a2eee5",
-          "location": "Morinville, Alberta",
-          "department": "Sales",
-          "postedDate": "2026-06-24"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 403"
     },
     {
       "id": "igm",
       "name": "IGM",
       "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing_summary&resultType=XML",
-      "jobCount": 13,
+      "jobCount": 16,
       "jobs": [
         {
           "title": "Advisor, IG Wealth Connect (Quebec)",
@@ -1697,6 +570,20 @@
           "location": "Location\nAlberta|Ontario|Manitoba|Quebec|British Columbia|New Brunswick|Newfoundland & Labrador|North West Territories|Nova Scotia|Prince Edward Island|Saskatchewan|Yukon",
           "department": "General",
           "postedDate": "2026-12-04"
+        },
+        {
+          "title": "Bilingual Wealth Advisor (Mutual funds licensed) - Ottawa",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14390",
+          "location": "Location\nOntario",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
+        {
+          "title": "Coordinator Region Office Operations - Quebec Lebourgneuf",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14401",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-11-26"
         },
         {
           "title": "Coordinator, Region Office Operations - Sudbury, ON",
@@ -1753,6 +640,13 @@
           "location": "Location\nManitoba|Ontario",
           "department": "General",
           "postedDate": "2026-12-07"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Saint John, New Brunswick",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14410",
+          "location": "Location\nNew Brunswick",
+          "department": "General",
+          "postedDate": "2026-12-08"
         }
       ]
     },
@@ -1763,74 +657,74 @@
       "jobCount": 10,
       "jobs": [
         {
-          "title": "Alternative Ops Fund Accounting, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Berwyn-Pennsylvania/Alternative-Ops-Fund-Accounting--Associate-2_R-800013/apply",
-          "location": "Berwyn",
-          "department": "Other",
-          "postedDate": "2026-10-21"
+          "title": "Internal Sales Consultant, Officer - US Wealth",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Scottsdale/Internal-Sales-Consultant--Officer---US-Wealth_R-801265/apply",
+          "location": "Scottsdale",
+          "department": "Sales and Client Relationship",
+          "postedDate": "2026-11-18"
         },
         {
-          "title": "Alternative Ops Fund Accounting, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Berwyn-Pennsylvania/Alternative-Ops-Fund-Accounting--Associate-2_R-799883-1/apply",
-          "location": "Berwyn",
-          "department": "Other",
-          "postedDate": "2026-11-04"
-        },
-        {
-          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services - # 3",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services-----3_R-800158/apply",
-          "location": "Princeton",
-          "department": "Business Strategy and Project Management",
-          "postedDate": "2026-10-22"
-        },
-        {
-          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services #4",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services--4_R-800162/apply",
-          "location": "Princeton",
-          "department": "Business Strategy and Project Management",
-          "postedDate": "2026-10-22"
-        },
-        {
-          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services # 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services---2_R-800161-1/apply",
-          "location": "Princeton",
-          "department": "Business Strategy and Project Management",
-          "postedDate": "2026-10-22"
-        },
-        {
-          "title": "Fund Accounting & Administration, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Fund-Accounting---Administration--Associate-2_R-799885/apply",
-          "location": "Princeton",
-          "department": "Other",
-          "postedDate": "2026-10-29"
-        },
-        {
-          "title": "AI Systems Design Architect, Vice President",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/AI-Systems-Design-Architect--Vice-President_R-800989-1/apply",
-          "location": "Princeton",
-          "department": "Other",
-          "postedDate": "2026-11-17"
-        },
-        {
-          "title": "Infrastructure Operations (MSSQL Database) Senior Engineer - AVP",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Infrastructure-Operations--MSSQL-Database--Senior-Engineer--VP_R-794925/apply",
-          "location": "Princeton",
-          "department": "Information Technology",
-          "postedDate": "2026-10-13"
-        },
-        {
-          "title": "Software Engineering & Development Lead for Investment Accounting, Vice President, Onsite",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Software-Engineering---Development-Lead-for-Investment-Accounting--Vice-President--Onsite_R-794107/apply",
-          "location": "Princeton",
+          "title": "Software Engineering & Development Lead, Vice President, Onsite",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Irvine-California/Software-Engineering---Development-Lead--Vice-President--Onsite_R-795485-1/apply",
+          "location": "Irvine",
           "department": "Other",
           "postedDate": "2026-11-10"
         },
         {
-          "title": "Enterprise AI Integration Engineer, AVP",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/GHR-AI-Engineer---Agentic-Integrations--MCP---A2A---Python---APIs--AVP_R-790375/apply",
-          "location": "Princeton",
+          "title": "Senior Cobol Developer, Assistant Vice President",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Irvine-California/Senior-Software-Developer--Assistant-Vice-President_R-795394-1/apply",
+          "location": "Irvine",
           "department": "Other",
+          "postedDate": "2026-11-12"
+        },
+        {
+          "title": "Senior Quality Assurance (QA) Engineer, Officer",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Irvine-California/Software-Developer--Officer_R-795395-1/apply",
+          "location": "Irvine",
+          "department": "Other",
+          "postedDate": "2026-11-12"
+        },
+        {
+          "title": "Project Management Office Intern - Full-time Internship (Jan - June 2027)",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Irvine-California/Project-Management-Office-Intern---Full-time-Internship--Jan---June-2027-_R-801462/apply",
+          "location": "Irvine",
+          "department": "Internships and Development Programs",
           "postedDate": "2026-11-24"
+        },
+        {
+          "title": "Software Engineering & Development, Assistant Vice President",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Irvine-California/Software-Engineering---Development--Assistant-Vice-President_R-796397/apply",
+          "location": "Irvine",
+          "department": "Other",
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "AIS Fund accounting, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/AIS-Fund-accounting--Associate-2_R-799880/apply",
+          "location": "Sacramento",
+          "department": "Other",
+          "postedDate": "2026-11-04"
+        },
+        {
+          "title": "Core Operations, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-800217-1/apply",
+          "location": "Sacramento",
+          "department": "Other",
+          "postedDate": "2026-11-05"
+        },
+        {
+          "title": "Core Operations, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-801085-1/apply",
+          "location": "Sacramento",
+          "department": "Other",
+          "postedDate": "2026-11-17"
+        },
+        {
+          "title": "Core Operations, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-801229/apply",
+          "location": "Sacramento",
+          "department": "Other",
+          "postedDate": "2026-11-17"
         }
       ]
     },
@@ -1838,8 +732,43 @@
       "id": "raymondjames",
       "name": "Raymond James",
       "url": "https://raymondjames.taleo.net/careersection/1_ca/jobsearch.ftl?lang=en",
-      "jobCount": 81,
+      "jobCount": 85,
       "jobs": [
+        {
+          "title": "Administrative Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600743&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Victoria",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
+        {
+          "title": "Practice Management Consultant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600736&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
+        {
+          "title": "Senior Analyst, IT Security",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600744&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
+        {
+          "title": "Operations Business Analyst",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600737&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
+        {
+          "title": "Vice President, Client Partnerships - Solus Trust",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600729&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
         {
           "title": "Junior Graphic Designer",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600739&tz=GMT%2B00%3A00&tzname=UTC",
@@ -1879,13 +808,6 @@
           "title": "Senior Financial Advisor Assistant",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600733&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Waterloo",
-          "department": "General",
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "VP, Client Partnerships",
-          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600729&tz=GMT%2B00%3A00&tzname=UTC",
-          "location": "BC-Vancouver",
           "department": "General",
           "postedDate": "2026-12-08"
         },
@@ -2117,13 +1039,6 @@
           "title": "Tax Specialist, Tax Preparation Services (Contractor)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600654&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "BC-Vancouver",
-          "department": "General",
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Financial Advisor Assistant",
-          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600643&tz=GMT%2B00%3A00&tzname=UTC",
-          "location": "AB-Calgary",
           "department": "General",
           "postedDate": "2026-12-08"
         },
@@ -2373,6 +1288,13 @@
           "postedDate": "2026-12-08"
         },
         {
+          "title": "Investment Banking Analyst/Associate (Future Opportunities)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500244&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
+        {
           "title": "Adjoint(e) au conseiller, service de conseils en placement (réquisition perpétuelle)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403015&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "QC-Montréal",
@@ -2611,8 +1533,22 @@
       "id": "iawealth",
       "name": "IA Wealth",
       "url": "https://ia.ca/jobs/jobs-available",
-      "jobCount": 95,
+      "jobCount": 97,
       "jobs": [
+        {
+          "title": "Senior Education Strategist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028190",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
+        {
+          "title": "Bilingual Advisor Solutions Manager",
+          "url": "https://ia.ca/en/carrieres/job/JR10028145",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-08"
+        },
         {
           "title": "Senior Consultant, Advanced Underwriting",
           "url": "https://ia.ca/en/carrieres/job/JR10026129",
