@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T01:22:24.080Z",
+  "lastUpdated": "2026-12-10T11:08:18.086Z",
   "sources": [
     {
       "id": "sunlife",
@@ -45,9 +45,289 @@
       "id": "aviva",
       "name": "Aviva",
       "url": "https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/External/jobs",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 429"
+      "jobCount": 40,
+      "jobs": [
+        {
+          "title": "Senior Casualty Claims Specialist – Global Corporate and Specialty (GCS)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Oakville-ON-1335-North-Service-Road-East/Senior-Casualty-Claims-Specialist---Global-Corporate-and-Specialty--GCS-_R-173155",
+          "location": "2 Locations",
+          "department": "R-173155",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Market Data Manager",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Market-Data-Manager_R-175390-2",
+          "location": "London (UK)",
+          "department": "R-175390",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Loss Adjustor - West Yorkshire (Huddersfield/Bradford)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Home-Based-Other/Loss-Adjustor---West-Yorkshire--Huddersfield-Bradford-_R-175979-1",
+          "location": "Home Based Other",
+          "department": "R-175979",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Desk Appraiser - Building Damage",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Desk-Appraiser---Building-Damage_R-176395",
+          "location": "8 Locations",
+          "department": "R-176395",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Commercial Underwriter Auto ",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Oakville-ON-1335-North-Service-Road-East/Commercial-Underwriter-Auto-_R-176166",
+          "location": "Canada - Oakville ON 1335 North Service Road East",
+          "department": "R-176166",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Intermediate / Senior Underwriter, High Net Worth",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Intermediate---Senior-Underwriter--High-Net-Worth_R-171941",
+          "location": "4 Locations",
+          "department": "R-171941",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Intermediate Auto Claims Advisor/Adjuster (Toronto, ON - Hybrid)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Intermediate-Auto-Claims-Advisor-Adjuster--Toronto--ON---Hybrid-_R-174978",
+          "location": "Toronto",
+          "department": "R-174978",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Program Manager - Guidewire",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Program-Manager---Guidewire_R-176340",
+          "location": "Markham",
+          "department": "R-176340",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Senior Manager, Business Performance & Insights",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Manager--Business-Performance---Insights_R-176182",
+          "location": "2 Locations",
+          "department": "R-176182",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Customer Advisor",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Perth/Customer-Advisor_R-175946",
+          "location": "Perth",
+          "department": "R-175946",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Vice President, PI Change, Enablement and Operational Effectiveness",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Vice-President--PI-Change--Enablement-and-Organizational-Effectiveness_R-172637-1",
+          "location": "2 Locations",
+          "department": "R-172637",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Real Time Service Manager",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Norwich/Real-Time-Service-Manager_R-176039-2",
+          "location": "Norwich",
+          "department": "R-176039",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Vice President, Partnerships - Personal Insurance",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Vice-President--Partnerships---Personal-Insurance_R-176282",
+          "location": "2 Locations",
+          "department": "R-176282",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Home Claims Administrator",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Perth/Home-Claims-Administrator_R-175928",
+          "location": "Perth",
+          "department": "R-175928",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Data Systems Analyst",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Data-Systems-Analyst_R-176211",
+          "location": "Markham",
+          "department": "R-176211",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "DevOps & Architecture Manager",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/DevOps---Architecture-Manager_R-174894",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-174894",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Spécialiste en réclamations responsabilité civile",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Spcialiste-en-rclamations-responsabilit-civile_R-175987",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175987",
+          "postedDate": "Posted 5 Days Ago"
+        },
+        {
+          "title": "Underwriting Assistant",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Underwriting-Assistant_R-176221",
+          "location": "Toronto",
+          "department": "R-176221",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Underwriting Intern - Summer 2027",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/US---New-York/Underwriting-Intern---Summer-2027_R-176220",
+          "location": "US - New York",
+          "department": "R-176220",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Senior Data Engineering Manager (Snowflake, dbt & AWS)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Data-Engineering-Manager--Snowflake--dbt---AWS-_R-176205",
+          "location": "Markham",
+          "department": "R-176205",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Guidewire Developer - Rating / Pricing",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Guidewire-Rating-Developer_R-166858",
+          "location": "Markham",
+          "department": "R-166858",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Oracle Fusion Financials Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Finance-Technology-Platforms-Specialist_R-170957",
+          "location": "Markham",
+          "department": "R-170957",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Head of Sustainability",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Head-of-Sustainability_R-175374-1",
+          "location": "Markham",
+          "department": "R-175374",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "National Catastrophe Response Lead",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Calgary/National-Catastrophe-Response-Lead_R-176114",
+          "location": "3 Locations",
+          "department": "R-176114",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Actuarial Systems Development Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial-Modelling-Specialist_R-176110",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176110",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Actuarial Manager, Commercial Pricing",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Actuarial-Manager--GCS-Pricing_R-173170",
+          "location": "Markham",
+          "department": "R-173170",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Field Adjuster - Property Claims (Greater Toronto Area)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Ontario-Home-Office/Field-Adjuster---Property-Claims--Greater-Toronto-Area-_R-173703",
+          "location": "2 Locations",
+          "department": "R-173703",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Field Adjuster - Commercial Property Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Field-Adjuster---Commercial-Property-Claims_R-174612",
+          "location": "Toronto",
+          "department": "R-174612",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Front Line Manager – Property Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Ottawa-ON-2100-112-Kent-Street/Front-Line-Manager---Property-Claims_R-176142",
+          "location": "Canada - Ottawa ON 2100-112 Kent Street",
+          "department": "R-176142",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Field Adjuster - Property Claims (Greater Calgary Area)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Calgary/Field-Adjuster---Property-Claims--Greater-Calgary-Area-_R-172205",
+          "location": "2 Locations",
+          "department": "R-172205",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Vice President, Client Relationship Management - Global Corporate & Specialty",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Vice-President--Client-Relationship-Management---Global-Corporate---Specialty_R-176141",
+          "location": "2 Locations",
+          "department": "R-176141",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Customer Care Operations Specialist - Property Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Oakville-ON-1335-North-Service-Road-East/Senior-Customer-Care-Operations-Specialist---Property-Claims_R-176112-1",
+          "location": "2 Locations",
+          "department": "R-176112",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Senior M&A Underwriter",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Senior-M-A-Underwriter_R-172923-2",
+          "location": "London (UK)",
+          "department": "R-172923",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Intermediate/Senior Casualty Specialist - Bodily Injury Claims",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Intermediate-Senior-Casualty-Specialist---Bodily-Injury-Claims_R-171469-1",
+          "location": "3 Locations",
+          "department": "R-171469",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Quality & Operational Excellence Manager - Aviva AutoCare Centre",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Mississauga/Quality---Operational-Excellence-Manager---Aviva-AutoCare-Centre-_R-176053",
+          "location": "Mississauga",
+          "department": "R-176053",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Claims Analyst - Reinsurance",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Claims-Analyst---Reinsurance_R-174675",
+          "location": "2 Locations",
+          "department": "R-174675",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Actuarial Transformation Manager ",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial-Transformation-Manager-_R-176040",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176040",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Investment Director Equities",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Investment-Director-Equities_R-175713-3",
+          "location": "London (UK)",
+          "department": "R-175713",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Rédacteur(trice) production débutant - Assurance des entreprises B&A – Petites entreprises (nouvelles affaires)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Rdacteur-trice--production-dbutant---Assurance-des-entreprises-B-A---Petites-entreprises--nouvelles-affaires-_R-175926",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175926",
+          "postedDate": "Posted 10 Days Ago"
+        },
+        {
+          "title": "Rédacteur(trice) production intermédiaire – Assurance des entreprises B&A – Petites entreprises (nouvelles affaires)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Rdacteur-trice--production-intermdiaire---Assurance-des-entreprises-B-A---Petites-entreprises--nouvelles-affaires-_R-175927",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175927",
+          "postedDate": "Posted 10 Days Ago"
+        }
+      ]
     },
     {
       "id": "blackrock",
@@ -217,13 +497,6 @@
           "postedDate": "Dec 5, 2026"
         },
         {
-          "title": "Sr Service SpecialistSr Service Specialist",
-          "url": "https://jobs.canadalife.com/job/Toronto-Ontario-Sr-Service-Specialist-ON-M5G-1R8/1445204833/",
-          "location": "Toronto Ontario, ON, CA, M5G 1R8",
-          "department": "Customer Service and Administration",
-          "postedDate": "Dec 4, 2026"
-        },
-        {
           "title": "Bilingual Customer Service SpecialistBilingual Customer Service Specialist",
           "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-Customer-Service-Specialist-Queb/1454894233/",
           "location": "Montreal, Quebec, CA",
@@ -236,6 +509,13 @@
           "location": "Toronto Ontario, ON, CA, M5T 3M3",
           "department": "Digital Technology",
           "postedDate": "Dec 4, 2026"
+        },
+        {
+          "title": "Client Experience SpecialistClient Experience Specialist",
+          "url": "https://jobs.canadalife.com/job/Montreal-Client-Experience-Specialist-Queb/1463617933/",
+          "location": "Montreal, Quebec, CA\n            \n                +1 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 4, 2026"
         }
       ]
     },
@@ -243,7 +523,7 @@
       "id": "cibcmellon",
       "name": "CIBC Mellon",
       "url": "https://clients.njoyn.com/cl2/xweb/xweb.asp?clid=51330&page=joblisting",
-      "jobCount": 15,
+      "jobCount": 11,
       "jobs": [
         {
           "title": "View job details for J0926-0259",
@@ -321,34 +601,6 @@
           "location": "Toronto",
           "department": "Audit",
           "postedDate": "2026-12-10"
-        },
-        {
-          "title": "View job details for J0926-0138",
-          "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J0926-0138&BRID=382325&SBDID=1",
-          "location": "Toronto",
-          "department": "Human Resources",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "View job details for J1126-0191",
-          "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0191&BRID=384161&SBDID=1",
-          "location": "Toronto/Mississauga",
-          "department": "Fund Accounting",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "View job details for J1126-0056",
-          "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0056&BRID=384155&SBDID=1",
-          "location": "Toronto/Mississauga",
-          "department": "Financial Reporting and Tax",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "View job details for J1126-0218",
-          "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0218&BRID=384153&SBDID=1",
-          "location": "Toronto",
-          "department": "Client Experience",
-          "postedDate": "2026-12-10"
         }
       ]
     },
@@ -380,7 +632,7 @@
       "id": "igm",
       "name": "IGM",
       "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing_summary&resultType=XML",
-      "jobCount": 27,
+      "jobCount": 26,
       "jobs": [
         {
           "title": "Advisor, IG Wealth Connect (Quebec)",
@@ -509,13 +761,6 @@
           "postedDate": "2026-12-07"
         },
         {
-          "title": "Senior Specialist Trade Centre",
-          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14402",
-          "location": "Location\nManitoba|Quebec",
-          "department": "General",
-          "postedDate": "2026-12-03"
-        },
-        {
           "title": "Vice President Investment &amp; Program Portfolio Manager",
           "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14296",
           "location": "Location\nManitoba|Ontario",
@@ -580,74 +825,74 @@
       "jobCount": 10,
       "jobs": [
         {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-799016/apply",
-          "location": "Sacramento",
+          "title": "Associate Private Equity Accountant, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Atlanta-Georgia/Associate-Private-Equity-Accountant--Associate-2_R-799884/apply",
+          "location": "Atlanta",
           "department": "Other",
-          "postedDate": "2026-10-05"
+          "postedDate": "2026-11-16"
         },
         {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-798922/apply",
-          "location": "Sacramento",
-          "department": "Other",
-          "postedDate": "2026-10-05"
-        },
-        {
-          "title": "ETF Settlement, Officer",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/ETF-Settlement--Officer_R-801402-1/apply",
-          "location": "Sacramento",
-          "department": "Other",
-          "postedDate": "2026-11-25"
-        },
-        {
-          "title": "Client Manager, AVP  Investment Trading Software - Charles River Development",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Client-Manager--AVP--Investment-Trading---Charles-River-Development_R-787835/apply",
-          "location": "Sacramento",
+          "title": "RIA Regional Consultant - Great Lakes, VP II - State Street Investment Management",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Chagrin-Falls-Ohio/RIA-Regional-Consultant---Great-Lakes--VP-II---State-Street-Investment-Management_R-798972/apply",
+          "location": "OS OH",
           "department": "Sales and Client Relationship",
-          "postedDate": "2026-10-29"
+          "postedDate": "2026-10-05"
         },
         {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-798788/apply",
-          "location": "Sacramento",
+          "title": "Alternative Ops Fund Accounting, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Berwyn-Pennsylvania/Alternative-Ops-Fund-Accounting--Associate-2_R-800013/apply",
+          "location": "Berwyn",
           "department": "Other",
-          "postedDate": "2026-11-25"
+          "postedDate": "2026-10-21"
         },
         {
-          "title": "Alpha Portfolio Readiness, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Alpha-Portfolio-Readiness--Associate-2_R-795660-1/apply",
-          "location": "Sacramento",
-          "department": "Investment Operations",
-          "postedDate": "2026-12-09"
-        },
-        {
-          "title": "Alpha Portfolio Readiness, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Alpha-Portfolio-Readiness--Associate-2_R-795661-1/apply",
-          "location": "Sacramento",
-          "department": "Investment Operations",
-          "postedDate": "2026-12-09"
-        },
-        {
-          "title": "AIS Fund accounting, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/AIS-Fund-accounting--Associate-2_R-799880/apply",
-          "location": "Sacramento",
+          "title": "Alternative Ops Fund Accounting, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Berwyn-Pennsylvania/Alternative-Ops-Fund-Accounting--Associate-2_R-799883-1/apply",
+          "location": "Berwyn",
           "department": "Other",
           "postedDate": "2026-11-04"
         },
         {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-800217-1/apply",
-          "location": "Sacramento",
+          "title": "Private Equity, Fund Accounting & Administration, Senior Associate",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Kansas-City-Missouri/Private-Equity--Fund-Accounting---Administration--Senior-Associate_R-799826-1/apply",
+          "location": "Kansas City",
           "department": "Other",
-          "postedDate": "2026-11-05"
+          "postedDate": "2026-10-19"
         },
         {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-801085-1/apply",
-          "location": "Sacramento",
+          "title": "Private Credit, Fund Accounting & Administration, Officer",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Kansas-City-Missouri/Private-Credit--Fund-Accounting---Administration--Officer_R-800224/apply",
+          "location": "Kansas City",
           "department": "Other",
-          "postedDate": "2026-11-17"
+          "postedDate": "2026-10-24"
+        },
+        {
+          "title": "Private Credit, Fund Accounting & Administration, Senior Associate",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Kansas-City-Missouri/Private-Credit--Fund-Accounting---Administration--Senior-Associate_R-800221-2/apply",
+          "location": "Kansas City",
+          "department": "Other",
+          "postedDate": "2026-10-24"
+        },
+        {
+          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services - # 3",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services-----3_R-800158/apply",
+          "location": "Princeton",
+          "department": "Business Strategy and Project Management",
+          "postedDate": "2026-10-22"
+        },
+        {
+          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services #4",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services--4_R-800162/apply",
+          "location": "Princeton",
+          "department": "Business Strategy and Project Management",
+          "postedDate": "2026-10-22"
+        },
+        {
+          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services # 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services---2_R-800161-1/apply",
+          "location": "Princeton",
+          "department": "Business Strategy and Project Management",
+          "postedDate": "2026-10-22"
         }
       ]
     },
@@ -1449,7 +1694,7 @@
       "id": "iawealth",
       "name": "IA Wealth",
       "url": "https://ia.ca/jobs/jobs-available",
-      "jobCount": 98,
+      "jobCount": 93,
       "jobs": [
         {
           "title": "Technical Analysis, Learning Ecosystem",
@@ -1475,13 +1720,6 @@
         {
           "title": "Senior Education Strategist",
           "url": "https://ia.ca/en/carrieres/job/JR10028190",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Bilingual Advisor Solutions Manager",
-          "url": "https://ia.ca/en/carrieres/job/JR10028145",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-10"
@@ -1851,13 +2089,6 @@
           "postedDate": "2026-12-10"
         },
         {
-          "title": "Underwriting Consultant, Advanced Cases",
-          "url": "https://ia.ca/en/carrieres/job/JR10025648",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-10"
-        },
-        {
           "title": "Manager, IT Service Delivery – Group Savings and Retirement",
           "url": "https://ia.ca/en/carrieres/job/JR10028167",
           "location": "Canada",
@@ -1916,13 +2147,6 @@
         {
           "title": "Spécialiste, Règlements de successions",
           "url": "https://ia.ca/en/carrieres/job/JR10028552",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Investigation Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10028472",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-10"
@@ -2077,20 +2301,6 @@
         {
           "title": "New Business Administrator",
           "url": "https://ia.ca/en/carrieres/job/JR10028386",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Software Designer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028292",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Senior Data Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028258",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-10"
