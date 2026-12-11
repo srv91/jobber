@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T04:16:17.035Z",
+  "lastUpdated": "2026-12-11T11:56:49.375Z",
   "sources": [
     {
       "id": "sunlife",
@@ -60,15 +60,190 @@
       "id": "canadalife",
       "name": "Canada Life",
       "url": "https://jobs.canadalife.com/go/All-Jobs/9170201/",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 504"
+      "jobCount": 25,
+      "jobs": [
+        {
+          "title": "Investment Specialist - 12 Month ContractInvestment Specialist - 12 Month Contract",
+          "url": "https://jobs.canadalife.com/job/Toronto-Investment-Specialist-12-Month-Contract-ON/1447719233/",
+          "location": "Toronto, ON, CA\n            \n                +4 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 11, 2026"
+        },
+        {
+          "title": "Intake Coordinator Group DisabilityIntake Coordinator Group Disability",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Intake-Coordinator-Group-Disability-MB/1465288733/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 11, 2026"
+        },
+        {
+          "title": "National Sales RepresentativeNational Sales Representative",
+          "url": "https://jobs.canadalife.com/job/Canada-National-Sales-Representative-ON/1465292933/",
+          "location": "Canada, ON, CA",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 11, 2026"
+        },
+        {
+          "title": "New Business SpecialistNew Business Specialist",
+          "url": "https://jobs.canadalife.com/job/London-New-Business-Specialist-ON/1465202533/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 10, 2026"
+        },
+        {
+          "title": "Disability Claims ProcessorDisability Claims Processor",
+          "url": "https://jobs.canadalife.com/job/Calgary-Disability-Claims-Processor-AB/1465236233/",
+          "location": "Calgary, AB, CA\n            \n                +1 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 10, 2026"
+        },
+        {
+          "title": "Senior Compliance Officer, TestingSenior Compliance Officer, Testing",
+          "url": "https://jobs.canadalife.com/job/London-Senior-Compliance-Officer%2C-Testing-ON/1465183233/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 10, 2026"
+        },
+        {
+          "title": "Quality Engineering - Delivery 2Quality Engineering - Delivery 2",
+          "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-2-ON/1465245133/",
+          "location": "Toronto, ON, CA\n            \n                +1 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 10, 2026"
+        },
+        {
+          "title": "Quality Engineering - Delivery 1Quality Engineering - Delivery 1",
+          "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-1-ON/1465241933/",
+          "location": "Toronto, ON, CA\n            \n                +1 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 10, 2026"
+        },
+        {
+          "title": "Regional Director, IPC Wealth, East RegionRegional Director, IPC Wealth, East Region",
+          "url": "https://jobs.canadalife.com/job/Halifax-Regional-Director%2C-IPC-Wealth%2C-East-Region-Nova/1464484133/",
+          "location": "Halifax, Nova Scotia, CA\n            \n                +3 more…",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Claims ProcessorClaims Processor",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Claims-Processor-MB/1464737733/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Advisor Service Representative, temporary 6-month contractAdvisor Service Representative, temporary 6-month contract",
+          "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Advisor-Service-Representative%2C-temporary-6-month-contract-ON-L4W-0E4/1464800433/",
+          "location": "Mississauga Ontario, ON, CA, L4W 0E4",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Senior Specialist HR Solutions - 12-month contractSenior Specialist HR Solutions - 12-month contract",
+          "url": "https://jobs.canadalife.com/job/London-Senior-Specialist-HR-Solutions-12-month-contract-ON/1464878833/",
+          "location": "London, ON, CA\n            \n                +3 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Sr IT Business Systems AnalystSr IT Business Systems Analyst",
+          "url": "https://jobs.canadalife.com/job/Toronto-Sr-IT-Business-Systems-Analyst-ON/1464741433/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Associate Manager, Oversight and ReportingAssociate Manager, Oversight and Reporting",
+          "url": "https://jobs.canadalife.com/job/Toronto-Associate-Manager%2C-Oversight-and-Reporting-ON/1464839133/",
+          "location": "Toronto, ON, CA\n            \n                +3 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Associate Business AnalystAssociate Business Analyst",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Associate-Business-Analyst-MB/1464852533/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Intermediate Data AnalystIntermediate Data Analyst",
+          "url": "https://jobs.canadalife.com/job/Toronto-Intermediate-Data-Analyst-ON/1464468933/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Nursing Specialist, Group Benefits (Part-time, 18 month contract)Nursing Specialist, Group Benefits (Part-time, 18 month contract)",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Nursing-Specialist%2C-Group-Benefits-%28Part-time%2C-18-month-contract%29-MB/1464792533/",
+          "location": "Winnipeg, MB, CA\n            \n                +2 more…",
+          "department": "Claims Management",
+          "postedDate": "Dec 9, 2026"
+        },
+        {
+          "title": "Disability Case ManagerDisability Case Manager",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Disability-Case-Manager-MB/1448241633/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Cyber/Technology Risk Senior IT Business Systems AnalystCyber/Technology Risk Senior IT Business Systems Analyst",
+          "url": "https://jobs.canadalife.com/job/Toronto-CyberTechnology-Risk-Senior-IT-Business-Systems-Analyst-ON/1451429733/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Bilingual Individual Underwriting ConsultantBilingual Individual Underwriting Consultant",
+          "url": "https://jobs.canadalife.com/job/Canada-Bilingual-Individual-Underwriting-Consultant-ON/1453585633/",
+          "location": "Canada, ON, CA",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Incident Management Lead, Canadian Operations and Business EnablementIncident Management Lead, Canadian Operations and Business Enablement",
+          "url": "https://jobs.canadalife.com/job/London-Incident-Management-Lead%2C-Canadian-Operations-and-Business-Enablement-ON/1464357233/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Senior Auditor Technology AuditSenior Auditor Technology Audit",
+          "url": "https://jobs.canadalife.com/job/Toronto-Senior-Auditor-Technology-Audit-ON/1464430333/",
+          "location": "Toronto, ON, CA\n            \n                +1 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Disability Case Manager (Bilingual)Disability Case Manager (Bilingual)",
+          "url": "https://jobs.canadalife.com/job/Montreal-Disability-Case-Manager-%28Bilingual%29-Queb/1464330133/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 8, 2026"
+        },
+        {
+          "title": "Bilingual Associate Manager, Advice Link Financial Solutions CentreBilingual Associate Manager, Advice Link Financial Solutions Centre",
+          "url": "https://jobs.canadalife.com/job/London-Bilingual-Associate-Manager%2C-Advice-Link-Financial-Solutions-Centre-ON/1463993633/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 7, 2026"
+        },
+        {
+          "title": "Digital Product SpecialistDigital Product Specialist",
+          "url": "https://jobs.canadalife.com/job/London-Digital-Product-Specialist-ON/1463925133/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 7, 2026"
+        }
+      ]
     },
     {
       "id": "cibcmellon",
       "name": "CIBC Mellon",
       "url": "https://clients.njoyn.com/cl2/xweb/xweb.asp?clid=51330&page=joblisting",
-      "jobCount": 11,
+      "jobCount": 10,
       "jobs": [
         {
           "title": "View job details for J0926-0259",
@@ -138,13 +313,6 @@
           "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1126-0240&BRID=384192&SBDID=1",
           "location": "Toronto/Mississauga",
           "department": "Recordkeeping",
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "View job details for J1026-0255",
-          "url": "https://clients.njoyn.com/cl2/xweb/XWeb.asp?NTKN=c&Page=JobDetails&Jobid=J1026-0255&BRID=383646&SBDID=1",
-          "location": "Toronto",
-          "department": "Audit",
           "postedDate": "2026-12-11"
         }
       ]
@@ -1295,7 +1463,7 @@
       "id": "iawealth",
       "name": "IA Wealth",
       "url": "https://ia.ca/jobs/jobs-available",
-      "jobCount": 97,
+      "jobCount": 85,
       "jobs": [
         {
           "title": "Project Manager",
@@ -1466,13 +1634,6 @@
           "postedDate": "2026-12-11"
         },
         {
-          "title": "P&C Product Business Analyst",
-          "url": "https://ia.ca/en/carrieres/job/JR10028521",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
           "title": "Paralegal, Investments",
           "url": "https://ia.ca/en/carrieres/job/JR10028553",
           "location": "Canada",
@@ -1599,13 +1760,6 @@
           "postedDate": "2026-12-11"
         },
         {
-          "title": "Internal Wholesaler",
-          "url": "https://ia.ca/en/carrieres/job/JR10028330",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
           "title": "Contracting Administrator",
           "url": "https://ia.ca/en/carrieres/job/JR10027154",
           "location": "Canada",
@@ -1669,13 +1823,6 @@
           "postedDate": "2026-12-11"
         },
         {
-          "title": "Client Relation Specialist",
-          "url": "https://ia.ca/en/carrieres/job/JR10028558",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
           "title": "Tax Advisor, Canadian Corporate Tax and Advisory Services",
           "url": "https://ia.ca/en/carrieres/job/JR10028325",
           "location": "Canada",
@@ -1718,13 +1865,6 @@
           "postedDate": "2026-12-11"
         },
         {
-          "title": "Accounting Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10027080",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
           "title": "Data Analyst",
           "url": "https://ia.ca/en/carrieres/job/JR10028484",
           "location": "Canada",
@@ -1748,13 +1888,6 @@
         {
           "title": "Manager, IT Service Delivery – Group Savings and Retirement",
           "url": "https://ia.ca/en/carrieres/job/JR10028167",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Manager, Treasury",
-          "url": "https://ia.ca/en/carrieres/job/JR10028508",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-11"
@@ -1788,13 +1921,6 @@
           "postedDate": "2026-12-11"
         },
         {
-          "title": "Senior Project Manager, Process Transformation",
-          "url": "https://ia.ca/en/carrieres/job/JR10028082",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
           "title": "Architect, Knowledge Platform and Agentic Solutions",
           "url": "https://ia.ca/en/carrieres/job/JR10028436",
           "location": "Canada",
@@ -1811,13 +1937,6 @@
         {
           "title": "Salesforce Technical Lead",
           "url": "https://ia.ca/en/carrieres/job/JR10028494",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Legal Counsel- Transversal Affair- Employment",
-          "url": "https://ia.ca/en/carrieres/job/JR10027725",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-11"
@@ -1907,13 +2026,6 @@
           "postedDate": "2026-12-11"
         },
         {
-          "title": "New Business and Policy Service Administrator",
-          "url": "https://ia.ca/en/carrieres/job/JR10028369",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
           "title": "Bilingual Advisor & Client Support Specialist",
           "url": "https://ia.ca/en/carrieres/job/JR10028406",
           "location": "Canada",
@@ -1921,36 +2033,8 @@
           "postedDate": "2026-12-11"
         },
         {
-          "title": "Senior Software Designer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028279",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "New Business Administrator",
-          "url": "https://ia.ca/en/carrieres/job/JR10028386",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Business Development Coordinator, Strategic Relationships",
-          "url": "https://ia.ca/en/carrieres/job/JR10028305",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
           "title": "Security Product Manager",
           "url": "https://ia.ca/en/carrieres/job/JR10028129",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "IT Solutions and Data Designer",
-          "url": "https://ia.ca/en/carrieres/job/JR10027893",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-11"
