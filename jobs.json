@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T02:23:43.261Z",
+  "lastUpdated": "2026-12-14T10:32:22.039Z",
   "sources": [
     {
       "id": "sunlife",
@@ -29,129 +29,31 @@
       "id": "imco",
       "name": "IMCO",
       "url": "https://imcoinvest.wd3.myworkdayjobs.com/wday/cxs/imcoinvest/IMCO/jobs",
-      "jobCount": 16,
-      "jobs": [
-        {
-          "title": "Director, Enterprise Legal",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Director--Enterprise-Legal_R26-191-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-191",
-          "postedDate": "Posted 11 Days Ago"
-        },
-        {
-          "title": "Associate, Transfer Agency and Pooled Fund Oversight (Fixed-Term)",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate--Transfer-Agency-and-Pooled-Fund-Oversight_R26-181-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-181",
-          "postedDate": "Posted 13 Days Ago"
-        },
-        {
-          "title": "Associate, Business Continuity",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate--Business-Continuity_R26-190-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-190",
-          "postedDate": "Posted 20 Days Ago"
-        },
-        {
-          "title": "Lead AI Architect",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Lead-AI-Architect_R26-187-2",
-          "location": "Toronto - 16 York St",
-          "department": "R26-187",
-          "postedDate": "Posted 23 Days Ago"
-        },
-        {
-          "title": "Lead AI Governance",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Lead-AI-Governance_R26-189-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-189",
-          "postedDate": "Posted 23 Days Ago"
-        },
-        {
-          "title": "Manager, AI Platform Observability & Monitoring",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--AI-Platform-Observability---Monitoring_R26-188-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-188",
-          "postedDate": "Posted 23 Days Ago"
-        },
-        {
-          "title": "Associate Investment Risk Research and Analytics",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Investment-Risk-Research-and-Analytics_R26-128-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-128",
-          "postedDate": "Posted 27 Days Ago"
-        },
-        {
-          "title": "Manager, Total Rewards",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Total-Rewards_R26-185-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-185",
-          "postedDate": "Posted 27 Days Ago"
-        },
-        {
-          "title": "Senior Data Engineer, Risk Technology",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Data-Engineer--Risk-Technology_R26-136-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-136",
-          "postedDate": "Posted 30 Days Ago"
-        },
-        {
-          "title": "Senior Manager, Financial Planning and Analysis",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Manager--Financial-Planning-and-Analysis_R26-180-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-180",
-          "postedDate": "Posted 30 Days Ago"
-        },
-        {
-          "title": "Manager, Client Financial Reporting",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Client-Financial-Reporting_R26-183-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-183",
-          "postedDate": "Posted 30 Days Ago"
-        },
-        {
-          "title": "Associate Portfolio Manager, Public Credit",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Portfolio-Manager--Public-Credit_R26-184-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-184",
-          "postedDate": "Posted 30 Days Ago"
-        },
-        {
-          "title": "Portfolio Manager, Total Portfolio Management",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Portfolio-Manager--Total-Portfolio-Management_R26-164-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-164",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Manager, Financial Reporting",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Financial-Reporting_R26-168-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-168",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Senior Associate, Investment Risk",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Associate--Investment-Risk_R26-153-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-153",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Principal, Investment Insights",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Investment-Insights_R26-131-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-131",
-          "postedDate": "Posted 30+ Days Ago"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 429"
     },
     {
       "id": "optrust",
       "name": "OP Trust",
       "url": "https://optrust.wd3.myworkdayjobs.com/wday/cxs/optrust/OPTrust/jobs",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 429"
+      "jobCount": 2,
+      "jobs": [
+        {
+          "title": "Business Analyst",
+          "url": "https://optrust.wd3.myworkdayjobs.com/OPTrust/job/Toronto-ON/Business-Analyst_R1267-1",
+          "location": "Toronto, ON",
+          "department": "R1267",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Pension Associate",
+          "url": "https://optrust.wd3.myworkdayjobs.com/OPTrust/job/Toronto-ON/Pension-Associate_R1332",
+          "location": "Toronto, ON",
+          "department": "R1332",
+          "postedDate": "Posted 6 Days Ago"
+        }
+      ]
     },
     {
       "id": "aviva",
@@ -464,7 +366,7 @@
       "id": "igm",
       "name": "IGM",
       "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing_summary&resultType=XML",
-      "jobCount": 40,
+      "jobCount": 45,
       "jobs": [
         {
           "title": "Advisor, IG Wealth Connect (Quebec)",
@@ -521,13 +423,6 @@
           "location": "Location\nManitoba",
           "department": "General",
           "postedDate": "2026-12-09"
-        },
-        {
-          "title": "Coordinator, Region Office Operations - Sudbury, ON",
-          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14304",
-          "location": "Location\nOntario",
-          "department": "General",
-          "postedDate": "2026-12-07"
         },
         {
           "title": "Digital Product Manager",
@@ -621,6 +516,13 @@
           "postedDate": "2026-12-11"
         },
         {
+          "title": "Summer Intern 2027 - Corporate Enablement (Real Estate, Procurement, Legal, and Value Delivery)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14428",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
           "title": "Summer Intern 2027 - Corporate Platform - Financial Systems Pod",
           "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14418",
           "location": "Location\nManitoba",
@@ -649,6 +551,13 @@
           "postedDate": "2026-12-11"
         },
         {
+          "title": "Summer Intern 2027 - Data Engineering (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14425",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
           "title": "Summer Intern 2027 - Data Science (Winnipeg Office)",
           "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14416",
           "location": "Location\nManitoba",
@@ -661,6 +570,34 @@
           "location": "Location\nManitoba|Ontario",
           "department": "General",
           "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Operations Support Services (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14427",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Platform Developer (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14424",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Procurement Services (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14426",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Quebec Strategy &amp; Planning (Montreal Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14429",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-14"
         },
         {
           "title": "Summer Intern 2027 - Real Estate &amp; Facilities Department (Winnipeg Office)",
@@ -755,74 +692,74 @@
       "jobCount": 10,
       "jobs": [
         {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-799016/apply",
-          "location": "Sacramento",
+          "title": "Alternative Ops Fund Accounting, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Berwyn-Pennsylvania/Alternative-Ops-Fund-Accounting--Associate-2_R-800013/apply",
+          "location": "Berwyn",
           "department": "Other",
-          "postedDate": "2026-10-05"
+          "postedDate": "2026-10-21"
         },
         {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-798922/apply",
-          "location": "Sacramento",
+          "title": "Alternative Ops Fund Accounting, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Berwyn-Pennsylvania/Alternative-Ops-Fund-Accounting--Associate-2_R-799883-1/apply",
+          "location": "Berwyn",
           "department": "Other",
-          "postedDate": "2026-10-05"
+          "postedDate": "2026-11-04"
         },
         {
-          "title": "ETF Settlement, Officer",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/ETF-Settlement--Officer_R-801402-1/apply",
-          "location": "Sacramento",
-          "department": "Other",
-          "postedDate": "2026-11-25"
+          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services - # 3",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services-----3_R-800158/apply",
+          "location": "Princeton",
+          "department": "Business Strategy and Project Management",
+          "postedDate": "2026-10-22"
         },
         {
-          "title": "Client Manager, AVP  Investment Trading Software - Charles River Development",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Client-Manager--AVP--Investment-Trading---Charles-River-Development_R-787835/apply",
-          "location": "Sacramento",
-          "department": "Sales and Client Relationship",
+          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services #4",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services--4_R-800162/apply",
+          "location": "Princeton",
+          "department": "Business Strategy and Project Management",
+          "postedDate": "2026-10-22"
+        },
+        {
+          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services # 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services---2_R-800161-1/apply",
+          "location": "Princeton",
+          "department": "Business Strategy and Project Management",
+          "postedDate": "2026-10-22"
+        },
+        {
+          "title": "Fund Accounting & Administration, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Fund-Accounting---Administration--Associate-2_R-799885/apply",
+          "location": "Princeton",
+          "department": "Other",
           "postedDate": "2026-10-29"
         },
         {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-798788/apply",
-          "location": "Sacramento",
-          "department": "Other",
-          "postedDate": "2026-11-25"
-        },
-        {
-          "title": "Alpha Portfolio Readiness, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Alpha-Portfolio-Readiness--Associate-2_R-795661-1/apply",
-          "location": "Sacramento",
-          "department": "Investment Operations",
-          "postedDate": "2026-12-09"
-        },
-        {
-          "title": "Alpha Portfolio Readiness, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Alpha-Portfolio-Readiness--Associate-2_R-795660-1/apply",
-          "location": "Sacramento",
-          "department": "Investment Operations",
-          "postedDate": "2026-12-09"
-        },
-        {
-          "title": "Sales and Service Client Services, VP",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Sales-and-Service-Client-Services--VP_R-802176-5/apply",
-          "location": "Sacramento",
-          "department": "Sales and Client Relationship",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-800217-1/apply",
-          "location": "Sacramento",
-          "department": "Other",
-          "postedDate": "2026-11-05"
-        },
-        {
-          "title": "Core Operations, Associate 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-801085-1/apply",
-          "location": "Sacramento",
+          "title": "AI Systems Design Architect, Vice President",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/AI-Systems-Design-Architect--Vice-President_R-800989-1/apply",
+          "location": "Princeton",
           "department": "Other",
           "postedDate": "2026-11-17"
+        },
+        {
+          "title": "Infrastructure Operations (MSSQL Database) Senior Engineer - AVP",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Infrastructure-Operations--MSSQL-Database--Senior-Engineer--VP_R-794925/apply",
+          "location": "Princeton",
+          "department": "Information Technology",
+          "postedDate": "2026-10-13"
+        },
+        {
+          "title": "Software Engineering & Development Lead for Investment Accounting, Vice President, Onsite",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Software-Engineering---Development-Lead-for-Investment-Accounting--Vice-President--Onsite_R-794107/apply",
+          "location": "Princeton",
+          "department": "Other",
+          "postedDate": "2026-11-10"
+        },
+        {
+          "title": "Enterprise AI Integration Engineer, AVP",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/GHR-AI-Engineer---Agentic-Integrations--MCP---A2A---Python---APIs--AVP_R-790375/apply",
+          "location": "Princeton",
+          "department": "Other",
+          "postedDate": "2026-11-24"
         }
       ]
     },
@@ -1645,8 +1582,15 @@
       "id": "iawealth",
       "name": "IA Wealth",
       "url": "https://ia.ca/jobs/jobs-available",
-      "jobCount": 88,
+      "jobCount": 86,
       "jobs": [
+        {
+          "title": "Senior Project Manager, Process Transformation",
+          "url": "https://ia.ca/en/carrieres/job/JR10028082",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
         {
           "title": "Accounting Advisor",
           "url": "https://ia.ca/en/carrieres/job/JR10027080",
@@ -2061,22 +2005,8 @@
           "postedDate": "2026-12-14"
         },
         {
-          "title": "Senior Risk Management Advisor",
-          "url": "https://ia.ca/en/carrieres/job/JR10027324",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-14"
-        },
-        {
           "title": "Legal Counsel, Global Asset Management",
           "url": "https://ia.ca/en/carrieres/job/JR10028468",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Executive Assistant to the Vice-President, Operational Risk Management, and the Vice-President, Financial Risk Oversight and Analysis.",
-          "url": "https://ia.ca/en/carrieres/job/JR10028474",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-14"
@@ -2105,13 +2035,6 @@
         {
           "title": "Manager, IT Service Delivery – Group Savings and Retirement",
           "url": "https://ia.ca/en/carrieres/job/JR10028167",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Legal Technician – Continuous Disclosure, Corporate Affairs and Governance",
-          "url": "https://ia.ca/en/carrieres/job/JR10028062",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-14"
