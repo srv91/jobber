@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T10:06:29.808Z",
+  "lastUpdated": "2026-12-16T20:12:25.325Z",
   "sources": [
     {
       "id": "sunlife",
@@ -21,289 +21,9 @@
       "id": "fidelity",
       "name": "Fidelity",
       "url": "https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/fidelitycanada/jobs",
-      "jobCount": 40,
-      "jobs": [
-        {
-          "title": "Associate Wealth Advisor",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Associate-Wealth-Advisor_J72843-1",
-          "location": "Toronto Office",
-          "department": "J72843",
-          "postedDate": "Posted Yesterday"
-        },
-        {
-          "title": "VP Business Development Insurance",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/VP-Business-Development-Insurance_J73624",
-          "location": "Toronto Office",
-          "department": "J73624",
-          "postedDate": "Posted Yesterday"
-        },
-        {
-          "title": "IS Quality Assurance Analyst",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/IS-Quality-Assurance-Analyst_J73727",
-          "location": "Toronto Office",
-          "department": "J73727",
-          "postedDate": "Posted 2 Days Ago"
-        },
-        {
-          "title": "Manager  Customer Journey Enablement",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Manager--Customer-Journey-Enablement_J73730-1",
-          "location": "Mississauga Office",
-          "department": "J73730",
-          "postedDate": "Posted 2 Days Ago"
-        },
-        {
-          "title": "Business Risk Analyst Sr - Trading",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Business-Risk-Analyst-Sr---Trading_J73677",
-          "location": "Mississauga Office",
-          "department": "J73677",
-          "postedDate": "Posted 2 Days Ago"
-        },
-        {
-          "title": "Digital Experience Manager",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Digital-Experience-Manager_J73420",
-          "location": "Mississauga Office",
-          "department": "J73420",
-          "postedDate": "Posted 2 Days Ago"
-        },
-        {
-          "title": "Manager Security Architecture and Solutions",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Security-Architecture-and-Solutions_J71933",
-          "location": "Toronto Office",
-          "department": "J71933",
-          "postedDate": "Posted 5 Days Ago"
-        },
-        {
-          "title": "Software Developer Sr Process Automation and Orchestration",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Software-Developer-Sr-Process-Automation-and-Orchestration_J72525-1",
-          "location": "2 Locations",
-          "department": "J72525",
-          "postedDate": "Posted 5 Days Ago"
-        },
-        {
-          "title": "Wealth Administrator (Opportunity Available in Prince George)",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Vancouver-Office/Wealth-Administrator_J72559",
-          "location": "Vancouver Office",
-          "department": "J72559",
-          "postedDate": "Posted 5 Days Ago"
-        },
-        {
-          "title": "Prospectus Operations Manager",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Prospectus-Operations-Manager_J71755",
-          "location": "2 Locations",
-          "department": "J71755",
-          "postedDate": "Posted 6 Days Ago"
-        },
-        {
-          "title": "Client Experience Manager- Calgary",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Calgary-Office/Client-Experience-Manager--Calgary_J73594",
-          "location": "Calgary Office",
-          "department": "J73594",
-          "postedDate": "Posted 6 Days Ago"
-        },
-        {
-          "title": "Spécialiste des produits et régimes enregistrés | Plan Specialist Registered Products",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Montreal-Office/Spcialiste-des-produits-et-rgimes-enregistrs---Plan-Specialist-Registered-Products_J74242",
-          "location": "Montreal Office",
-          "department": "J74242",
-          "postedDate": "Posted 6 Days Ago"
-        },
-        {
-          "title": "Manager Operations Quality Control",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Operations-Quality-Control_J73723",
-          "location": "Toronto Office",
-          "department": "J73723",
-          "postedDate": "Posted 7 Days Ago"
-        },
-        {
-          "title": "Content Creator, Investly Growth",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Content-Creator--Digital-Product-Development_J73521-1",
-          "location": "Mississauga Office",
-          "department": "J73521",
-          "postedDate": "Posted 8 Days Ago"
-        },
-        {
-          "title": "Manager Regional Sales (Calgary)",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Calgary-Office/Manager-Regional-Sales--Calgary-_J72404",
-          "location": "Calgary Office",
-          "department": "J72404",
-          "postedDate": "Posted 8 Days Ago"
-        },
-        {
-          "title": "Software Developer",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Software-Developer_J72942",
-          "location": "Toronto Office",
-          "department": "J72942",
-          "postedDate": "Posted 8 Days Ago"
-        },
-        {
-          "title": "Manager Business Systems Analysis",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Business-Systems-Analysis_J73520-1",
-          "location": "Toronto Office",
-          "department": "J73520",
-          "postedDate": "Posted 9 Days Ago"
-        },
-        {
-          "title": "Dealer Compliance Analyst",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Dealer-Compliance-Analyst_J73509-1",
-          "location": "2 Locations",
-          "department": "J73509",
-          "postedDate": "Posted 9 Days Ago"
-        },
-        {
-          "title": "Team Manager Wealth Support",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Vancouver-Office/Team-Manager-Wealth-Support_J71235",
-          "location": "Vancouver Office",
-          "department": "J71235",
-          "postedDate": "Posted 12 Days Ago"
-        },
-        {
-          "title": "Procurement Specialist",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Procurement-Specialist_J72778",
-          "location": "Toronto Office",
-          "department": "J72778",
-          "postedDate": "Posted 13 Days Ago"
-        },
-        {
-          "title": "Business Operations Analyst Sr Wealth",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Business-Operations-Analyst-Sr-Wealth_J72972",
-          "location": "Mississauga Office",
-          "department": "J72972",
-          "postedDate": "Posted 14 Days Ago"
-        },
-        {
-          "title": "Team Manager AI Governance",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Team-Manager-AI-Governance_J73253",
-          "location": "Mississauga Office",
-          "department": "J73253",
-          "postedDate": "Posted 15 Days Ago"
-        },
-        {
-          "title": "Marketing Production Manager",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Marketing-Production-Manager_J73589",
-          "location": "2 Locations",
-          "department": "J73589",
-          "postedDate": "Posted 15 Days Ago"
-        },
-        {
-          "title": "Team Manager Digital Applications Development",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Team-Manager-Digital-Applications-Development_J72247-1",
-          "location": "Toronto Office",
-          "department": "J72247",
-          "postedDate": "Posted 16 Days Ago"
-        },
-        {
-          "title": "Business Systems Analyst FCC",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Business-Systems-Analyst-FCC_J73269-1",
-          "location": "2 Locations",
-          "department": "J73269",
-          "postedDate": "Posted 19 Days Ago"
-        },
-        {
-          "title": "HR Coordinator Bilingual - Campus Relations",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/HR-Coordinator-Bilingual---Campus-Relations_J73690",
-          "location": "2 Locations",
-          "department": "J73690",
-          "postedDate": "Posted 19 Days Ago"
-        },
-        {
-          "title": "Legal Counsel",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Legal-Counsel_J73454",
-          "location": "Toronto Office",
-          "department": "J73454",
-          "postedDate": "Posted 20 Days Ago"
-        },
-        {
-          "title": "Sales Compliance Analyst",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Sales-Compliance-Analyst_J72782",
-          "location": "Toronto Office",
-          "department": "J72782",
-          "postedDate": "Posted 20 Days Ago"
-        },
-        {
-          "title": "Interaction Quality Specialist",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Quality-Assurance-Specialist--Client-Service---Operations_J72939",
-          "location": "2 Locations",
-          "department": "J72939",
-          "postedDate": "Posted 20 Days Ago"
-        },
-        {
-          "title": "Technology Recruitment Consultant (contract)",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Recruitment-Consultant--contract-_J73473",
-          "location": "Toronto Office",
-          "department": "J73473",
-          "postedDate": "Posted 20 Days Ago"
-        },
-        {
-          "title": "Manager Wealth Financial Planning",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Wealth-Financial-Planning_J72845-1",
-          "location": "2 Locations",
-          "department": "J72845",
-          "postedDate": "Posted 21 Days Ago"
-        },
-        {
-          "title": "Plan Specialist Registered Products",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Plan-Specialist-Registered-Products_J72327",
-          "location": "3 Locations",
-          "department": "J72327",
-          "postedDate": "Posted 21 Days Ago"
-        },
-        {
-          "title": "Project Management Coordinator FCC",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Project-Management-Coordinator-FCC_J73221",
-          "location": "Mississauga Office",
-          "department": "J73221",
-          "postedDate": "Posted 22 Days Ago"
-        },
-        {
-          "title": "Program Manager FCC",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Program-Manager-FCC_J73144-1",
-          "location": "Mississauga Office",
-          "department": "J73144",
-          "postedDate": "Posted 22 Days Ago"
-        },
-        {
-          "title": "Manager Operations FCC - Mutual Funds",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Operations-FCC---Mutual-Funds_J73061-1",
-          "location": "Toronto Office",
-          "department": "J73061",
-          "postedDate": "Posted 22 Days Ago"
-        },
-        {
-          "title": "Operations Representative (Banking)",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Operations-Representative--Banking-_J67702",
-          "location": "Toronto Office",
-          "department": "J67702",
-          "postedDate": "Posted 22 Days Ago"
-        },
-        {
-          "title": "Directeur ou Directrice, Ventes régionales (Montréal) | Manager Regional Sales (Montreal)",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Montreal-Office/Directeur-ou-Directrice--Ventes-rgionales--Montral----Manager-Regional-Sales--Montreal-_J71027",
-          "location": "Montreal Office",
-          "department": "J71027",
-          "postedDate": "Posted 22 Days Ago"
-        },
-        {
-          "title": "IS Workforce Manager (Resource Manager)",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/IS-Workforce-Manager--Resource-Manager-_J72328",
-          "location": "Toronto Office",
-          "department": "J72328",
-          "postedDate": "Posted 22 Days Ago"
-        },
-        {
-          "title": "Business Analyst - Data Warehouse & Business Intelligence",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Business-Analyst---Data-Warehouse---Business-Intelligence_J72200",
-          "location": "Toronto Office",
-          "department": "J72200",
-          "postedDate": "Posted 22 Days Ago"
-        },
-        {
-          "title": "Capacity Planning Manager PMO",
-          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Capacity-Planning-Manager-PMO_J72436-1",
-          "location": "Mississauga Office",
-          "department": "J72436",
-          "postedDate": "Posted 22 Days Ago"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 429"
     },
     {
       "id": "imco",
@@ -350,17 +70,31 @@
           "postedDate": "Dec 16, 2026"
         },
         {
-          "title": "Bilingual (Fr/En) Human Resources ManagerBilingual (Fr/En) Human Resources Manager",
-          "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-%28FrEn%29-Human-Resources-Manager-Queb/1443990633/",
-          "location": "Montreal, Quebec, CA",
-          "department": "Corporate Functions",
-          "postedDate": "Dec 16, 2026"
-        },
-        {
           "title": "Customer Data Technician (Student Position)Customer Data Technician (Student Position)",
           "url": "https://jobs.canadalife.com/job/Kitchener-Ontario-Customer-Data-Technician-%28Student-Position%29-ON-N2P-2G5/1444837233/",
           "location": "Kitchener Ontario, ON, CA, N2P 2G5\n            \n                +2 more…",
           "department": "Digital Technology",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Support Experience Delivery LeadSupport Experience Delivery Lead",
+          "url": "https://jobs.canadalife.com/job/London-Support-Experience-Delivery-Lead-ON/1466912533/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Quality Engineering Delivery 3 (Lead)Quality Engineering Delivery 3 (Lead)",
+          "url": "https://jobs.canadalife.com/job/Toronto-Ontario-Quality-Engineering-Delivery-3-%28Lead%29-ON-M5T-3M3/1466948033/",
+          "location": "Toronto Ontario, ON, CA, M5T 3M3\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Supervisor, Claims Review (Bilingual)Supervisor, Claims Review (Bilingual)",
+          "url": "https://jobs.canadalife.com/job/Montreal-Supervisor%2C-Claims-Review-%28Bilingual%29-Queb/1466962733/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Claims Management",
           "postedDate": "Dec 16, 2026"
         },
         {
@@ -378,15 +112,15 @@
           "postedDate": "Dec 15, 2026"
         },
         {
-          "title": "Quality Engineering Delivery - 1Quality Engineering Delivery - 1",
-          "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-1-ON/1466380433/",
+          "title": "Quality Engineering Delivery - 2Quality Engineering Delivery - 2",
+          "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-2-ON/1466395233/",
           "location": "Toronto, ON, CA\n            \n                +2 more…",
           "department": "Digital Technology",
           "postedDate": "Dec 15, 2026"
         },
         {
-          "title": "Quality Engineering Delivery - 2Quality Engineering Delivery - 2",
-          "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-2-ON/1466395233/",
+          "title": "Quality Engineering Delivery - 1Quality Engineering Delivery - 1",
+          "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-1-ON/1466380433/",
           "location": "Toronto, ON, CA\n            \n                +2 more…",
           "department": "Digital Technology",
           "postedDate": "Dec 15, 2026"
@@ -399,13 +133,6 @@
           "postedDate": "Dec 15, 2026"
         },
         {
-          "title": "Sales Representatives - Future OpportunitySales Representatives - Future Opportunity",
-          "url": "https://jobs.canadalife.com/job/Canada-Sales-Representatives-Future-Opportunity-ON/1417940633/",
-          "location": "Canada, ON, CA",
-          "department": "Corporate Functions",
-          "postedDate": "Dec 14, 2026"
-        },
-        {
           "title": "Client Experience Specialist - Future OpportunityClient Experience Specialist - Future Opportunity",
           "url": "https://jobs.canadalife.com/job/Canada-Client-Experience-Specialist-Future-Opportunity-ON/1417940133/",
           "location": "Canada, ON, CA",
@@ -413,17 +140,17 @@
           "postedDate": "Dec 14, 2026"
         },
         {
-          "title": "Associate Specialist Business Development SolutionsAssociate Specialist Business Development Solutions",
-          "url": "https://jobs.canadalife.com/job/Winnipeg-Associate-Specialist-Business-Development-Solutions-MB/1466072133/",
-          "location": "Winnipeg, MB, CA",
-          "department": "Sales and Business Development",
+          "title": "Sales Representatives - Future OpportunitySales Representatives - Future Opportunity",
+          "url": "https://jobs.canadalife.com/job/Canada-Sales-Representatives-Future-Opportunity-ON/1417940633/",
+          "location": "Canada, ON, CA",
+          "department": "Corporate Functions",
           "postedDate": "Dec 14, 2026"
         },
         {
-          "title": "Business Development ManagerBusiness Development Manager",
-          "url": "https://jobs.canadalife.com/job/Toronto-Business-Development-Manager-ON/1466076333/",
-          "location": "Toronto, ON, CA",
-          "department": "Sales and Business Development",
+          "title": "Bilingual Disability Claims Administrator CreditorBilingual Disability Claims Administrator Creditor",
+          "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-Disability-Claims-Administrator-Creditor-Queb/1466052233/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Customer Service and Administration",
           "postedDate": "Dec 14, 2026"
         },
         {
@@ -434,9 +161,23 @@
           "postedDate": "Dec 14, 2026"
         },
         {
-          "title": "Business Development Associate (2 months contract)Business Development Associate (2 months contract)",
-          "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Business-Development-Associate-%282-months-contract%29-ON-L4W-0E4/1466087233/",
-          "location": "Mississauga Ontario, ON, CA, L4W 0E4\n            \n                +1 more…",
+          "title": "Assistant Vice President, Procurement OperationsAssistant Vice President, Procurement Operations",
+          "url": "https://jobs.canadalife.com/job/Toronto-Assistant-Vice-President%2C-Procurement-Operations-ON/1466088933/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 14, 2026"
+        },
+        {
+          "title": "Vice President, Technology & AI Audit | Great WestVice President, Technology & AI Audit | Great West",
+          "url": "https://jobs.canadalife.com/job/Toronto-Vice-President%2C-Technology-&-AI-Audit-Great-West-ON/1466090333/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 14, 2026"
+        },
+        {
+          "title": "Business Development ManagerBusiness Development Manager",
+          "url": "https://jobs.canadalife.com/job/Toronto-Business-Development-Manager-ON/1466076333/",
+          "location": "Toronto, ON, CA",
           "department": "Sales and Business Development",
           "postedDate": "Dec 14, 2026"
         },
@@ -448,24 +189,17 @@
           "postedDate": "Dec 14, 2026"
         },
         {
-          "title": "Bilingual Disability Claims Administrator CreditorBilingual Disability Claims Administrator Creditor",
-          "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-Disability-Claims-Administrator-Creditor-Queb/1466052233/",
-          "location": "Montreal, Quebec, CA",
-          "department": "Customer Service and Administration",
+          "title": "Business Development Associate (2 months contract)Business Development Associate (2 months contract)",
+          "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Business-Development-Associate-%282-months-contract%29-ON-L4W-0E4/1466087233/",
+          "location": "Mississauga Ontario, ON, CA, L4W 0E4\n            \n                +1 more…",
+          "department": "Sales and Business Development",
           "postedDate": "Dec 14, 2026"
         },
         {
-          "title": "Vice President, Technology & AI Audit | Great WestVice President, Technology & AI Audit | Great West",
-          "url": "https://jobs.canadalife.com/job/London-Vice-President%2C-Technology-&-AI-Audit-Great-West-ON/1466090333/",
-          "location": "London, ON, CA\n            \n                +2 more…",
-          "department": "Corporate Functions",
-          "postedDate": "Dec 14, 2026"
-        },
-        {
-          "title": "Assistant Vice President, Procurement OperationsAssistant Vice President, Procurement Operations",
-          "url": "https://jobs.canadalife.com/job/Toronto-Assistant-Vice-President%2C-Procurement-Operations-ON/1466088933/",
-          "location": "Toronto, ON, CA\n            \n                +2 more…",
-          "department": "Digital Technology",
+          "title": "Associate Specialist Business Development SolutionsAssociate Specialist Business Development Solutions",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Associate-Specialist-Business-Development-Solutions-MB/1466072133/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Sales and Business Development",
           "postedDate": "Dec 14, 2026"
         },
         {
@@ -483,23 +217,16 @@
           "postedDate": "Dec 11, 2026"
         },
         {
-          "title": "Client Service AssociateClient Service Associate",
-          "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Client-Service-Associate-ON-L4W-0E4/1465642033/",
-          "location": "Mississauga Ontario, ON, CA, L4W 0E4\n            \n                +2 more…",
-          "department": "Customer Service and Administration",
+          "title": "Associate Manager, Product MarketingAssociate Manager, Product Marketing",
+          "url": "https://jobs.canadalife.com/job/London-Associate-Manager%2C-Product-Marketing-ON/1465522833/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
           "postedDate": "Dec 11, 2026"
         },
         {
-          "title": "Intake Coordinator Group DisabilityIntake Coordinator Group Disability",
-          "url": "https://jobs.canadalife.com/job/Winnipeg-Intake-Coordinator-Group-Disability-MB/1465288733/",
-          "location": "Winnipeg, MB, CA",
-          "department": "Claims Management",
-          "postedDate": "Dec 11, 2026"
-        },
-        {
-          "title": "Executive Assistant (Temporary 9-12 Months) | Great WestExecutive Assistant (Temporary 9-12 Months) | Great West",
-          "url": "https://jobs.canadalife.com/job/Winnipeg-Executive-Assistant-%28Temporary-9-12-Months%29-Great-West-MB/1465535633/",
-          "location": "Winnipeg, MB, CA",
+          "title": "Campus Talent Acquisition AdvisorCampus Talent Acquisition Advisor",
+          "url": "https://jobs.canadalife.com/job/London-Campus-Talent-Acquisition-Advisor-ON/1465644233/",
+          "location": "London, ON, CA\n            \n                +1 more…",
           "department": "Corporate Functions",
           "postedDate": "Dec 11, 2026"
         },
@@ -508,13 +235,6 @@
           "url": "https://jobs.canadalife.com/job/London-Performance-Analyst-ON/1465581833/",
           "location": "London, ON, CA\n            \n                +1 more…",
           "department": "Actuarial and Investments and Finance",
-          "postedDate": "Dec 11, 2026"
-        },
-        {
-          "title": "Analyst Data ReportingAnalyst Data Reporting",
-          "url": "https://jobs.canadalife.com/job/Kitchener-Ontario-Analyst-Data-Reporting-ON-N2P-2G5/1465644733/",
-          "location": "Kitchener Ontario, ON, CA, N2P 2G5\n            \n                +2 more…",
-          "department": "Corporate Functions",
           "postedDate": "Dec 11, 2026"
         }
       ]
@@ -632,7 +352,7 @@
       "id": "igm",
       "name": "IGM",
       "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing_summary&resultType=XML",
-      "jobCount": 48,
+      "jobCount": 50,
       "jobs": [
         {
           "title": "Advisor, IG Wealth Connect (Quebec)",
@@ -712,6 +432,13 @@
           "postedDate": "2026-12-14"
         },
         {
+          "title": "Coordinator, Region Office Operations - Winnipeg South",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14436",
+          "location": "Location\nBritish Columbia",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
           "title": "Digital Product Manager",
           "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14413",
           "location": "Location\nManitoba|Ontario",
@@ -773,6 +500,13 @@
           "location": "Location\nQuebec",
           "department": "General",
           "postedDate": "2026-12-09"
+        },
+        {
+          "title": "SAP Configuration Analyst",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14437",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-16"
         },
         {
           "title": "Senior Payroll Specialist (Full Time Contract 14 Months)",
@@ -947,7 +681,7 @@
           "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14387",
           "location": "Location\nNova Scotia",
           "department": "General",
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-16"
         },
         {
           "title": "Wealth Advisor (Mutual funds licensed) - Victoria, British Columbia",
@@ -979,74 +713,74 @@
       "jobCount": 10,
       "jobs": [
         {
-          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services - # 3",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services-----3_R-800158/apply",
-          "location": "Princeton",
-          "department": "Business Strategy and Project Management",
-          "postedDate": "2026-10-22"
-        },
-        {
-          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services #4",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services--4_R-800162/apply",
-          "location": "Princeton",
-          "department": "Business Strategy and Project Management",
-          "postedDate": "2026-10-22"
-        },
-        {
-          "title": "Lead Business Analyst - Investment Accounting / Middle Office - Business Services # 2",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services---2_R-800161-1/apply",
-          "location": "Princeton",
-          "department": "Business Strategy and Project Management",
-          "postedDate": "2026-10-22"
-        },
-        {
-          "title": "AI Systems Design Architect, Vice President",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/AI-Systems-Design-Architect--Vice-President_R-800989-1/apply",
-          "location": "Princeton",
+          "title": "Core Operations, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-799016/apply",
+          "location": "Sacramento",
           "department": "Other",
-          "postedDate": "2026-11-17"
+          "postedDate": "2026-10-05"
         },
         {
-          "title": "Software Engineering & Development Lead for Investment Accounting, Vice President, Onsite",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Software-Engineering---Development-Lead-for-Investment-Accounting--Vice-President--Onsite_R-794107/apply",
-          "location": "Princeton",
+          "title": "Core Operations, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-798922/apply",
+          "location": "Sacramento",
           "department": "Other",
-          "postedDate": "2026-11-10"
+          "postedDate": "2026-10-05"
         },
         {
-          "title": "Enterprise AI Integration Engineer, AVP",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/GHR-AI-Engineer---Agentic-Integrations--MCP---A2A---Python---APIs--AVP_R-790375/apply",
-          "location": "Princeton",
+          "title": "Core Operations, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-798788/apply",
+          "location": "Sacramento",
           "department": "Other",
-          "postedDate": "2026-11-24"
+          "postedDate": "2026-11-25"
         },
         {
-          "title": "Enterprise Risk Management Audit, Assistant Vice President",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Enterprise-Risk-Management-Audit--Assistant-Vice-President_R-789763-4/apply",
-          "location": "Princeton",
-          "department": "Finance and Audit",
-          "postedDate": "2026-11-23"
+          "title": "Sales and Service Client Services, VP",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Sales-and-Service-Client-Services--VP_R-802176-5/apply",
+          "location": "Sacramento",
+          "department": "Sales and Client Relationship",
+          "postedDate": "2026-12-10"
         },
         {
-          "title": "Operations Client Service, Officer",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Operations-Client-Service--Officer_R-801119-1/apply",
-          "location": "Princeton",
+          "title": "Alpha Portfolio Readiness, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Alpha-Portfolio-Readiness--Associate-2_R-795660-1/apply",
+          "location": "Sacramento",
+          "department": "Investment Operations",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Alpha Portfolio Readiness, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Alpha-Portfolio-Readiness--Associate-2_R-795661-1/apply",
+          "location": "Sacramento",
+          "department": "Investment Operations",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "ETF Settlements, Officer",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/ETF-Settlements--Officer_R-800159/apply",
+          "location": "Sacramento",
           "department": "Other",
-          "postedDate": "2026-12-01"
+          "postedDate": "2026-12-14"
         },
         {
-          "title": "Principal Enterprise Architect – Investment Manager Solution (IMS) West Emerging Technology",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Principal-Enterprise-Architect---Investment-Manager-Solution--IMS--West-Emerging-Technology_R-800877-2/apply",
-          "location": "Princeton",
-          "department": "Other",
-          "postedDate": "2026-12-01"
+          "title": "Client Manager, AVP  Investment Trading Software - Charles River Development",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Client-Manager--AVP--Investment-Trading---Charles-River-Development_R-787835/apply",
+          "location": "Sacramento",
+          "department": "Sales and Client Relationship",
+          "postedDate": "2026-12-14"
         },
         {
-          "title": "Transaction Management Development Officer",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Transaction-Management-Development-Officer_R-798964-1/apply",
-          "location": "Princeton",
+          "title": "ETF Settlement, Officer",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/ETF-Settlement--Officer_R-801402-1/apply",
+          "location": "Sacramento",
           "department": "Other",
-          "postedDate": "2026-12-01"
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Core Operations, Associate 2",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Core-Operations--Associate-2_R-800216/apply",
+          "location": "Sacramento",
+          "department": "Other",
+          "postedDate": "2026-12-16"
         }
       ]
     },
@@ -1054,8 +788,22 @@
       "id": "raymondjames",
       "name": "Raymond James",
       "url": "https://raymondjames.taleo.net/careersection/1_ca/jobsearch.ftl?lang=en",
-      "jobCount": 85,
+      "jobCount": 89,
       "jobs": [
+        {
+          "title": "Estate Processing Associate",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600750&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Adjoint(e) au traitement des successions",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600752&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
         {
           "title": "Tax Associate, Tax Preparation Services (Contract)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600653&tz=GMT%2B00%3A00&tzname=UTC",
@@ -1610,6 +1358,20 @@
           "postedDate": "2026-12-16"
         },
         {
+          "title": "Licensed Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500702&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Barrie",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Licensed Sales Assistant (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403509&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
           "title": "Investment Banking Analyst/Associate (Future Opportunities)",
           "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500244&tz=GMT%2B00%3A00&tzname=UTC",
           "location": "ON-Toronto",
@@ -1855,8 +1617,43 @@
       "id": "iawealth",
       "name": "IA Wealth",
       "url": "https://ia.ca/jobs/jobs-available",
-      "jobCount": 93,
+      "jobCount": 96,
       "jobs": [
+        {
+          "title": "Actuarial intern",
+          "url": "https://ia.ca/en/carrieres/job/JR10027497",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Automobile Claims Adjuster",
+          "url": "https://ia.ca/en/carrieres/job/JR10028704",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Client Relation Specialist",
+          "url": "https://ia.ca/en/carrieres/job/JR10028558",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Corporate Branch Manager - Support",
+          "url": "https://ia.ca/en/carrieres/job/JR10028743",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Corporate Branch Manager - Support",
+          "url": "https://ia.ca/en/carrieres/job/JR10028744",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
         {
           "title": "Manager, ServiceNow Platform",
           "url": "https://ia.ca/en/carrieres/job/JR10028441",
@@ -1916,13 +1713,6 @@
         {
           "title": "Business Architecture Advisor, Data Solutions",
           "url": "https://ia.ca/en/carrieres/job/JR10028629",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-16"
-        },
-        {
-          "title": "Automobile Claims Adjuster",
-          "url": "https://ia.ca/en/carrieres/job/JR10028704",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-16"
@@ -2441,13 +2231,6 @@
         {
           "title": "Manager, Observability Platforms",
           "url": "https://ia.ca/en/carrieres/job/JR10028442",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-16"
-        },
-        {
-          "title": "Mobile Applications Developer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028365",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-16"
