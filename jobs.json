@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T04:58:49.975Z",
+  "lastUpdated": "2026-12-16T10:06:29.808Z",
   "sources": [
     {
       "id": "sunlife",
@@ -13,73 +13,297 @@
       "id": "agf",
       "name": "AGF",
       "url": "https://agf.wd3.myworkdayjobs.com/wday/cxs/agf/AGF_Careers/jobs",
-      "jobCount": 8,
-      "jobs": [
-        {
-          "title": "Associate, Wealth Solutions",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Associate--Wealth-Solutions_R11345",
-          "location": "Toronto, ON",
-          "department": "R11345",
-          "postedDate": "Posted 7 Days Ago"
-        },
-        {
-          "title": "Senior Manager, Payroll and Benefits",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Senior-Manager--Payroll-and-Benefits_R11343-1",
-          "location": "Toronto, ON",
-          "department": "R11343",
-          "postedDate": "Posted 18 Days Ago"
-        },
-        {
-          "title": "Data Engineer, Customer Data Platform",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Salesforce-Developer--Solution-Designer_R11306-3",
-          "location": "Toronto, ON",
-          "department": "R11306",
-          "postedDate": "Posted 20 Days Ago"
-        },
-        {
-          "title": "Investment Operations, Data Support Analyst (18-month contract)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Intermediate-Data-Support-Analyst_R11334-4",
-          "location": "Toronto, ON",
-          "department": "R11334",
-          "postedDate": "Posted 22 Days Ago"
-        },
-        {
-          "title": "Manager, Marketing - AGF Capital Partners",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Manager--Marketing---AGF-Capital-Partners_R11338-3",
-          "location": "Toronto, ON",
-          "department": "R11338",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Regional Sales Manager (Mutual Funds)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Regional-Sales-Manager--Mutual-Funds-_R11311-3",
-          "location": "Toronto, ON",
-          "department": "R11311",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Specialist, Marketing Technology (12-month contract)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Specialist--Marketing-Technology--12-month-contract-_R11319-2",
-          "location": "Toronto, ON",
-          "department": "R11319",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Manager, Organizational Capability - People & Culture",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Manager--Organizational-Capability---People---Culture_R11329-3",
-          "location": "Toronto, ON",
-          "department": "R11329",
-          "postedDate": "Posted 30+ Days Ago"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 429"
     },
     {
       "id": "fidelity",
       "name": "Fidelity",
       "url": "https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/fidelitycanada/jobs",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 429"
+      "jobCount": 40,
+      "jobs": [
+        {
+          "title": "Associate Wealth Advisor",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Associate-Wealth-Advisor_J72843-1",
+          "location": "Toronto Office",
+          "department": "J72843",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "VP Business Development Insurance",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/VP-Business-Development-Insurance_J73624",
+          "location": "Toronto Office",
+          "department": "J73624",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "IS Quality Assurance Analyst",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/IS-Quality-Assurance-Analyst_J73727",
+          "location": "Toronto Office",
+          "department": "J73727",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Manager  Customer Journey Enablement",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Manager--Customer-Journey-Enablement_J73730-1",
+          "location": "Mississauga Office",
+          "department": "J73730",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Business Risk Analyst Sr - Trading",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Business-Risk-Analyst-Sr---Trading_J73677",
+          "location": "Mississauga Office",
+          "department": "J73677",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Digital Experience Manager",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Digital-Experience-Manager_J73420",
+          "location": "Mississauga Office",
+          "department": "J73420",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Manager Security Architecture and Solutions",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Security-Architecture-and-Solutions_J71933",
+          "location": "Toronto Office",
+          "department": "J71933",
+          "postedDate": "Posted 5 Days Ago"
+        },
+        {
+          "title": "Software Developer Sr Process Automation and Orchestration",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Software-Developer-Sr-Process-Automation-and-Orchestration_J72525-1",
+          "location": "2 Locations",
+          "department": "J72525",
+          "postedDate": "Posted 5 Days Ago"
+        },
+        {
+          "title": "Wealth Administrator (Opportunity Available in Prince George)",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Vancouver-Office/Wealth-Administrator_J72559",
+          "location": "Vancouver Office",
+          "department": "J72559",
+          "postedDate": "Posted 5 Days Ago"
+        },
+        {
+          "title": "Prospectus Operations Manager",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Prospectus-Operations-Manager_J71755",
+          "location": "2 Locations",
+          "department": "J71755",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Client Experience Manager- Calgary",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Calgary-Office/Client-Experience-Manager--Calgary_J73594",
+          "location": "Calgary Office",
+          "department": "J73594",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Spécialiste des produits et régimes enregistrés | Plan Specialist Registered Products",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Montreal-Office/Spcialiste-des-produits-et-rgimes-enregistrs---Plan-Specialist-Registered-Products_J74242",
+          "location": "Montreal Office",
+          "department": "J74242",
+          "postedDate": "Posted 6 Days Ago"
+        },
+        {
+          "title": "Manager Operations Quality Control",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Operations-Quality-Control_J73723",
+          "location": "Toronto Office",
+          "department": "J73723",
+          "postedDate": "Posted 7 Days Ago"
+        },
+        {
+          "title": "Content Creator, Investly Growth",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Content-Creator--Digital-Product-Development_J73521-1",
+          "location": "Mississauga Office",
+          "department": "J73521",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Manager Regional Sales (Calgary)",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Calgary-Office/Manager-Regional-Sales--Calgary-_J72404",
+          "location": "Calgary Office",
+          "department": "J72404",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Software Developer",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Software-Developer_J72942",
+          "location": "Toronto Office",
+          "department": "J72942",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Manager Business Systems Analysis",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Business-Systems-Analysis_J73520-1",
+          "location": "Toronto Office",
+          "department": "J73520",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Dealer Compliance Analyst",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Dealer-Compliance-Analyst_J73509-1",
+          "location": "2 Locations",
+          "department": "J73509",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Team Manager Wealth Support",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Vancouver-Office/Team-Manager-Wealth-Support_J71235",
+          "location": "Vancouver Office",
+          "department": "J71235",
+          "postedDate": "Posted 12 Days Ago"
+        },
+        {
+          "title": "Procurement Specialist",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Procurement-Specialist_J72778",
+          "location": "Toronto Office",
+          "department": "J72778",
+          "postedDate": "Posted 13 Days Ago"
+        },
+        {
+          "title": "Business Operations Analyst Sr Wealth",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Business-Operations-Analyst-Sr-Wealth_J72972",
+          "location": "Mississauga Office",
+          "department": "J72972",
+          "postedDate": "Posted 14 Days Ago"
+        },
+        {
+          "title": "Team Manager AI Governance",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Team-Manager-AI-Governance_J73253",
+          "location": "Mississauga Office",
+          "department": "J73253",
+          "postedDate": "Posted 15 Days Ago"
+        },
+        {
+          "title": "Marketing Production Manager",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Marketing-Production-Manager_J73589",
+          "location": "2 Locations",
+          "department": "J73589",
+          "postedDate": "Posted 15 Days Ago"
+        },
+        {
+          "title": "Team Manager Digital Applications Development",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Team-Manager-Digital-Applications-Development_J72247-1",
+          "location": "Toronto Office",
+          "department": "J72247",
+          "postedDate": "Posted 16 Days Ago"
+        },
+        {
+          "title": "Business Systems Analyst FCC",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Business-Systems-Analyst-FCC_J73269-1",
+          "location": "2 Locations",
+          "department": "J73269",
+          "postedDate": "Posted 19 Days Ago"
+        },
+        {
+          "title": "HR Coordinator Bilingual - Campus Relations",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/HR-Coordinator-Bilingual---Campus-Relations_J73690",
+          "location": "2 Locations",
+          "department": "J73690",
+          "postedDate": "Posted 19 Days Ago"
+        },
+        {
+          "title": "Legal Counsel",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Legal-Counsel_J73454",
+          "location": "Toronto Office",
+          "department": "J73454",
+          "postedDate": "Posted 20 Days Ago"
+        },
+        {
+          "title": "Sales Compliance Analyst",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Sales-Compliance-Analyst_J72782",
+          "location": "Toronto Office",
+          "department": "J72782",
+          "postedDate": "Posted 20 Days Ago"
+        },
+        {
+          "title": "Interaction Quality Specialist",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Quality-Assurance-Specialist--Client-Service---Operations_J72939",
+          "location": "2 Locations",
+          "department": "J72939",
+          "postedDate": "Posted 20 Days Ago"
+        },
+        {
+          "title": "Technology Recruitment Consultant (contract)",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Recruitment-Consultant--contract-_J73473",
+          "location": "Toronto Office",
+          "department": "J73473",
+          "postedDate": "Posted 20 Days Ago"
+        },
+        {
+          "title": "Manager Wealth Financial Planning",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Wealth-Financial-Planning_J72845-1",
+          "location": "2 Locations",
+          "department": "J72845",
+          "postedDate": "Posted 21 Days Ago"
+        },
+        {
+          "title": "Plan Specialist Registered Products",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Plan-Specialist-Registered-Products_J72327",
+          "location": "3 Locations",
+          "department": "J72327",
+          "postedDate": "Posted 21 Days Ago"
+        },
+        {
+          "title": "Project Management Coordinator FCC",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Project-Management-Coordinator-FCC_J73221",
+          "location": "Mississauga Office",
+          "department": "J73221",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Program Manager FCC",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Program-Manager-FCC_J73144-1",
+          "location": "Mississauga Office",
+          "department": "J73144",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Manager Operations FCC - Mutual Funds",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Manager-Operations-FCC---Mutual-Funds_J73061-1",
+          "location": "Toronto Office",
+          "department": "J73061",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Operations Representative (Banking)",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Operations-Representative--Banking-_J67702",
+          "location": "Toronto Office",
+          "department": "J67702",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Directeur ou Directrice, Ventes régionales (Montréal) | Manager Regional Sales (Montreal)",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Montreal-Office/Directeur-ou-Directrice--Ventes-rgionales--Montral----Manager-Regional-Sales--Montreal-_J71027",
+          "location": "Montreal Office",
+          "department": "J71027",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "IS Workforce Manager (Resource Manager)",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/IS-Workforce-Manager--Resource-Manager-_J72328",
+          "location": "Toronto Office",
+          "department": "J72328",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Business Analyst - Data Warehouse & Business Intelligence",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Business-Analyst---Data-Warehouse---Business-Intelligence_J72200",
+          "location": "Toronto Office",
+          "department": "J72200",
+          "postedDate": "Posted 22 Days Ago"
+        },
+        {
+          "title": "Capacity Planning Manager PMO",
+          "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Capacity-Planning-Manager-PMO_J72436-1",
+          "location": "Mississauga Office",
+          "department": "J72436",
+          "postedDate": "Posted 22 Days Ago"
+        }
+      ]
     },
     {
       "id": "imco",
@@ -790,18 +1014,18 @@
           "postedDate": "2026-11-10"
         },
         {
-          "title": "Enterprise Risk Management Audit, Assistant Vice President",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Enterprise-Risk-Management-Audit--Assistant-Vice-President_R-789763-4/apply",
-          "location": "Princeton",
-          "department": "Finance and Audit",
-          "postedDate": "2026-11-23"
-        },
-        {
           "title": "Enterprise AI Integration Engineer, AVP",
           "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/GHR-AI-Engineer---Agentic-Integrations--MCP---A2A---Python---APIs--AVP_R-790375/apply",
           "location": "Princeton",
           "department": "Other",
           "postedDate": "2026-11-24"
+        },
+        {
+          "title": "Enterprise Risk Management Audit, Assistant Vice President",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Enterprise-Risk-Management-Audit--Assistant-Vice-President_R-789763-4/apply",
+          "location": "Princeton",
+          "department": "Finance and Audit",
+          "postedDate": "2026-11-23"
         },
         {
           "title": "Operations Client Service, Officer",
@@ -830,9 +1054,604 @@
       "id": "raymondjames",
       "name": "Raymond James",
       "url": "https://raymondjames.taleo.net/careersection/1_ca/jobsearch.ftl?lang=en",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "Waiting for selector `table#jobs tr a[href*=\"jobdetail\"], .requisitionListTable tr a, a[href*=\"jobdetail\"]` failed"
+      "jobCount": 85,
+      "jobs": [
+        {
+          "title": "Tax Associate, Tax Preparation Services (Contract)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600653&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Tax Specialist, Tax Preparation Services (Contract)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600654&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Agent(e) principal(e) de conformité",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600741&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600748&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Securities Associate",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600661&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Portfolio Advisory Associate",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600539&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Legal Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600679&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Compliance Officer",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600738&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600746&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Kelowna",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Branch Administrator",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600747&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Branch Compliance Supervisor",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600705&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "AB-Calgary",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600743&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Victoria",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Practice Management Consultant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600736&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Analyst, IT Security",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600744&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Operations Business Analyst",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600737&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Vice President, Client Partnerships - Solus Trust",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600729&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Wealth Advisor Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600732&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Ottawa",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Equity Research Associate",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600726&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Investment Advisor Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600593&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Markham",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Financial Advisor Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600733&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Waterloo",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Wealth Manager Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600731&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "AB-Calgary",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Tax Advisor",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600725&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Waterloo",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Engineer, DWP Endpoint Management",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600700&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Investment Advisor Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600722&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Adjoint(e) au conseiller, service de conseils en placement",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600723&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Associate, Application Support",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600684&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Associé, Soutien aux applications",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600688&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Business Development Assistant - 12 Month Contract",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600713&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Associate, Privacy",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600717&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Associate, Tax & Client Reporting - 6 Month Contract",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600720&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Legal Counsel",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600703&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Compliance Associate",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600718&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Analytics Engineer",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600701&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600698&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Coquitlam",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Branch Compliance Supervisor",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600690&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Superviseur principal de la conformité de la succursale",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600691&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Associate Advisor/Financial Planner",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600693&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Waterloo",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600689&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "AVP, Tax Consulting",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600685&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Vice-président adjoint ou vice-présidente adjointe, Planification patrimoniale",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600686&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Managed Account Trader",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600669&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Mutual Funds Associate - 18 Month Contract",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600681&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "VP, Controller",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600652&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Manager, Marketing Intelligence and Effectiveness",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600677&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Trust Advisor",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600634&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Client Service Coordinator/Administrative Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600667&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Waterloo",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Corporate Actions Associate",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600660&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Trust Officer",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600649&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Trust Administrator",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600648&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Trust Officer",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600650&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Financial Planner",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600605&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "AB-Edmonton",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600594&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Licensed Sales Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600588&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "AB-Edmonton",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "VP, Insurance Growth & Distribution",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600567&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Trust Administrator (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600564&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Conseiller fiduciaire principal ou conseillère fiduciaire principale (réquisition perpétuelle)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600481&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Trust Officer (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600469&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Business Analyst - 12 Month Contract",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600427&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Associate Trust Officer (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600385&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Chargé de comptes adjoint des services fiduciaires ou chargée de comptes adjointe des services fiduciaires (réquisition perpétuelle)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600386&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Financial Planner (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600392&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Trust Administrator (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600329&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrateur/administratrice fiduciaire (réquisition perpétuelle)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600330&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Trust Officer (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600328&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Chargé de comptes des services fiduciaires ou chargée de comptes des services fiduciaires (réquisition perpétuelle)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600331&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Advisor Internship Program (AIP) (Victoria/Kelowna)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600193&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Advisor Internship Program (AIP) (Toronto/Waterloo/Ottawa)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600192&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Advisor Internship Program (AIP) (Calgary/Edmonton/Saskatoon)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600191&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "Multiple Locations",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Licensed Financial Advisor Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600131&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "AB-Calgary",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Licensed Wealth Advisor Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500694&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "AB-Calgary",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Certified Financial Planner",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500703&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Barrie",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Licensed Assistant",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500702&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Barrie",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Licensed Sales Assistant (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403509&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Investment Banking Analyst/Associate (Future Opportunities)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500244&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Adjoint(e) au conseiller, service de conseils en placement (réquisition perpétuelle)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403015&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Investment Advisor Assistant (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403516&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500006&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Licensed Sales Assistant (evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2402021&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant (evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2401046&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Victoria",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Investment Banking Analyst/Associate (Future Opportunities)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500244&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "ON-Toronto",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Adjoint(e) au conseiller, service de conseils en placement (réquisition perpétuelle)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403015&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Investment Advisor Assistant (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2403516&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "QC-Montréal",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant (Evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2500006&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Licensed Sales Assistant (evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2402021&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Vancouver",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Administrative Assistant (evergreen)",
+          "url": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2401046&tz=GMT%2B00%3A00&tzname=UTC",
+          "location": "BC-Victoria",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "mackenzie",
@@ -1036,7 +1855,7 @@
       "id": "iawealth",
       "name": "IA Wealth",
       "url": "https://ia.ca/jobs/jobs-available",
-      "jobCount": 94,
+      "jobCount": 93,
       "jobs": [
         {
           "title": "Manager, ServiceNow Platform",
@@ -1342,13 +2161,6 @@
         {
           "title": "Senior Advisor, Product Promotion",
           "url": "https://ia.ca/en/carrieres/job/JR10028579",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-16"
-        },
-        {
-          "title": "Senior Developer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028294",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-16"
