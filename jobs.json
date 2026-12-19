@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T01:56:36.998Z",
+  "lastUpdated": "2026-12-19T15:45:37.907Z",
   "sources": [
     {
       "id": "sunlife",
@@ -13,79 +13,9 @@
       "id": "agf",
       "name": "AGF",
       "url": "https://agf.wd3.myworkdayjobs.com/wday/cxs/agf/AGF_Careers/jobs",
-      "jobCount": 10,
-      "jobs": [
-        {
-          "title": "Fixed Income Credit Research Analyst (Boston)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Boston-MA/Fixed-Income-Credit-Research-Analyst--Boston-_R11337-1",
-          "location": "Boston, MA",
-          "department": "R11337",
-          "postedDate": "Posted Today"
-        },
-        {
-          "title": "Senior Data Engineer, Investment Management",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Senior-Data-Engineer--Investment-Management_R11348",
-          "location": "Toronto, ON",
-          "department": "R11348",
-          "postedDate": "Posted Yesterday"
-        },
-        {
-          "title": "Associate, Wealth Solutions",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Associate--Wealth-Solutions_R11345",
-          "location": "Toronto, ON",
-          "department": "R11345",
-          "postedDate": "Posted 10 Days Ago"
-        },
-        {
-          "title": "Senior Manager, Payroll and Benefits",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Senior-Manager--Payroll-and-Benefits_R11343-1",
-          "location": "Toronto, ON",
-          "department": "R11343",
-          "postedDate": "Posted 21 Days Ago"
-        },
-        {
-          "title": "Data Engineer, Customer Data Platform",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Salesforce-Developer--Solution-Designer_R11306-3",
-          "location": "Toronto, ON",
-          "department": "R11306",
-          "postedDate": "Posted 23 Days Ago"
-        },
-        {
-          "title": "Investment Operations, Data Support Analyst (18-month contract)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Intermediate-Data-Support-Analyst_R11334-4",
-          "location": "Toronto, ON",
-          "department": "R11334",
-          "postedDate": "Posted 25 Days Ago"
-        },
-        {
-          "title": "Manager, Marketing - AGF Capital Partners",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Manager--Marketing---AGF-Capital-Partners_R11338-3",
-          "location": "Toronto, ON",
-          "department": "R11338",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Regional Sales Manager (Mutual Funds)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Regional-Sales-Manager--Mutual-Funds-_R11311-3",
-          "location": "Toronto, ON",
-          "department": "R11311",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Specialist, Marketing Technology (12-month contract)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Specialist--Marketing-Technology--12-month-contract-_R11319-2",
-          "location": "Toronto, ON",
-          "department": "R11319",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Manager, Organizational Capability - People & Culture",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Manager--Organizational-Capability---People---Culture_R11329-3",
-          "location": "Toronto, ON",
-          "department": "R11329",
-          "postedDate": "Posted 30+ Days Ago"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 429"
     },
     {
       "id": "fidelity",
@@ -99,9 +29,107 @@
       "id": "imco",
       "name": "IMCO",
       "url": "https://imcoinvest.wd3.myworkdayjobs.com/wday/cxs/imcoinvest/IMCO/jobs",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 429"
+      "jobCount": 14,
+      "jobs": [
+        {
+          "title": "Senior Associate, Client Reporting and Investment Insights",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Associate--Client-Reporting-and-Investment-Insights_R26-214",
+          "location": "Toronto - 16 York St",
+          "department": "R26-214",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Associate Portfolio Manager, Portfolio Construction",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Portfolio-Manager--Portfolio-Construction_R26-210-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-210",
+          "postedDate": "Posted 5 Days Ago"
+        },
+        {
+          "title": "Director, Enterprise Legal",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Director--Enterprise-Legal_R26-191-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-191",
+          "postedDate": "Posted 17 Days Ago"
+        },
+        {
+          "title": "Associate, Business Continuity",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate--Business-Continuity_R26-190-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-190",
+          "postedDate": "Posted 26 Days Ago"
+        },
+        {
+          "title": "Lead AI Architect",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Lead-AI-Architect_R26-187-2",
+          "location": "Toronto - 16 York St",
+          "department": "R26-187",
+          "postedDate": "Posted 29 Days Ago"
+        },
+        {
+          "title": "Lead AI Governance",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Lead-AI-Governance_R26-189-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-189",
+          "postedDate": "Posted 29 Days Ago"
+        },
+        {
+          "title": "Manager, AI Platform Observability & Monitoring",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--AI-Platform-Observability---Monitoring_R26-188-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-188",
+          "postedDate": "Posted 29 Days Ago"
+        },
+        {
+          "title": "Associate Investment Risk Research and Analytics",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Investment-Risk-Research-and-Analytics_R26-128-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-128",
+          "postedDate": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Manager, Total Rewards",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Total-Rewards_R26-185-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-185",
+          "postedDate": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Senior Manager, Financial Planning and Analysis",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Manager--Financial-Planning-and-Analysis_R26-180-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-180",
+          "postedDate": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Manager, Client Financial Reporting",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Client-Financial-Reporting_R26-183-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-183",
+          "postedDate": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Associate Portfolio Manager, Public Credit",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Portfolio-Manager--Public-Credit_R26-184-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-184",
+          "postedDate": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Senior Associate, Investment Risk",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Associate--Investment-Risk_R26-153-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-153",
+          "postedDate": "Posted 30+ Days Ago"
+        },
+        {
+          "title": "Principal, Investment Insights",
+          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Investment-Insights_R26-131-1",
+          "location": "Toronto - 16 York St",
+          "department": "R26-131",
+          "postedDate": "Posted 30+ Days Ago"
+        }
+      ]
     },
     {
       "id": "optrust",
@@ -115,9 +143,289 @@
       "id": "aviva",
       "name": "Aviva",
       "url": "https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/External/jobs",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 429"
+      "jobCount": 40,
+      "jobs": [
+        {
+          "title": "Program Manager",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Program-Manager_R-176484",
+          "location": "2 Locations",
+          "department": "R-176484",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Branch Manager, Contract Surety",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Vancouver/Branch-Manager--Contract-Surety_R-176799-1",
+          "location": "Vancouver",
+          "department": "R-176799",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Sr. Manager, Commercial Surety",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Sr-Manager--Commercial-Surety_R-176798",
+          "location": "3 Locations",
+          "department": "R-176798",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Multi-Asset Solutions Strategist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Multi-Asset-Solutions-Strategist_R-176674-1",
+          "location": "London (UK)",
+          "department": "R-176674",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Agile Delivery Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Agile-Delivery-Specialist_R-175411",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-175411",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Engineering Manager (Cloud & DevOps)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/DevOps---Architecture-Manager_R-174894",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-174894",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Customer Reception Advisor",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/UK---Bristol---St-Thomas-Street/Customer-Reception-Advisor_R-176659",
+          "location": "UK - Bristol - St Thomas Street",
+          "department": "R-176659",
+          "postedDate": "Posted Yesterday"
+        },
+        {
+          "title": "Quantitative Developer - Multi-Asset",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Quantitative-Developer_R-176602-2",
+          "location": "London (UK)",
+          "department": "R-176602",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Actuarial Modelling & Data Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial-Modelling-Specialist_R-176110",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176110",
+          "postedDate": "Posted 2 Days Ago"
+        },
+        {
+          "title": "Expert(e) en sinistres – Habitation",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Expert-e--en-sinistres---Habitation_R-175405-1",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175405",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Associate Project Manager",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Associate-Project-Manager_R-176653",
+          "location": "2 Locations",
+          "department": "R-176653",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Commercial Auto Claims Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Oakville-ON-1335-North-Service-Road-East/Commercial-Auto-Claims-Specialist_R-176612",
+          "location": "Canada - Oakville ON 1335 North Service Road East",
+          "department": "R-176612",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Souscripteur·trice Sénior — Assurance des entreprises (P&C)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Souscripteurtrice-Snior---Assurance-des-entreprises--P-C-_R-172327",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-172327",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Spécialiste en production, Assurance des entreprises (P&C)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Spcialiste-en-production--Assurance-des-entreprises--P-C-_R-175634",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-175634",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Technical Controls Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Technical-Controls-Specialist_R-176710",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176710",
+          "postedDate": "Posted 3 Days Ago"
+        },
+        {
+          "title": "Auto Claims Advisor",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Calgary/Auto-Claims-Advisor_R-166805-1",
+          "location": "2 Locations",
+          "department": "R-166805",
+          "postedDate": "Posted 4 Days Ago"
+        },
+        {
+          "title": "Insurance Solutions Strategist - 12 Month FTC",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Insurance-Solutions-Strategist---12-Month-FTC_R-176486-1",
+          "location": "London (UK)",
+          "department": "R-176486",
+          "postedDate": "Posted 4 Days Ago"
+        },
+        {
+          "title": "Sales Insurance Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Sales-Insurance-Specialist_R-174790-1",
+          "location": "Markham",
+          "department": "R-174790",
+          "postedDate": "Posted 4 Days Ago"
+        },
+        {
+          "title": "Senior Business Analyst",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/Senior-Business-Analyst_R-176613",
+          "location": "Toronto",
+          "department": "R-176613",
+          "postedDate": "Posted 4 Days Ago"
+        },
+        {
+          "title": "Commercial Property Claims Adjuster",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Commercial-Property-Claims-Adjuster_R-172081",
+          "location": "3 Locations",
+          "department": "R-172081",
+          "postedDate": "Posted 4 Days Ago"
+        },
+        {
+          "title": "Senior Test Automation Engineer / Technical Lead",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Senior-Test-Automation-Engineer---Technical-Lead_R-176618",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176618",
+          "postedDate": "Posted 4 Days Ago"
+        },
+        {
+          "title": "Salesforce Junior QA Engineer",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Salesforce-Junior-QA-Engineer_R-176616",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176616",
+          "postedDate": "Posted 4 Days Ago"
+        },
+        {
+          "title": "Senior Analyst, Claims Analytics",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Analyst--Claims-Analytics_R-176606-1",
+          "location": "Markham",
+          "department": "R-176606",
+          "postedDate": "Posted 5 Days Ago"
+        },
+        {
+          "title": "Senior Investment Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Senior-Investment-Specialist_R-176588-2",
+          "location": "London (UK)",
+          "department": "R-176588",
+          "postedDate": "Posted 5 Days Ago"
+        },
+        {
+          "title": "Commercial Underwriter",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Ottawa-ON-2100-112-Kent-Street/Commercial-Underwriter_R-175028",
+          "location": "5 Locations",
+          "department": "R-175028",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Vice President, Property and Exposure Management",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Toronto/VP--Property-and-Exposure-Management_R-175905",
+          "location": "Toronto",
+          "department": "R-175905",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Sales Insurance Advisor",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Sales-Insurance-Advisor_R-176542",
+          "location": "Markham",
+          "department": "R-176542",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Assistant(e) bilingue à la souscription",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Assistant-e--bilingue--la-souscription_R-176002-1",
+          "location": "Canada - Montreal QC 630 boul René Lévesque Ouest",
+          "department": "R-176002",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Senior Actuarial Analyst",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Senior-Actuarial-Analyst--Claims-Analytics_R-171057",
+          "location": "Markham",
+          "department": "R-171057",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Partenaire principal en acquisition de talents / Senior Talent Acquisition Partner",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Canada---Montreal-QC-630-boul-Ren-Lvesque-Ouest/Partenaire-principal-en-acquisition-de-talents---Senior-Talent-Acquisition-Partner_R-176506",
+          "location": "2 Locations",
+          "department": "R-176506",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Actuarial Data Engineer",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial-Data-Engineer_R-176518",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176518",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Actuarial Specialist",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial-Specialist_R-176517",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176517",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Actuarial Analyst",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Poland---Warsaw---ASEC/Actuarial-Analyst_R-176515",
+          "location": "Poland - Warsaw - ASEC",
+          "department": "R-176515",
+          "postedDate": "Posted 8 Days Ago"
+        },
+        {
+          "title": "Client Admin Support (My Money)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/UK---Leatherhead---Building-4/Client-Admin-Support--My-Money-_R-176257",
+          "location": "UK - Leatherhead - Building 4",
+          "department": "R-176257",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Client Admin Support",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Sheffield/Client-Admin-Support_R-176259",
+          "location": "Sheffield",
+          "department": "R-176259",
+          "postedDate": "Posted 9 Days Ago"
+        },
+        {
+          "title": "Market Data Manager",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Market-Data-Manager_R-175390-2",
+          "location": "London (UK)",
+          "department": "R-175390",
+          "postedDate": "Posted 10 Days Ago"
+        },
+        {
+          "title": "Loss Adjustor - West Yorkshire (Huddersfield/Bradford)",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Home-Based-Other/Loss-Adjustor---West-Yorkshire--Huddersfield-Bradford-_R-175979-1",
+          "location": "Home Based Other",
+          "department": "R-175979",
+          "postedDate": "Posted 10 Days Ago"
+        },
+        {
+          "title": "Desk Appraiser - Building Damage",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Desk-Appraiser---Building-Damage_R-176395",
+          "location": "8 Locations",
+          "department": "R-176395",
+          "postedDate": "Posted 11 Days Ago"
+        },
+        {
+          "title": "Intermediate / Senior Underwriter, High Net Worth",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Intermediate---Senior-Underwriter--High-Net-Worth_R-171941",
+          "location": "4 Locations",
+          "department": "R-171941",
+          "postedDate": "Posted 11 Days Ago"
+        },
+        {
+          "title": "Program Manager - Guidewire",
+          "url": "https://aviva.wd1.myworkdayjobs.com/External/job/Markham/Program-Manager---Guidewire_R-176340",
+          "location": "Markham",
+          "department": "R-176340",
+          "postedDate": "Posted 11 Days Ago"
+        }
+      ]
     },
     {
       "id": "blackrock",
@@ -130,9 +438,184 @@
       "id": "canadalife",
       "name": "Canada Life",
       "url": "https://jobs.canadalife.com/go/All-Jobs/9170201/",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "fetch failed"
+      "jobCount": 25,
+      "jobs": [
+        {
+          "title": "Investment & Retirement SpecialistInvestment & Retirement Specialist",
+          "url": "https://jobs.canadalife.com/job/Calgary-Investment-&-Retirement-Specialist-AB/1455803633/",
+          "location": "Calgary, AB, CA\n            \n                +6 more…",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 19, 2026"
+        },
+        {
+          "title": "Disability Case ManagerDisability Case Manager",
+          "url": "https://jobs.canadalife.com/job/London-Disability-Case-Manager-ON/1444508333/",
+          "location": "London, ON, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 19, 2026"
+        },
+        {
+          "title": "Account Executive, Group BenefitsAccount Executive, Group Benefits",
+          "url": "https://jobs.canadalife.com/job/Halifax-Account-Executive%2C-Group-Benefits-Nova/1258429401/",
+          "location": "Halifax, Nova Scotia, CA\n            \n                +3 more…",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 18, 2026"
+        },
+        {
+          "title": "Canada Life + Lime Connect DevOps & Technology Summer Internship & Scholarship AwardCanada Life + Lime Connect DevOps & Technology Summer Internship & Scholarship Award",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Canada-Life-%2B-Lime-Connect-DevOps-&-Technology-Summer-Internship-&-Scholarship-Award-MB/1271689401/",
+          "location": "Winnipeg, MB, CA\n            \n                +2 more…",
+          "department": "Students and New Graduates",
+          "postedDate": "Dec 18, 2026"
+        },
+        {
+          "title": "Analyst, Group Electronic Enrolment (Bilingual)Analyst, Group Electronic Enrolment (Bilingual)",
+          "url": "https://jobs.canadalife.com/job/Montreal-Analyst%2C-Group-Electronic-Enrolment-%28Bilingual%29-Queb/1458193333/",
+          "location": "Montreal, Quebec, CA\n            \n                +3 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 18, 2026"
+        },
+        {
+          "title": "Bilingual (Fr/En) Intake Coordinator Group DisabilityBilingual (Fr/En) Intake Coordinator Group Disability",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Bilingual-%28FrEn%29-Intake-Coordinator-Group-Disability-MB/1440240233/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 18, 2026"
+        },
+        {
+          "title": "Product Manager, Protection & Specialty ProductsProduct Manager, Protection & Specialty Products",
+          "url": "https://jobs.canadalife.com/job/London-Product-Manager%2C-Protection-&-Specialty-Products-ON/1459028533/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 18, 2026"
+        },
+        {
+          "title": "Manager, Creditor PricingManager, Creditor Pricing",
+          "url": "https://jobs.canadalife.com/job/Toronto-Manager%2C-Creditor-Pricing-ON/1467924333/",
+          "location": "Toronto, ON, CA\n            \n                +1 more…",
+          "department": "Actuarial and Investments and Finance",
+          "postedDate": "Dec 18, 2026"
+        },
+        {
+          "title": "Registrations AgentRegistrations Agent",
+          "url": "https://jobs.canadalife.com/job/London-Registrations-Agent-ON/1467986633/",
+          "location": "London, ON, CA\n            \n                +1 more…",
+          "department": "Actuarial and Investments and Finance",
+          "postedDate": "Dec 18, 2026"
+        },
+        {
+          "title": "Non-Insured Billing AdministratorNon-Insured Billing Administrator",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Non-Insured-Billing-Administrator-MB/1467844333/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Actuarial and Investments and Finance",
+          "postedDate": "Dec 18, 2026"
+        },
+        {
+          "title": "Solutions Architect (ECM)Solutions Architect (ECM)",
+          "url": "https://jobs.canadalife.com/job/Toronto-Solutions-Architect-%28ECM%29-ON/1449599533/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 17, 2026"
+        },
+        {
+          "title": "AVP Contact Centre Value CreationAVP Contact Centre Value Creation",
+          "url": "https://jobs.canadalife.com/job/London-AVP-Contact-Centre-Value-Creation-ON/1467049233/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 17, 2026"
+        },
+        {
+          "title": "Senior Technical Support SpecialistSenior Technical Support Specialist",
+          "url": "https://jobs.canadalife.com/job/Toronto-Senior-Technical-Support-Specialist-ON/1467465633/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 17, 2026"
+        },
+        {
+          "title": "Manager, Banking OperationsManager, Banking Operations",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Manager%2C-Banking-Operations-MB/1467348633/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 17, 2026"
+        },
+        {
+          "title": "Senior Counsel CorporateSenior Counsel Corporate",
+          "url": "https://jobs.canadalife.com/job/Toronto-Senior-Counsel-Corporate-ON/1467507133/",
+          "location": "Toronto, ON, CA",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 17, 2026"
+        },
+        {
+          "title": "Counsel CorporateCounsel Corporate",
+          "url": "https://jobs.canadalife.com/job/Winnipeg-Counsel-Corporate-MB/1467506933/",
+          "location": "Winnipeg, MB, CA",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 17, 2026"
+        },
+        {
+          "title": "Assistant Vice-President, Workplace Retirement & Savings (WRS) Best PracticesAssistant Vice-President, Workplace Retirement & Savings (WRS) Best Practices",
+          "url": "https://jobs.canadalife.com/job/London-Assistant-Vice-President%2C-Workplace-Retirement-&-Savings-%28WRS%29-Best-Practices-ON/1467488733/",
+          "location": "London, ON, CA\n            \n                +3 more…",
+          "department": "Sales and Business Development",
+          "postedDate": "Dec 17, 2026"
+        },
+        {
+          "title": "Investment Specialist (1 year contract)Investment Specialist (1 year contract)",
+          "url": "https://jobs.canadalife.com/job/Saskatoon-Saskatchewan-Investment-Specialist-%281-year-contract%29-SK-S7T-0J1/1467485933/",
+          "location": "Saskatoon Saskatchewan, SK, CA, S7T 0J1\n            \n                +3 more…",
+          "department": "Customer Service and Administration",
+          "postedDate": "Dec 17, 2026"
+        },
+        {
+          "title": "Disability Claims AdministratorDisability Claims Administrator",
+          "url": "https://jobs.canadalife.com/job/Vancouver-Disability-Claims-Administrator-Brit/1452589133/",
+          "location": "Vancouver, British Columbia, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Customer Data Technician (Student Position)Customer Data Technician (Student Position)",
+          "url": "https://jobs.canadalife.com/job/Kitchener-Ontario-Customer-Data-Technician-%28Student-Position%29-ON-N2P-2G5/1444837233/",
+          "location": "Kitchener Ontario, ON, CA, N2P 2G5\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Bilingual (Fr/En) Human Resources ManagerBilingual (Fr/En) Human Resources Manager",
+          "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-%28FrEn%29-Human-Resources-Manager-Queb/1443990633/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Corporate Functions",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Support Experience Delivery LeadSupport Experience Delivery Lead",
+          "url": "https://jobs.canadalife.com/job/London-Support-Experience-Delivery-Lead-ON/1466912533/",
+          "location": "London, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Quality Engineering Delivery 3 (Lead)Quality Engineering Delivery 3 (Lead)",
+          "url": "https://jobs.canadalife.com/job/Toronto-Ontario-Quality-Engineering-Delivery-3-%28Lead%29-ON-M5T-3M3/1466948033/",
+          "location": "Toronto Ontario, ON, CA, M5T 3M3\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Supervisor, Claims Review (Bilingual)Supervisor, Claims Review (Bilingual)",
+          "url": "https://jobs.canadalife.com/job/Montreal-Supervisor%2C-Claims-Review-%28Bilingual%29-Queb/1466962733/",
+          "location": "Montreal, Quebec, CA",
+          "department": "Claims Management",
+          "postedDate": "Dec 16, 2026"
+        },
+        {
+          "title": "Quality Engineering Delivery - 1Quality Engineering Delivery - 1",
+          "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-1-ON/1466380433/",
+          "location": "Toronto, ON, CA\n            \n                +2 more…",
+          "department": "Digital Technology",
+          "postedDate": "Dec 15, 2026"
+        }
+      ]
     },
     {
       "id": "cibcmellon",
@@ -240,9 +723,422 @@
       "id": "igm",
       "name": "IGM",
       "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing_summary&resultType=XML",
-      "jobCount": 0,
-      "jobs": [],
-      "error": "HTTP 504"
+      "jobCount": 59,
+      "jobs": [
+        {
+          "title": "Advisor, IG Wealth Connect (Quebec)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=13858",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Advisor, IG Wealth Management, Corporate Channel - Quebec City",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14360",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Bilingual Advisor IG Wealth Connect",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=13251",
+          "location": "Location\nAlberta|British Columbia|Manitoba|New Brunswick|Newfoundland & Labrador|North West Territories|Nova Scotia|Ontario|Prince Edward Island|Quebec|Saskatchewan|Yukon",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Bilingual Advisor, IG Wealth Management, Corporate Channel (Mutual fund licensed) - Montreal",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14386",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Bilingual Business Development Advisor, Insurances - IG Wealth Connect",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14036",
+          "location": "Location\nAlberta|Ontario|Manitoba|Quebec|British Columbia|New Brunswick|Newfoundland & Labrador|North West Territories|Nova Scotia|Prince Edward Island|Saskatchewan|Yukon",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Bilingual Service Specialist, CC Advisor Support",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14348",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Bilingual Wealth Advisor (Mutual funds licensed) - Ottawa",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14390",
+          "location": "Location\nOntario",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Coordinator Entitlements",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14445",
+          "location": "Location\nOntario",
+          "department": "General",
+          "postedDate": "2026-12-18"
+        },
+        {
+          "title": "Coordinator Region Office Operations - Quebec Lebourgneuf",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14401",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Coordinator Region Office Operations - St-Sauveur",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14263",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Coordinator, Region Office Operations - Saguenay",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14439",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-17"
+        },
+        {
+          "title": "Coordinator, Region Office Operations - Sudbury, ON",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14304",
+          "location": "Location\nOntario",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Coordinator, Region Office Operations - Winnipeg South",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14436",
+          "location": "Location\nBritish Columbia",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Digital Product Manager",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14413",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Director Compensation",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14247",
+          "location": "Location\nOntario",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Director, Corporate Security",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14406",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-17"
+        },
+        {
+          "title": "Director, IG Wealth Connect - Vancouver, BC",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14435",
+          "location": "Location\nBritish Columbia",
+          "department": "General",
+          "postedDate": "2026-12-17"
+        },
+        {
+          "title": "District Vice-President",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14357",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Financial Planning Internship - Wealth Advisor Practice -  Summer 2027",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14444",
+          "location": "Location\nAlberta|British Columbia|Manitoba|New Brunswick|Newfoundland & Labrador|North West Territories|Nova Scotia|Ontario|Prince Edward Island|Quebec|Saskatchewan|Yukon",
+          "department": "General",
+          "postedDate": "2026-12-18"
+        },
+        {
+          "title": "Manager Compliance Tier 1",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=13975",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Manager Procurement Operations",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14423",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Manager, Mortgage &amp; Banking Solutions, Ontario",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14394",
+          "location": "Location\nOntario",
+          "department": "General",
+          "postedDate": "2026-12-07"
+        },
+        {
+          "title": "Manager, Workplace Health and Safety",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14395",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Plan Manager, Asset Management Operations, Winnipeg/Toronto",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14373",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Portfolio Strategist",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14297",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "SAP Configuration Analyst",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14437",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Senior Payroll Specialist (Full Time Contract 14 Months)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14434",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Senior Specialist Advisor Recruitment Experience",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14443",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-18"
+        },
+        {
+          "title": "Senior Specialist Client Banking",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14441",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-17"
+        },
+        {
+          "title": "Senior Specialist, AI &amp; Automation Development",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14442",
+          "location": "Location\nManitoba|Ontario|Quebec",
+          "department": "General",
+          "postedDate": "2026-12-18"
+        },
+        {
+          "title": "Summer 2027 Intern - Compliance (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14431",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer 2027 Intern - ITSM Governance &amp; Process Pod",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14440",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-17"
+        },
+        {
+          "title": "Summer Intern 2027 - AI Internship Program",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14438",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Summer Intern 2027 - Analytics &amp; Reporting Department",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14414",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Business and Data Platforms (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14430",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Business Architecture or Architecture Governance",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14417",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Corporate Platform - Financial Systems Pod",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14418",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Corporate Platform, Corporate Compensation Pod",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14420",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Corporate Platforms - Finance, Data and Reporting",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14422",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Corporate Platforms - HCM",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14419",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Data Engineering (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14425",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Data Science (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14416",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Marketing IG",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14415",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer Intern 2027 - Operations Support Services (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14427",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Platform Developer (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14424",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Procurement Services (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14426",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Quebec Strategy &amp; Planning (Montreal Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14429",
+          "location": "Location\nQuebec",
+          "department": "General",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Summer Intern 2027 - Real Estate &amp; Facilities Department (Winnipeg Office)",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14421",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Vice President Investment &amp; Program Portfolio Manager",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14296",
+          "location": "Location\nManitoba|Ontario",
+          "department": "General",
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Vice President, AI Accelerator",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14412",
+          "location": "Location\nManitoba|Ontario|Quebec",
+          "department": "General",
+          "postedDate": "2026-12-10"
+        },
+        {
+          "title": "Wealth Advisor (Mutual fund licensed) - Collingwood, Ontario",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14208",
+          "location": "Location\nOntario",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Wealth Advisor (Mutual fund licensed) - Regina, Saskatchewan",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14169",
+          "location": "Location\nSaskatchewan",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Corner Brook, Newfoundland",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=13884",
+          "location": "Location\nNewfoundland & Labrador",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Edmonton",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14383",
+          "location": "Location\nAlberta",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Saint John, New Brunswick",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14410",
+          "location": "Location\nNew Brunswick",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Sydney Nova Scotia",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14387",
+          "location": "Location\nNova Scotia",
+          "department": "General",
+          "postedDate": "2026-12-16"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Victoria, British Columbia",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14382",
+          "location": "Location\nBritish Columbia",
+          "department": "General",
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Western Canada",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14397",
+          "location": "Location\nAlberta|British Columbia|Manitoba|Saskatchewan",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Wealth Advisor (Mutual funds licensed) - Winnipeg South",
+          "url": "https://career17.sapsf.com/career?company=investorsgP&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=14409",
+          "location": "Location\nManitoba",
+          "department": "General",
+          "postedDate": "2026-12-11"
+        }
+      ]
     },
     {
       "id": "statestreet",
@@ -1155,8 +2051,15 @@
       "id": "iawealth",
       "name": "IA Wealth",
       "url": "https://ia.ca/jobs/jobs-available",
-      "jobCount": 97,
+      "jobCount": 94,
       "jobs": [
+        {
+          "title": "Senior Software Designer",
+          "url": "https://ia.ca/en/carrieres/job/JR10028279",
+          "location": "Canada",
+          "department": "General",
+          "postedDate": "2026-12-19"
+        },
         {
           "title": "Head of Investment Engineering and Analytics, General Funds and Asset Allocation",
           "url": "https://ia.ca/en/carrieres/job/JR10028822",
@@ -1202,13 +2105,6 @@
         {
           "title": "Legal Technician – Continuous Disclosure, Corporate Affairs and Governance",
           "url": "https://ia.ca/en/carrieres/job/JR10028062",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-19"
-        },
-        {
-          "title": "Senior Software Designer",
-          "url": "https://ia.ca/en/carrieres/job/JR10028279",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-19"
@@ -1452,13 +2348,6 @@
           "postedDate": "2026-12-19"
         },
         {
-          "title": "Practice Lead, Claims",
-          "url": "https://ia.ca/en/carrieres/job/JR10028701",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-19"
-        },
-        {
           "title": "Regional Vice-President, Sales, Individual Savings and Retirement, Western Canada",
           "url": "https://ia.ca/en/carrieres/job/JR10028616",
           "location": "Canada",
@@ -1587,13 +2476,6 @@
         {
           "title": "Project Manager",
           "url": "https://ia.ca/en/carrieres/job/JR10028596",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-19"
-        },
-        {
-          "title": "Paralegal, Investments",
-          "url": "https://ia.ca/en/carrieres/job/JR10028553",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-19"
@@ -1783,13 +2665,6 @@
         {
           "title": "Manager, Observability Platforms",
           "url": "https://ia.ca/en/carrieres/job/JR10028442",
-          "location": "Canada",
-          "department": "General",
-          "postedDate": "2026-12-19"
-        },
-        {
-          "title": "Quality, Validation and Automation Architect",
-          "url": "https://ia.ca/en/carrieres/job/JR10028437",
           "location": "Canada",
           "department": "General",
           "postedDate": "2026-12-19"
