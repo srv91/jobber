@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T02:20:13.725Z",
+  "lastUpdated": "2026-12-27T17:18:43.864Z",
   "sources": [
     {
       "id": "sunlife",
@@ -13,79 +13,9 @@
       "id": "agf",
       "name": "AGF",
       "url": "https://agf.wd3.myworkdayjobs.com/wday/cxs/agf/AGF_Careers/jobs",
-      "jobCount": 10,
-      "jobs": [
-        {
-          "title": "Senior Data Engineer, Investment Management",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Senior-Data-Engineer--Investment-Management_R11348",
-          "location": "Toronto, ON",
-          "department": "R11348",
-          "postedDate": "Posted 7 Days Ago"
-        },
-        {
-          "title": "Fixed Income Credit Research Analyst (Boston)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Boston-MA/Fixed-Income-Credit-Research-Analyst--Boston-_R11337-1",
-          "location": "Boston, MA",
-          "department": "R11337",
-          "postedDate": "Posted 8 Days Ago"
-        },
-        {
-          "title": "Associate, Wealth Solutions",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Associate--Wealth-Solutions_R11345",
-          "location": "Toronto, ON",
-          "department": "R11345",
-          "postedDate": "Posted 18 Days Ago"
-        },
-        {
-          "title": "Senior Manager, Payroll and Benefits",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Senior-Manager--Payroll-and-Benefits_R11343-1",
-          "location": "Toronto, ON",
-          "department": "R11343",
-          "postedDate": "Posted 29 Days Ago"
-        },
-        {
-          "title": "Data Engineer, Customer Data Platform",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Salesforce-Developer--Solution-Designer_R11306-3",
-          "location": "Toronto, ON",
-          "department": "R11306",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Investment Operations, Data Support Analyst (18-month contract)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Intermediate-Data-Support-Analyst_R11334-4",
-          "location": "Toronto, ON",
-          "department": "R11334",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Manager, Marketing - AGF Capital Partners",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Manager--Marketing---AGF-Capital-Partners_R11338-3",
-          "location": "Toronto, ON",
-          "department": "R11338",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Regional Sales Manager (Mutual Funds)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Regional-Sales-Manager--Mutual-Funds-_R11311-3",
-          "location": "Toronto, ON",
-          "department": "R11311",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Specialist, Marketing Technology (12-month contract)",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Specialist--Marketing-Technology--12-month-contract-_R11319-2",
-          "location": "Toronto, ON",
-          "department": "R11319",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Manager, Organizational Capability - People & Culture",
-          "url": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Manager--Organizational-Capability---People---Culture_R11329-3",
-          "location": "Toronto, ON",
-          "department": "R11329",
-          "postedDate": "Posted 30+ Days Ago"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 429"
     },
     {
       "id": "fidelity",
@@ -99,128 +29,9 @@
       "id": "imco",
       "name": "IMCO",
       "url": "https://imcoinvest.wd3.myworkdayjobs.com/wday/cxs/imcoinvest/IMCO/jobs",
-      "jobCount": 17,
-      "jobs": [
-        {
-          "title": "Manager, Enterprise Strategy",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Enterprise-Strategy_R26-216-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-216",
-          "postedDate": "Posted 2 Days Ago"
-        },
-        {
-          "title": "Senior Project Manager",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Project-Manager_R26-178-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-178",
-          "postedDate": "Posted 3 Days Ago"
-        },
-        {
-          "title": "Manager, Client Experience Initiatives",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Client-Experience-Initiatives_R26-215-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-215",
-          "postedDate": "Posted 4 Days Ago"
-        },
-        {
-          "title": "Senior Associate, Client Reporting and Investment Insights",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Associate--Client-Reporting-and-Investment-Insights_R26-214",
-          "location": "Toronto - 16 York St",
-          "department": "R26-214",
-          "postedDate": "Posted 10 Days Ago"
-        },
-        {
-          "title": "Associate Portfolio Manager, Portfolio Construction",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Portfolio-Manager--Portfolio-Construction_R26-210-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-210",
-          "postedDate": "Posted 12 Days Ago"
-        },
-        {
-          "title": "Director, Enterprise Legal",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Director--Enterprise-Legal_R26-191-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-191",
-          "postedDate": "Posted 24 Days Ago"
-        },
-        {
-          "title": "Associate, Business Continuity",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate--Business-Continuity_R26-190-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-190",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Lead AI Architect",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Lead-AI-Architect_R26-187-2",
-          "location": "Toronto - 16 York St",
-          "department": "R26-187",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Lead AI Governance",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Lead-AI-Governance_R26-189-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-189",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Manager, AI Platform Observability & Monitoring",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--AI-Platform-Observability---Monitoring_R26-188-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-188",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Associate Investment Risk Research and Analytics",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Investment-Risk-Research-and-Analytics_R26-128-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-128",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Manager, Total Rewards",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Total-Rewards_R26-185-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-185",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Senior Manager, Financial Planning and Analysis",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Manager--Financial-Planning-and-Analysis_R26-180-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-180",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Manager, Client Financial Reporting",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Manager--Client-Financial-Reporting_R26-183-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-183",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Associate Portfolio Manager, Public Credit",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Portfolio-Manager--Public-Credit_R26-184-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-184",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Senior Associate, Investment Risk",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Senior-Associate--Investment-Risk_R26-153-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-153",
-          "postedDate": "Posted 30+ Days Ago"
-        },
-        {
-          "title": "Principal, Investment Insights",
-          "url": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Investment-Insights_R26-131-1",
-          "location": "Toronto - 16 York St",
-          "department": "R26-131",
-          "postedDate": "Posted 30+ Days Ago"
-        }
-      ]
+      "jobCount": 0,
+      "jobs": [],
+      "error": "HTTP 429"
     },
     {
       "id": "optrust",
@@ -1000,17 +811,24 @@
           "postedDate": "2026-12-09"
         },
         {
-          "title": "Client Manager, AVP  Investment Trading Software - Charles River Development",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Client-Manager--AVP--Investment-Trading---Charles-River-Development_R-787835/apply",
-          "location": "Sacramento",
-          "department": "Sales and Client Relationship",
-          "postedDate": "2026-12-14"
-        },
-        {
           "title": "ETF Settlement, Officer",
           "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/ETF-Settlement--Officer_R-801402-1/apply",
           "location": "Sacramento",
           "department": "Other",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "ETF Settlements, Officer",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/ETF-Settlements--Officer_R-800159/apply",
+          "location": "Sacramento",
+          "department": "Other",
+          "postedDate": "2026-12-14"
+        },
+        {
+          "title": "Client Manager, AVP  Investment Trading Software - Charles River Development",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Client-Manager--AVP--Investment-Trading---Charles-River-Development_R-787835/apply",
+          "location": "Sacramento",
+          "department": "Sales and Client Relationship",
           "postedDate": "2026-12-14"
         },
         {
@@ -1019,13 +837,6 @@
           "location": "Sacramento",
           "department": "Other",
           "postedDate": "2026-12-16"
-        },
-        {
-          "title": "ETF Settlements, Officer",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/ETF-Settlements--Officer_R-800159/apply",
-          "location": "Sacramento",
-          "department": "Other",
-          "postedDate": "2026-12-14"
         }
       ]
     },
